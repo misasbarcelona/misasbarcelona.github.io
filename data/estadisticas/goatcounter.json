@@ -1,19 +1,15 @@
 {
- "generado": "2026-11-28T11:10+00:00",
+ "generado": "2026-11-29T11:15+00:00",
  "sitio": "misasbarcelona",
  "periodo_dias": [
-  "2026-09-05",
-  "2026-11-28"
+  "2026-09-06",
+  "2026-11-29"
  ],
  "periodo_listas": [
-  "2026-10-31",
-  "2026-11-28"
+  "2026-11-01",
+  "2026-11-29"
  ],
  "por_dia": [
-  {
-   "dia": "2026-09-05",
-   "visitas": 0
-  },
   {
    "dia": "2026-09-06",
    "visitas": 0
@@ -348,29 +344,33 @@
   },
   {
    "dia": "2026-11-28",
+   "visitas": 6
+  },
+  {
+   "dia": "2026-11-29",
    "visitas": 0
   }
  ],
- "total_12_semanas": 11,
+ "total_12_semanas": 17,
  "aviso_total": "HTTP Error 404: Not Found",
  "paginas": [
   {
    "ruta": "/",
    "titulo": "Misas Barcelona",
-   "visitas": 11
+   "visitas": 17
   }
  ],
  "eventos": [],
  "origen": [
   {
    "nombre": "(desconocido)",
-   "visitas": 11
+   "visitas": 17
   }
  ],
  "navegadores": [
   {
    "nombre": "Safari",
-   "visitas": 13
+   "visitas": 14
   },
   {
    "nombre": "Chrome",
@@ -380,7 +380,7 @@
  "sistemas": [
   {
    "nombre": "iOS",
-   "visitas": 12
+   "visitas": 13
   },
   {
    "nombre": "Android",
@@ -394,7 +394,7 @@
  "pantallas": [
   {
    "nombre": "phone",
-   "visitas": 15
+   "visitas": 16
   },
   {
    "nombre": "desktop",
@@ -404,13 +404,13 @@
  "zonas": [
   {
    "nombre": "Spain",
-   "visitas": 16
+   "visitas": 17
   }
  ],
  "idiomas": [
   {
    "nombre": "(unknown)",
-   "visitas": 16
+   "visitas": 17
   }
  ]
 }
