@@ -80,5 +80,86 @@
     "confianza": "baja"
    }
   ]
+ },
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/sant-esteve/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Laborables: Martes a Viernes 20:00h.",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-esteve/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Vísperas de festivo: 20:00h.",
+    "vespertina_dominical": true,
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-esteve/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos y Festivos: 11:00h. y 12:30h.",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-esteve/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos y Festivos: 11:00h. y 12:30h.",
+    "dias_deducidos": true,
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-esteve/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   }
+  ]
  }
 ]

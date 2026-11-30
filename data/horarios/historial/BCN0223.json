@@ -1,0 +1,100 @@
+[
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F1",
+  "url": "https://donbosconavas.salesians.cat/horario-misas/",
+  "confianza": "alta",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "A las 12h",
+    "fuente": "F1",
+    "url": "https://donbosconavas.salesians.cat/horario-misas/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "martes",
+     "jueves",
+     "sabado"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "A las 19h",
+    "fuente": "F1",
+    "url": "https://donbosconavas.salesians.cat/horario-misas/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "10:30",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "A las 10,30, castellano",
+    "fuente": "F1",
+    "url": "https://donbosconavas.salesians.cat/horario-misas/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "A las 12,00, catalán",
+    "fuente": "F1",
+    "url": "https://donbosconavas.salesians.cat/horario-misas/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": "bilingue",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "A las 19,00, bilingüe",
+    "fuente": "F1",
+    "url": "https://donbosconavas.salesians.cat/horario-misas/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   }
+  ]
+ }
+]

@@ -6,7 +6,7 @@
   },
   "F1": {
    "hash": "68c43184251d0147",
-   "ultimo_ok": "2026-11-26"
+   "ultimo_ok": "2026-11-30"
   },
   "F1_texto": "68c43184251d0147",
   "F1_desde": "https://www.parroquiaconcepciobcn.org/horaris/"
@@ -20,14 +20,14 @@
  "BCN0212": {
   "F3": {
    "hash": "7aad112fc37849d1",
-   "ultimo_ok": "2026-11-26"
+   "ultimo_ok": "2026-11-30"
   },
   "F3_texto": "7aad112fc37849d1"
  },
  "BCN0213": {
   "F1": {
    "hash": "9a1b4eca661aaca2",
-   "ultimo_ok": "2026-11-26"
+   "ultimo_ok": "2026-11-30"
   },
   "F1_texto": "9a1b4eca661aaca2",
   "F3_texto": "f7387a1e20f04170",
@@ -45,55 +45,55 @@
   },
   "F1": {
    "hash": "b6b429d0991674dc",
-   "ultimo_ok": "2026-11-26"
+   "ultimo_ok": "2026-11-30"
   },
   "F1_texto": "b6b429d0991674dc",
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
  },
  "BCN0001": {},
  "BCN0002": {
-  "F1_texto": "36e3aa8c6ea4e4b4",
-  "F3_texto": "752aa4bc02a2aa63",
+  "F1_texto": "679b5f4173bd9500",
+  "F3_texto": "36faf7f174d6e6a8",
   "F3": {
-   "hash": "752aa4bc02a2aa63",
-   "ultimo_ok": "2026-11-23"
+   "hash": "36faf7f174d6e6a8",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.basilicadelamerce.com/es/02-horarios.html"
  },
  "BCN0004": {
-  "F3_texto": "a5c8ed1466f970c0",
+  "F3_texto": "eaf0bf3cdc25f15a",
   "F3": {
-   "hash": "a5c8ed1466f970c0",
-   "ultimo_ok": "2026-11-23"
+   "hash": "eaf0bf3cdc25f15a",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0005": {
-  "F1_texto": "e37e93feebfd9ff2",
-  "F3_texto": "fb9d3f24e190cca2",
+  "F1_texto": "159e144e6357bf5b",
+  "F3_texto": "88862dcbc3abe18b",
   "F3": {
-   "hash": "fb9d3f24e190cca2",
-   "ultimo_ok": "2026-11-23"
+   "hash": "88862dcbc3abe18b",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santamariadelmarbarcelona.org/"
  },
  "BCN0006": {
-  "F3_texto": "cb5cc9f3fac76e82",
+  "F3_texto": "8ce14d1587255953",
   "F3": {
-   "hash": "07c1c60b4a036914",
-   "ultimo_ok": "2026-11-23"
+   "hash": "542b8432dabed2f0",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://basilicadelpi.cat/es/presentacion"
  },
  "BCN0007": {
-  "F1_texto": "2955633a3a931a68",
-  "F3_texto": "e8c323bae0a13dbc",
+  "F1_texto": "bce21646c3497460",
+  "F3_texto": "2bc88e1f4eb551b7",
   "F1_desde": "https://tibidabo.salesianos.edu/schedules/"
  },
  "BCN0008": {
-  "F3_texto": "196e64f894c01bd1",
+  "F3_texto": "d52c1270c3427e34",
   "F3": {
-   "hash": "196e64f894c01bd1",
-   "ultimo_ok": "2026-11-23"
+   "hash": "d52c1270c3427e34",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_url_descubierta": "https://basilicasantjust.cat/horari/",
   "F1_texto": "02d313a5d068f76d",
@@ -105,23 +105,23 @@
  },
  "BCN0009": {
   "F1_url_descubierta": "https://www.santamariadelmar.barcelona/es/horarios-y-tarifas",
-  "F1_texto": "a9971bbc31a952a8",
+  "F1_texto": "0e626aa664d23a97",
   "F1_desde": "https://www.santamariadelmar.barcelona/es/rezar-en-comunidad"
  },
  "BCN0010": {},
  "BCN0011": {
-  "F3_texto": "72d14d3a0c4c8fd6",
+  "F3_texto": "7ca4de92f7303426",
   "F3": {
-   "hash": "72d14d3a0c4c8fd6",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7ca4de92f7303426",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0012": {
-  "F3_texto": "7eef10c839fa0308"
+  "F3_texto": "a6ff21b747404259"
  },
  "BCN0013": {
   "F1_url_descubierta": "https://hospitalitat.org/missa-a-la-catedral-11-de-febrer/",
-  "F1_texto": "02f1134fdef15ac4",
+  "F1_texto": "b2f2229172354f34",
   "F1_desde": "http://www.hospitalitat.org"
  },
  "BCN0014": {
@@ -134,10 +134,10 @@
  "BCN0017": {},
  "BCN0018": {
   "F1_url_descubierta": "https://parroquiamarededeudelsangels.com/horarios",
-  "F1_texto": "7a2c72bddc7d2f49",
+  "F1_texto": "da4de86049ab55fd",
   "F1": {
-   "hash": "7a2c72bddc7d2f49",
-   "ultimo_ok": "2026-11-23"
+   "hash": "da4de86049ab55fd",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.parroquiamarededeudelsangels.com"
  },
@@ -159,10 +159,10 @@
  "BCN0030": {},
  "BCN0031": {
   "F1_url_descubierta": "https://misatradicional.es/laforja/#horarios",
-  "F1_texto": "242fb83e4b04a1b6",
+  "F1_texto": "84531eceed048cd4",
   "F1": {
-   "hash": "242fb83e4b04a1b6",
-   "ultimo_ok": "2026-11-23"
+   "hash": "84531eceed048cd4",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://misatradicional.es"
  },
@@ -173,16 +173,16 @@
  "BCN0034": {},
  "BCN0035": {
   "F1_url_descubierta": "https://casalloiola.org/que-oferim/#ocic",
-  "F1_texto": "4bcd86109b3cb66e",
+  "F1_texto": "472b9ea4928a0b8c",
   "F1": {
-   "hash": "4bcd86109b3cb66e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "472b9ea4928a0b8c",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://casalloiola.org"
  },
  "BCN0036": {
-  "F1_texto": "49f97760d5744233",
-  "F3_texto": "930459f6247fe305",
+  "F1_texto": "c480697e576c3dd9",
+  "F3_texto": "694750af16169161",
   "F1_desde": "https://catedralbcn.org/culte-i-pregaria/misses/"
  },
  "BCN0037": {
@@ -190,7 +190,7 @@
  },
  "BCN0038": {
   "F1_url_descubierta": "https://www.hospitaldelmar.cat/es/informacion-practica-horarios-accesos-y-visitas/",
-  "F1_texto": "0293ae99b645ae71",
+  "F1_texto": "ef63c4c5f781c907",
   "F1_desde": "http://www.parcdesalutmar.cat/hospitals/centre-forum/es_index.html"
  },
  "BCN0039": {},
@@ -243,21 +243,21 @@
  },
  "BCN0059": {
   "F1_url_descubierta": "https://barcelona.dominicos.org/ca/horaris-4/",
-  "F1_texto": "378a206dabd47634",
+  "F1_texto": "a00adea50921ce5d",
   "F1": {
-   "hash": "378a206dabd47634",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a00adea50921ce5d",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://barcelona.dominicos.org"
  },
  "BCN0060": {},
  "BCN0061": {
   "F1_url_descubierta": "https://www.arxiprestatdegracia.cat/parroquies/corpus-christi",
-  "F1_texto": "a42ea46b8982f544",
-  "F3_texto": "17a39d42e2e319b0",
+  "F1_texto": "6e663e1065d5d59b",
+  "F3_texto": "a59ebeac9e4d3f92",
   "F3": {
-   "hash": "17a39d42e2e319b0",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a59ebeac9e4d3f92",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
  },
@@ -265,10 +265,10 @@
   "F1_desde": "http://www.cottolengopalegre.org"
  },
  "BCN0063": {
-  "F3_texto": "a412d393b7fa0d01",
+  "F3_texto": "ecc6488fb655b96c",
   "F3": {
-   "hash": "a412d393b7fa0d01",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ecc6488fb655b96c",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0064": {
@@ -278,18 +278,18 @@
    "ultimo_ok": "2026-11-16"
   },
   "F1_url_descubierta": "http://www.cristrei.cat/2024/12/horaris-nadal-2024.html",
-  "F1_texto": "528e48772cd3547e",
+  "F1_texto": "79c5815777637ac8",
   "F1": {
-   "hash": "528e48772cd3547e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "79c5815777637ac8",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.cristrei.cat"
  },
  "BCN0065": {
-  "F3_texto": "c2856baf495b8de7",
+  "F3_texto": "62f325337489f539",
   "F3": {
-   "hash": "c2856baf495b8de7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "62f325337489f539",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0066": {},
@@ -298,7 +298,9 @@
  "BCN0069": {},
  "BCN0070": {},
  "BCN0071": {
-  "F1_desde": "http://www.safahorta.net"
+  "F1_desde": "http://www.safahorta.net",
+  "F1_url_descubierta": "https://www.safahorta.net/wp-content/uploads/2026_mensaje_fundador.pdf",
+  "F1_texto": "392ca7368ccd3b00"
  },
  "BCN0072": {},
  "BCN0073": {},
@@ -308,7 +310,7 @@
  "BCN0077": {},
  "BCN0078": {
   "F1_url_descubierta": "https://dominiquesbarcelona.com/horaris/",
-  "F1_texto": "8d665705b59f5618",
+  "F1_texto": "af3a8e425c0dbfc1",
   "F1_desde": "https://dominiquesbarcelona.com"
  },
  "BCN0079": {
@@ -340,14 +342,14 @@
  },
  "BCN0091": {
   "F1_url_descubierta": "https://catedralbcn.org/culte-i-pregaria/",
-  "F1_texto": "86577bed7114bcf0",
+  "F1_texto": "5615e7ed55ca5c34",
   "F1_desde": "http://www.catedralbcn.org/index.php?option=com_content&amp;view=article&amp;id=42&amp;Itemid=91&amp;lang=ca"
  },
  "BCN0093": {
-  "F1_texto": "2ea42ab4b0f708b7",
+  "F1_texto": "0481317e051d17c4",
   "F1": {
-   "hash": "2ea42ab4b0f708b7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0481317e051d17c4",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.montalegre.org/es/horarios/misas/"
  },
@@ -355,10 +357,10 @@
  "BCN0095": {},
  "BCN0096": {},
  "BCN0097": {
-  "F1_texto": "ce4c6b2de925822a",
+  "F1_texto": "5b403656b729d112",
   "F1": {
-   "hash": "ce4c6b2de925822a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "5b403656b729d112",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://jesuites.net/es/agenda-esglesies"
  },
@@ -368,7 +370,7 @@
  },
  "BCN0100": {},
  "BCN0101": {
-  "F3_texto": "452249385e5052f0"
+  "F3_texto": "8059dee9204ad3df"
  },
  "BCN0102": {
   "F1_texto": "8d4a3080ef2fb047",
@@ -377,10 +379,10 @@
    "ultimo_ok": "2026-11-23"
   },
   "F1_desde": "https://www.parroquiaesperitsant.org/p/horarios-de-misas.html",
-  "F3_texto": "9e6791a178e5ac05",
+  "F3_texto": "5343c322fef25a7e",
   "F3": {
-   "hash": "9e6791a178e5ac05",
-   "ultimo_ok": "2026-11-09"
+   "hash": "5343c322fef25a7e",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0103": {},
@@ -395,7 +397,7 @@
  "BCN0108": {},
  "BCN0109": {
   "F1_url_descubierta": "https://www.scias.com/ca/lassemblea-general-scias-reuneix-socis-socies-compromissaris",
-  "F1_texto": "abd31918bf50b77a",
+  "F1_texto": "698aa3e3786dd990",
   "F1_desde": "http://www.scias.com"
  },
  "BCN0110": {},
@@ -405,7 +407,7 @@
  "BCN0113": {},
  "BCN0114": {
   "F1_url_descubierta": "https://www.hospitaldelmar.cat/es/informacion-practica-horarios-accesos-y-visitas/",
-  "F1_texto": "0293ae99b645ae71",
+  "F1_texto": "ef63c4c5f781c907",
   "F1_desde": "https://www.hospitaldelmar.cat/es/hospitals/hospital-del-mar/ingrhmar"
  },
  "BCN0115": {
@@ -419,7 +421,7 @@
  "BCN0119": {
   "F1_desde": "https://esglesia.barcelona/es/parroquies/ciutat-sanitaria-vall-dhebron",
   "F1_url_descubierta": "https://esglesia.barcelona/es/parroquies/ciutat-sanitaria-vall-dhebron/?calendar=celebraciones",
-  "F1_texto": "69e3487a7da708b3"
+  "F1_texto": "75c2b711a7ba3486"
  },
  "BCN0120": {},
  "BCN0121": {
@@ -429,26 +431,26 @@
   "F1_desde": "http://www.iese.edu/es/IESE/Chaplaincy/Chaplaincy.asp"
  },
  "BCN0123": {
-  "F1_texto": "520aaace5d57bc54",
+  "F1_texto": "5164f4dddbc16a70",
   "F1": {
-   "hash": "520aaace5d57bc54",
-   "ultimo_ok": "2026-11-23"
+   "hash": "5164f4dddbc16a70",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://perpetuosocorro.org/horarios/"
  },
  "BCN0124": {},
  "BCN0125": {
-  "F3_texto": "4393025b74ba72a6",
+  "F3_texto": "b18cb63037de0cc7",
   "F3": {
-   "hash": "4393025b74ba72a6",
-   "ultimo_ok": "2026-11-23"
+   "hash": "b18cb63037de0cc7",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0126": {
-  "F3_texto": "cc93e8f158a38d3b",
+  "F3_texto": "f092335c0a546503",
   "F3": {
-   "hash": "cc93e8f158a38d3b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "f092335c0a546503",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://cordemariasanttomas.org/#horari"
  },
@@ -460,172 +462,173 @@
  },
  "BCN0129": {
   "F1_url_descubierta": "https://misas.org/p/parroquia-de-la-mare-de-deu-de-betlem-barcelona",
-  "F1_texto": "a565a2373a3095c5",
-  "F3_texto": "18bae2511e55ef3b",
+  "F1_texto": "9b0a4f427ce2ca58",
+  "F3_texto": "5cf02f883f287c06",
   "F3": {
-   "hash": "18bae2511e55ef3b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "5cf02f883f287c06",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.mdbetlem.com"
  },
  "BCN0130": {
-  "F3_texto": "2ae82aed341a6f9e",
+  "F3_texto": "c15a6d2cfe00b173",
   "F3": {
-   "hash": "2ae82aed341a6f9e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "c15a6d2cfe00b173",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://marededeudefatima.parroquias.net/"
  },
  "BCN0131": {
-  "F3_texto": "a3cdd9327ff3e775",
+  "F3_texto": "8a561d08851b22da",
   "F3": {
-   "hash": "a3cdd9327ff3e775",
-   "ultimo_ok": "2026-11-23"
+   "hash": "8a561d08851b22da",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0132": {
-  "F1_texto": "ddf9573a9aa40044",
+  "F1_texto": "d171361bd3fc3fa3",
   "F1": {
-   "hash": "ddf9573a9aa40044",
-   "ultimo_ok": "2026-11-23"
+   "hash": "d171361bd3fc3fa3",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.medallamiraculosa.org/es/parroquia/"
  },
  "BCN0133": {
-  "F3_texto": "5b354096f88c1af1",
+  "F3_texto": "858d143875ac1d28",
   "F3": {
-   "hash": "5b354096f88c1af1",
-   "ultimo_ok": "2026-11-23"
+   "hash": "858d143875ac1d28",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiesdegracia.wordpress.com/horaris/"
  },
  "BCN0134": {
-  "F1_texto": "e37e93feebfd9ff2",
-  "F3_texto": "9e98fc45c93a716c",
+  "F1_texto": "25a452c4e9bc1028",
+  "F3_texto": "bc0242b976a6e833",
   "F3": {
-   "hash": "9e98fc45c93a716c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "bc0242b976a6e833",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://barcelonecatholique.fr/les-messes/"
  },
  "BCN0135": {
   "F1_url_descubierta": "https://drive.google.com/file/d/1ITt1phgdeAzaXsGasG4WeUTrJ4qxHp1J/view?usp=drive_link",
-  "F1_texto": "60556fcc6f3bfbba",
-  "F3_texto": "dc7f0769e33cc2be",
+  "F1_texto": "23e822a29cb86cdd",
+  "F3_texto": "3fb9421e1b3e8d59",
   "F3": {
-   "hash": "dc7f0769e33cc2be",
-   "ultimo_ok": "2026-11-23"
+   "hash": "3fb9421e1b3e8d59",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiespoblesec.blogspot.com"
  },
  "BCN0136": {
-  "F3_texto": "6a17814f40ebe247",
+  "F3_texto": "e53cf34fcd222a58",
   "F3": {
-   "hash": "6a17814f40ebe247",
-   "ultimo_ok": "2026-11-23"
+   "hash": "e53cf34fcd222a58",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0137": {
-  "F3_texto": "e8a88a18ab361026",
+  "F3_texto": "371679087e866103",
   "F3": {
-   "hash": "e8a88a18ab361026",
-   "ultimo_ok": "2026-11-23"
+   "hash": "371679087e866103",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0138": {
   "F1_url_descubierta": "https://parroquiamdnuriabcn.blogspot.com/feeds/posts/default",
-  "F1_texto": "24d65278ba2fbe0a",
-  "F3_texto": "11fdf854cdea29fa",
+  "F1_texto": "c31387a5ad0d1b77",
+  "F3_texto": "4eef5643881ec158",
   "F3": {
-   "hash": "11fdf854cdea29fa",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4eef5643881ec158",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiamdnuriabcn.blogspot.com"
  },
  "BCN0139": {
-  "F3_texto": "846255c434102cef",
+  "F3_texto": "bf30b275a90ec1c7",
   "F3": {
-   "hash": "846255c434102cef",
-   "ultimo_ok": "2026-11-23"
+   "hash": "bf30b275a90ec1c7",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.pqelcarme.com"
  },
  "BCN0140": {
   "F1_url_descubierta": "https://www.arxiprestatdegracia.cat/parroquies/la-salut",
-  "F1_texto": "9dfa4be7e5c99b62",
-  "F3_texto": "fea669b49a336b38",
+  "F1_texto": "5d5f786e2b31e1a5",
+  "F3_texto": "d0953bfcc684f73a",
   "F3": {
-   "hash": "fea669b49a336b38",
-   "ultimo_ok": "2026-11-23"
+   "hash": "d0953bfcc684f73a",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
  },
  "BCN0141": {
   "F1_url_descubierta": "https://parroquiapilarsanteugeni.com/misses/",
   "F1_texto": "624929b8f440336f",
-  "F3_texto": "6ba8da3ce6ee03c6",
+  "F3_texto": "3f05d6480a43d8b8",
   "F3": {
-   "hash": "6ba8da3ce6ee03c6",
-   "ultimo_ok": "2026-11-23"
+   "hash": "3f05d6480a43d8b8",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://parroquiapilarsanteugeni.com"
  },
  "BCN0142": {
-  "F3_texto": "5eda4b92bf9a1ca3",
+  "F3_texto": "ce429745df420698",
   "F3": {
-   "hash": "5eda4b92bf9a1ca3",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ce429745df420698",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0143": {
-  "F3_texto": "432e4b410746c216",
+  "F3_texto": "6a5627dbd1b8915b",
   "F3": {
-   "hash": "432e4b410746c216",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6a5627dbd1b8915b",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiadelpilarbcn.org"
  },
  "BCN0144": {
-  "F1_texto": "ecd17e7ca9c0527a",
+  "F1_texto": "bddd833d3f4e7865",
   "F1": {
-   "hash": "ecd17e7ca9c0527a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "bddd833d3f4e7865",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiadelsdolorsnet.wordpress.com/contacte/"
  },
  "BCN0145": {
   "F1_url_descubierta": "https://parroquiamarededeudelsangels.com/horarios",
-  "F1_texto": "7a2c72bddc7d2f49",
+  "F1_texto": "da4de86049ab55fd",
   "F1": {
-   "hash": "7a2c72bddc7d2f49",
-   "ultimo_ok": "2026-11-23"
+   "hash": "da4de86049ab55fd",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiamarededeudelsangels.com"
  },
  "BCN0146": {
-  "F1_texto": "8019140185bacab3",
+  "F1_texto": "f5a6167df2ddbf41",
   "F1": {
-   "hash": "8019140185bacab3",
-   "ultimo_ok": "2026-11-23"
+   "hash": "f5a6167df2ddbf41",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://mariaauxiliadora.org/sagraments/",
   "F3_texto": "59d6c96bbf2d0618"
  },
  "BCN0147": {
-  "F1_texto": "939019f2a4b12d72",
+  "F1_texto": "31ebbb879c90c3ed",
   "F1": {
-   "hash": "939019f2a4b12d72",
-   "ultimo_ok": "2026-11-23"
+   "hash": "31ebbb879c90c3ed",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.mariamitjancera.cat/es/horario_misas"
  },
  "BCN0148": {
-  "F1_texto": "89f706e0d05e7ba5",
+  "F1_texto": "0b5c05857f882ad6",
   "F1": {
-   "hash": "89f706e0d05e7ba5",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0b5c05857f882ad6",
+   "ultimo_ok": "2026-11-30"
   },
-  "F1_desde": "https://mariareina.barcelona"
+  "F1_desde": "https://mariareina.barcelona",
+  "F1_url_descubierta": "https://mariareina.barcelona/#Horario"
  },
  "BCN0149": {
   "F1_desde": "https://mariaemiliariquelme.com"
@@ -643,15 +646,15 @@
  "BCN0156": {},
  "BCN0157": {
   "F1_url_descubierta": "https://www.benedictinessantperepuelles.cat/horari.html",
-  "F1_texto": "ab58b3e6b5093a46",
+  "F1_texto": "59927d53cf7f2956",
   "F1_desde": "http://www.benedictinessantperepuelles.cat"
  },
  "BCN0159": {
   "F1_url_descubierta": "https://valldonzella.cat/horaris-liturgics-monestir-valldonzella/",
-  "F1_texto": "e1ad94f3278e2573",
+  "F1_texto": "de4e2233e08030d3",
   "F1": {
-   "hash": "e1ad94f3278e2573",
-   "ultimo_ok": "2026-11-23"
+   "hash": "de4e2233e08030d3",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.valldonzella.cat"
  },
@@ -668,7 +671,7 @@
  },
  "BCN0165": {
   "F1_url_descubierta": "https://oratorigracia.com/event/missa-de-difuns-de-loratori-de-gracia-i-del-centre-de-gracia/",
-  "F1_texto": "4b5fb66a046b53b3",
+  "F1_texto": "22778d4179cc520a",
   "F1_desde": "https://oratorigracia.com"
  },
  "BCN0166": {
@@ -682,24 +685,24 @@
  "BCN0167": {},
  "BCN0168": {},
  "BCN0169": {
-  "F3_texto": "69151c52403746f5",
+  "F3_texto": "03d854f8db3a3c3f",
   "F3": {
-   "hash": "69151c52403746f5",
-   "ultimo_ok": "2026-11-23"
+   "hash": "03d854f8db3a3c3f",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0176": {},
  "BCN0177": {
-  "F3_texto": "9b74250f507e3bde",
+  "F3_texto": "c49d2bda26b7fb0e",
   "F3": {
-   "hash": "9b74250f507e3bde",
-   "ultimo_ok": "2026-11-23"
+   "hash": "c49d2bda26b7fb0e",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0178": {},
  "BCN0179": {
   "F1_url_descubierta": "https://monestir.org/misas-y-adoraciones/",
-  "F1_texto": "72d0c61274e42d93",
+  "F1_texto": "90b78e7594ce50af",
   "F1_desde": "https://monestir.org"
  },
  "BCN0180": {
@@ -731,50 +734,50 @@
  },
  "BCN0195": {},
  "BCN0196": {
-  "F1_texto": "642d0893d28704f5",
+  "F1_texto": "e4ce77a8594f3b01",
   "F1": {
-   "hash": "642d0893d28704f5",
-   "ultimo_ok": "2026-11-23"
+   "hash": "e4ce77a8594f3b01",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiasagradafamilia.cat/es/celebrar-la-fe/horarios/"
  },
  "BCN0197": {
-  "F1_texto": "983fc15ea12e8d7f",
-  "F3_texto": "3d72df5ed8c3e056",
+  "F1_texto": "121eb093dadfeda5",
+  "F3_texto": "52b981edfa8c7352",
   "F3": {
-   "hash": "d03d44fb23dd23d4",
-   "ultimo_ok": "2026-11-23"
+   "hash": "bd09ff824f196734",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.esglesiapoblenou.cat/images/HorarisComunitatPastoral.pdf"
  },
  "BCN0198": {
-  "F3_texto": "890ff0869e10dceb",
+  "F3_texto": "229ae734222c2f81",
   "F3": {
-   "hash": "890ff0869e10dceb",
-   "ultimo_ok": "2026-11-23"
+   "hash": "229ae734222c2f81",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0199": {
-  "F1_texto": "e37e93feebfd9ff2",
-  "F3_texto": "bbf45ece2e8920ee",
+  "F1_texto": "159e144e6357bf5b",
+  "F3_texto": "ab62da8cb48e7023",
   "F3": {
-   "hash": "bbf45ece2e8920ee",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ab62da8cb48e7023",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.kg-barcelona.de/programm"
  },
  "BCN0200": {
-  "F3_texto": "b75122e19f6f976c",
+  "F3_texto": "83f98d1f369cd57f",
   "F3": {
-   "hash": "b75122e19f6f976c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "83f98d1f369cd57f",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0201": {
-  "F1_texto": "0d3b8ab6cbba4355",
+  "F1_texto": "96fe1127f54697b7",
   "F1": {
-   "hash": "0d3b8ab6cbba4355",
-   "ultimo_ok": "2026-11-23"
+   "hash": "96fe1127f54697b7",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiasantandreupalomar.cat/",
   "F3_texto": "e6832b2822b31bb6",
@@ -784,111 +787,111 @@
   }
  },
  "BCN0202": {
-  "F3_texto": "6096b20c3ce1e647",
+  "F3_texto": "4078bde96fceaef0",
   "F3": {
-   "hash": "6096b20c3ce1e647",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4078bde96fceaef0",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0203": {
-  "F3_texto": "5027183f7ba5eb59",
+  "F3_texto": "70f8f9250317ea0a",
   "F3": {
-   "hash": "5027183f7ba5eb59",
-   "ultimo_ok": "2026-11-23"
+   "hash": "70f8f9250317ea0a",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0204": {
   "F1_url_descubierta": "https://santbernat.salesians.cat/horario-de-las-celebraciones-de-semana-santa-2026/",
-  "F1_texto": "dfd1be0f0fe65d2c",
+  "F1_texto": "0a355aea6688ae63",
   "F1": {
-   "hash": "dfd1be0f0fe65d2c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0a355aea6688ae63",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://santbernat.salesians.cat"
  },
  "BCN0205": {
-  "F3_texto": "b6fd0f44d01d99e7",
+  "F3_texto": "61e8a60dfb254c56",
   "F3": {
-   "hash": "b6fd0f44d01d99e7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "61e8a60dfb254c56",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiesdegracia.wordpress.com/horaris/"
  },
  "BCN0206": {
-  "F3_texto": "4c42771833f54755",
+  "F3_texto": "f179abb89932288a",
   "F3": {
-   "hash": "4c42771833f54755",
-   "ultimo_ok": "2026-11-23"
+   "hash": "f179abb89932288a",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0207": {
-  "F3_texto": "58c4cc54e33c3625",
+  "F3_texto": "20aabf7cef71681d",
   "F3": {
-   "hash": "58c4cc54e33c3625",
-   "ultimo_ok": "2026-11-23"
+   "hash": "20aabf7cef71681d",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0208": {
-  "F3_texto": "b2ae2b916fe36ab3",
+  "F3_texto": "d8c1cd79e9e83781",
   "F3": {
-   "hash": "b2ae2b916fe36ab3",
-   "ultimo_ok": "2026-11-23"
+   "hash": "d8c1cd79e9e83781",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0209": {
-  "F3_texto": "a59c83e34e1277f7",
+  "F3_texto": "2f77e022e58936ea",
   "F3": {
-   "hash": "a59c83e34e1277f7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "2f77e022e58936ea",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0210": {
-  "F3_texto": "0d6e99fac5e94326",
+  "F3_texto": "e31c06f36d827469",
   "F3": {
-   "hash": "0d6e99fac5e94326",
-   "ultimo_ok": "2026-11-23"
+   "hash": "e31c06f36d827469",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0211": {
   "F1_url_descubierta": "https://parroquiapilarsanteugeni.com/parroquia-sant-eugeni-papa/",
   "F1_texto": "e37e93feebfd9ff2",
-  "F3_texto": "66953dd96ebc3177",
+  "F3_texto": "984f4983aaafb5c3",
   "F3": {
-   "hash": "66953dd96ebc3177",
-   "ultimo_ok": "2026-11-23"
+   "hash": "984f4983aaafb5c3",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://parroquiapilarsanteugeni.com"
  },
  "BCN0214": {
-  "F1_texto": "c777316a24f7f2db",
+  "F1_texto": "82ab2914324c49da",
   "F1": {
-   "hash": "c777316a24f7f2db",
-   "ultimo_ok": "2026-11-23"
+   "hash": "82ab2914324c49da",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.sanfranciscodepaula.org/horarios"
  },
  "BCN0215": {
   "F1_url_descubierta": "https://www.parroquiaconcepciobcn.org/misses/",
-  "F1_texto": "2cfbcf757fae8175",
+  "F1_texto": "a79cebb7f5ba7be0",
   "F1": {
-   "hash": "2cfbcf757fae8175",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a79cebb7f5ba7be0",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiaconcepciobcn.org"
  },
  "BCN0216": {
-  "F3_texto": "9af8bb3766537f5b",
+  "F3_texto": "c75e400ef73c38cf",
   "F3": {
-   "hash": "9af8bb3766537f5b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "c75e400ef73c38cf",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.santfrancescxavier.com"
  },
  "BCN0217": {
-  "F1_texto": "9f47bf9376f83007",
+  "F1_texto": "9f23927507a22848",
   "F1": {
-   "hash": "9f47bf9376f83007",
-   "ultimo_ok": "2026-11-23"
+   "hash": "9f23927507a22848",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://sanfelixafricano.org/horarios-de-misas-san-felix/",
   "F3_texto": "29e03403d04263ad",
@@ -898,17 +901,17 @@
   }
  },
  "BCN0218": {
-  "F3_texto": "d23973df88346cbe",
+  "F3_texto": "911f5f6320229acd",
   "F3": {
-   "hash": "d23973df88346cbe",
-   "ultimo_ok": "2026-11-23"
+   "hash": "911f5f6320229acd",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0219": {
-  "F3_texto": "a34d8e4e9e0713fc",
+  "F3_texto": "01a4f80f6d0be52b",
   "F3": {
-   "hash": "a34d8e4e9e0713fc",
-   "ultimo_ok": "2026-10-22"
+   "hash": "01a4f80f6d0be52b",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_url_descubierta": "https://santgregoritaumaturg.blogspot.com/2024/03/horaris-de-setmana-santa-2024.html",
   "F1_texto": "ceb0de3467800e98",
@@ -919,25 +922,25 @@
   "F1_desde": "https://santgregoritaumaturg.blogspot.com"
  },
  "BCN0220": {
-  "F3_texto": "0a562d7d8712949b",
+  "F3_texto": "6673407dd85ad5c5",
   "F3": {
-   "hash": "0a562d7d8712949b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6673407dd85ad5c5",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.santignasi.cat"
  },
  "BCN0221": {
-  "F3_texto": "46e433e2c9cc9b5e",
+  "F3_texto": "33aadd72d3fe0f6e",
   "F3": {
-   "hash": "46e433e2c9cc9b5e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "33aadd72d3fe0f6e",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0222": {
-  "F3_texto": "ff8181a602f2210a",
+  "F3_texto": "93458cb40bd59e57",
   "F3": {
-   "hash": "ff8181a602f2210a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "93458cb40bd59e57",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0223": {
@@ -946,89 +949,94 @@
    "hash": "0d341ee34d59ac9d",
    "ultimo_ok": "2026-11-23"
   },
-  "F1_desde": "https://donbosconavas.salesians.cat/horario-misas/"
+  "F1_desde": "https://donbosconavas.salesians.cat/horario-misas/",
+  "F3_texto": "4bebf74505d5cd2d",
+  "F3": {
+   "hash": "4bebf74505d5cd2d",
+   "ultimo_ok": "2026-11-30"
+  }
  },
  "BCN0224": {
-  "F3_texto": "0e53a0cfbc3ba09b",
+  "F3_texto": "59df4eb968738450",
   "F3": {
-   "hash": "0e53a0cfbc3ba09b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "59df4eb968738450",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0225": {
-  "F3_texto": "9da47c1002141b85",
+  "F3_texto": "6c6c65f27633c301",
   "F3": {
-   "hash": "9da47c1002141b85",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6c6c65f27633c301",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.sjdeavila.net"
  },
  "BCN0227": {
-  "F3_texto": "48f94efbd5b3ffaa",
+  "F3_texto": "7d755eed2821b413",
   "F3": {
-   "hash": "48f94efbd5b3ffaa",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7d755eed2821b413",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0228": {
-  "F3_texto": "c382b46568f6ab24",
+  "F3_texto": "04a2b7aee1df3433",
   "F3": {
-   "hash": "c382b46568f6ab24",
-   "ultimo_ok": "2026-11-23"
+   "hash": "04a2b7aee1df3433",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0229": {
   "F1_url_descubierta": "https://www.santjoanmariavianney.com/horarios",
-  "F1_texto": "51dac078c82ebcde",
+  "F1_texto": "961ece4e038ae646",
   "F1": {
-   "hash": "51dac078c82ebcde",
-   "ultimo_ok": "2026-11-23"
+   "hash": "961ece4e038ae646",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santjoanmariavianney.com"
  },
  "BCN0230": {
   "F1_url_descubierta": "https://www.arxiprestatdegracia.cat/parroquies/sant-jordi",
-  "F1_texto": "2ebc5fbf38c3d9aa",
-  "F3_texto": "850721e99fd252fd",
+  "F1_texto": "b7fd02ecb0eb4077",
+  "F3_texto": "158efb038ea4a614",
   "F3": {
-   "hash": "850721e99fd252fd",
-   "ultimo_ok": "2026-11-23"
+   "hash": "158efb038ea4a614",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
  },
  "BCN0231": {
-  "F3_texto": "3fe3a9be6552aa4c",
+  "F3_texto": "933aefb7ae7e4b93",
   "F3": {
-   "hash": "3fe3a9be6552aa4c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "933aefb7ae7e4b93",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0232": {
-  "F3_texto": "c88b5fe05774fefc",
+  "F3_texto": "9634d1bbbc3c645e",
   "F3": {
-   "hash": "c88b5fe05774fefc",
-   "ultimo_ok": "2026-11-23"
+   "hash": "9634d1bbbc3c645e",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0233": {
-  "F3_texto": "f16e4e37b4682921",
+  "F3_texto": "be4f88bda25b5431",
   "F3": {
-   "hash": "f16e4e37b4682921",
-   "ultimo_ok": "2026-11-23"
+   "hash": "be4f88bda25b5431",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0234": {
-  "F3_texto": "7959caa3b7f567ea",
+  "F3_texto": "05caa422e9246fc0",
   "F3": {
-   "hash": "7959caa3b7f567ea",
-   "ultimo_ok": "2026-11-23"
+   "hash": "05caa422e9246fc0",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0235": {
-  "F3_texto": "788ad206ee0d9401",
+  "F3_texto": "5e13809c9c5ee661",
   "F3": {
-   "hash": "788ad206ee0d9401",
-   "ultimo_ok": "2026-11-23"
+   "hash": "5e13809c9c5ee661",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_texto": "f13d00558011f29b",
   "F1": {
@@ -1038,85 +1046,85 @@
   "F1_desde": "https://parroquiasantllorens.org/horaris/"
  },
  "BCN0236": {
-  "F3_texto": "a6590ccab483c617",
+  "F3_texto": "1cfdcc734540e3b7",
   "F3": {
-   "hash": "a6590ccab483c617",
-   "ultimo_ok": "2026-11-23"
+   "hash": "1cfdcc734540e3b7",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0237": {
-  "F3_texto": "8bc845ca93efeee3",
+  "F3_texto": "a5b1ab443847b5e5",
   "F3": {
-   "hash": "8bc845ca93efeee3",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a5b1ab443847b5e5",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0238": {
-  "F3_texto": "ba86e903d1ffd1b1",
+  "F3_texto": "a989c503ab84f05c",
   "F3": {
-   "hash": "ba86e903d1ffd1b1",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a989c503ab84f05c",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0239": {
-  "F3_texto": "26f8cff27bca036e",
+  "F3_texto": "11cf7629428d7e72",
   "F3": {
-   "hash": "26f8cff27bca036e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "11cf7629428d7e72",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0240": {
-  "F3_texto": "9e60265389404da4",
+  "F3_texto": "27e5ee2beccddf40",
   "F3": {
-   "hash": "4fc0cc1250fa898b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "f53eb387d5b44c7e",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://santmartidelclot.cat"
  },
  "BCN0241": {
-  "F3_texto": "497be4d65759b794",
+  "F3_texto": "bde501b4f4591950",
   "F3": {
-   "hash": "497be4d65759b794",
-   "ultimo_ok": "2026-11-23"
+   "hash": "bde501b4f4591950",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0242": {
-  "F3_texto": "3b81c911eae93331",
+  "F3_texto": "128f05e81217f490",
   "F3": {
-   "hash": "3b81c911eae93331",
-   "ultimo_ok": "2026-11-23"
+   "hash": "128f05e81217f490",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://parroquiasantmedir.cat"
  },
  "BCN0243": {
-  "F3_texto": "49876310e291cab7",
+  "F3_texto": "4fe50154af5c7390",
   "F3": {
-   "hash": "49876310e291cab7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4fe50154af5c7390",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://santmiqueldelport.org"
  },
  "BCN0244": {
-  "F3_texto": "127aa5013f371a73",
+  "F3_texto": "722183d1d0af0ef7",
   "F3": {
-   "hash": "127aa5013f371a73",
-   "ultimo_ok": "2026-11-23"
+   "hash": "722183d1d0af0ef7",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiesdegracia.wordpress.com/horaris/"
  },
  "BCN0245": {
-  "F3_texto": "408b5e76d0dc6f7f",
+  "F3_texto": "45dc8c63bc71481b",
   "F3": {
-   "hash": "408b5e76d0dc6f7f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "45dc8c63bc71481b",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0246": {
   "F1_url_descubierta": "https://www.santoleguer.es/horarios-parroquia/",
-  "F1_texto": "d18df504fc250240",
+  "F1_texto": "8b6e65b751f1c149",
   "F1": {
-   "hash": "d18df504fc250240",
-   "ultimo_ok": "2026-11-23"
+   "hash": "8b6e65b751f1c149",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santoleguer.es",
   "F3_texto": "3194f1eef0017797",
@@ -1126,58 +1134,58 @@
   }
  },
  "BCN0247": {
-  "F3_texto": "89bf019a3f052250",
+  "F3_texto": "895ebf9b1a8a16f8",
   "F3": {
-   "hash": "89bf019a3f052250",
-   "ultimo_ok": "2026-11-23"
+   "hash": "895ebf9b1a8a16f8",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0248": {
-  "F3_texto": "1f9cf9bb8993a243",
+  "F3_texto": "69f3feaa5511e10b",
   "F3": {
-   "hash": "1f9cf9bb8993a243",
-   "ultimo_ok": "2026-11-23"
+   "hash": "69f3feaa5511e10b",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0249": {
-  "F1_texto": "983fc15ea12e8d7f",
-  "F3_texto": "9461e7d4e5ed422c",
+  "F1_texto": "121eb093dadfeda5",
+  "F3_texto": "73b27d87f459db06",
   "F3": {
-   "hash": "9461e7d4e5ed422c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "73b27d87f459db06",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.esglesiapoblenou.cat/images/HorarisComunitatPastoral.pdf"
  },
  "BCN0250": {
-  "F3_texto": "aa0b714bc375f8fa",
+  "F3_texto": "3b3af7f4ca60c7d4",
   "F3": {
-   "hash": "aa0b714bc375f8fa",
-   "ultimo_ok": "2026-11-23"
+   "hash": "3b3af7f4ca60c7d4",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santpaudelcamp.cat"
  },
  "BCN0251": {
-  "F3_texto": "070baa5fa9dddffd",
+  "F3_texto": "82e7baac65d0814e",
   "F3": {
-   "hash": "070baa5fa9dddffd",
-   "ultimo_ok": "2026-11-23"
+   "hash": "82e7baac65d0814e",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0252": {
   "F1_url_descubierta": "https://drive.google.com/file/d/1ITt1phgdeAzaXsGasG4WeUTrJ4qxHp1J/view?usp=drive_link",
-  "F1_texto": "60556fcc6f3bfbba",
-  "F3_texto": "2f057608bf2a0f9c",
+  "F1_texto": "23e822a29cb86cdd",
+  "F3_texto": "6e8ffbd284598bee",
   "F3": {
-   "hash": "2f057608bf2a0f9c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6e8ffbd284598bee",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiespoblesec.blogspot.com"
  },
  "BCN0253": {
-  "F1_texto": "e887c29441b3180d",
+  "F1_texto": "cd7ef6dd2f92bc16",
   "F1": {
-   "hash": "e887c29441b3180d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "cd7ef6dd2f92bc16",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiadesantperedelespuelles.org/horarios/",
   "F3_texto": "cafb93db2c8fd72a",
@@ -1187,74 +1195,74 @@
   }
  },
  "BCN0254": {
-  "F3_texto": "8917ec2103a1e2a2",
+  "F3_texto": "68150686dcc58fa7",
   "F3": {
-   "hash": "8917ec2103a1e2a2",
-   "ultimo_ok": "2026-11-23"
+   "hash": "68150686dcc58fa7",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0255": {
-  "F3_texto": "c58e616e88eec8db",
+  "F3_texto": "a4945a5c6c3a6211",
   "F3": {
-   "hash": "c58e616e88eec8db",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a4945a5c6c3a6211",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0256": {
-  "F3_texto": "a7878d9c845ddf45",
+  "F3_texto": "9fd60270057b70b1",
   "F3": {
-   "hash": "a7878d9c845ddf45",
-   "ultimo_ok": "2026-11-23"
+   "hash": "9fd60270057b70b1",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santpiusx.net"
  },
  "BCN0257": {
-  "F3_texto": "1272be955ef90ce5",
+  "F3_texto": "ba13597d3fab02c4",
   "F3": {
-   "hash": "1272be955ef90ce5",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ba13597d3fab02c4",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.sanrafael.cat"
  },
  "BCN0258": {
-  "F1_texto": "04d030fca71edcfc",
+  "F1_texto": "81ac1650e004fe49",
   "F1": {
-   "hash": "04d030fca71edcfc",
-   "ultimo_ok": "2026-11-23"
+   "hash": "81ac1650e004fe49",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santramondepenyafort.cat/es/horarios-de-misa/"
  },
  "BCN0259": {
-  "F1_texto": "c550981e3c60e45c",
+  "F1_texto": "82024552e8318aa9",
   "F1": {
-   "hash": "c550981e3c60e45c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "82024552e8318aa9",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://santramonnonat.wordpress.com/horaris/"
  },
  "BCN0260": {
   "F1_url_descubierta": "https://drive.google.com/file/d/1ITt1phgdeAzaXsGasG4WeUTrJ4qxHp1J/view?usp=drive_link",
-  "F1_texto": "60556fcc6f3bfbba",
-  "F3_texto": "925f87e194a28a62",
+  "F1_texto": "23e822a29cb86cdd",
+  "F3_texto": "e8820bd2568e3bd5",
   "F3": {
-   "hash": "925f87e194a28a62",
-   "ultimo_ok": "2026-11-23"
+   "hash": "e8820bd2568e3bd5",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiespoblesec.blogspot.com"
  },
  "BCN0261": {
-  "F3_texto": "06166a6bbf15faa7",
+  "F3_texto": "1aef302e155d2ebc",
   "F3": {
-   "hash": "06166a6bbf15faa7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "1aef302e155d2ebc",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://parroquiasantsebastia.es.tl/Home.htm"
  },
  "BCN0262": {
-  "F3_texto": "53de5dbbb1209249",
+  "F3_texto": "33747bb395762b8a",
   "F3": {
-   "hash": "53de5dbbb1209249",
-   "ultimo_ok": "2026-11-23"
+   "hash": "33747bb395762b8a",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_url_descubierta": "https://cordemariasanttomas.org#tomas",
   "F1_texto": "27aa9f9369f74db3",
@@ -1262,10 +1270,10 @@
  },
  "BCN0263": {
   "F1_url_descubierta": "http://www.parroquiasarria.net/la-parroquia/horaris/",
-  "F1_texto": "f802c0a873a0a87c",
+  "F1_texto": "fc57eab72fa0f643",
   "F1": {
-   "hash": "f802c0a873a0a87c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "fc57eab72fa0f643",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.parroquiasarria.net",
   "F3_texto": "8a593f6364e2c2e7",
@@ -1275,172 +1283,172 @@
   }
  },
  "BCN0264": {
-  "F3_texto": "5bb04bc6455779ca",
+  "F3_texto": "dbc89258164f89fb",
   "F3": {
-   "hash": "5bb04bc6455779ca",
-   "ultimo_ok": "2026-11-23"
+   "hash": "dbc89258164f89fb",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiasantadorotea.org/"
  },
  "BCN0265": {
-  "F1_texto": "7083416ac425156b",
+  "F1_texto": "d56049d35b547860",
   "F1": {
-   "hash": "7083416ac425156b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "d56049d35b547860",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santaagnes.com/EsglesiaCatolica.php?pg=Horari+de+Misses&lg=SP"
  },
  "BCN0266": {
-  "F3_texto": "24b5cd77966f465f",
+  "F3_texto": "edaf7c3a4cd74f57",
   "F3": {
-   "hash": "24b5cd77966f465f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "edaf7c3a4cd74f57",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiasantaanna.org"
  },
  "BCN0267": {
-  "F3_texto": "943bbf65e59271a6",
+  "F3_texto": "a71555aa123e5b59",
   "F3": {
-   "hash": "943bbf65e59271a6",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a71555aa123e5b59",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0268": {
-  "F3_texto": "b954b4197b96b736",
+  "F3_texto": "90dc71c147562f53",
   "F3": {
-   "hash": "b954b4197b96b736",
-   "ultimo_ok": "2026-11-23"
+   "hash": "90dc71c147562f53",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0269": {
-  "F3_texto": "0166d72cd3ac976d"
+  "F3_texto": "43fffb6ff7164858"
  },
  "BCN0270": {
-  "F3_texto": "1144c7865a3ce086",
+  "F3_texto": "202c65412a26a7cb",
   "F3": {
-   "hash": "1144c7865a3ce086",
-   "ultimo_ok": "2026-11-23"
+   "hash": "202c65412a26a7cb",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiasantadorotea.org/"
  },
  "BCN0271": {
-  "F3_texto": "f9363c49abe9d78f",
+  "F3_texto": "0b86edcdeec05318",
   "F3": {
-   "hash": "f9363c49abe9d78f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0b86edcdeec05318",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0272": {
-  "F1_texto": "f78deca502a00f7d",
+  "F1_texto": "ed06f37b9457c455",
   "F1": {
-   "hash": "f78deca502a00f7d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ed06f37b9457c455",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://staeulaliavilapicina.com/horaris/"
  },
  "BCN0273": {
-  "F3_texto": "5a7237f663c54d86",
+  "F3_texto": "e2245dbfe22bd6bf",
   "F3": {
-   "hash": "5a7237f663c54d86",
-   "ultimo_ok": "2026-11-23"
+   "hash": "e2245dbfe22bd6bf",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santaisabelysanjoaquin.org"
  },
  "BCN0274": {
   "F1_url_descubierta": "https://www.santajoaquinabcn.com/horarios/",
-  "F1_texto": "7935794d56586d49",
+  "F1_texto": "7f3109daca06236e",
   "F1": {
-   "hash": "7935794d56586d49",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7f3109daca06236e",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://santajoaquinabcn.com"
  },
  "BCN0275": {
   "F1_url_descubierta": "https://drive.google.com/file/d/1ITt1phgdeAzaXsGasG4WeUTrJ4qxHp1J/view?usp=drive_link",
-  "F1_texto": "60556fcc6f3bfbba",
-  "F3_texto": "ac86ff07a55ef907",
+  "F1_texto": "23e822a29cb86cdd",
+  "F3_texto": "ff358e418849d2c0",
   "F3": {
-   "hash": "ac86ff07a55ef907",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ff358e418849d2c0",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiespoblesec.blogspot.com"
  },
  "BCN0276": {
   "F1_url_descubierta": "https://www.arxiprestatdegracia.cat/parroquies/santa-maria-de-gracia",
-  "F1_texto": "9e93c1991baf76bb",
-  "F3_texto": "45a048222a848fa9",
+  "F1_texto": "fcae77a91b256d97",
+  "F3_texto": "4f3148d74a75370b",
   "F3": {
-   "hash": "45a048222a848fa9",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4f3148d74a75370b",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
  },
  "BCN0277": {
-  "F3_texto": "4bd233860ea70cd5",
+  "F3_texto": "49a2d2b28eb9d74a",
   "F3": {
-   "hash": "4bd233860ea70cd5",
-   "ultimo_ok": "2026-11-23"
+   "hash": "49a2d2b28eb9d74a",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0278": {
-  "F3_texto": "b8321b46d9c66f36",
+  "F3_texto": "4ce8b2f7af89d3eb",
   "F3": {
-   "hash": "b8321b46d9c66f36",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4ce8b2f7af89d3eb",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0279": {
-  "F3_texto": "6002febd6a27e900",
+  "F3_texto": "8e94d470fb7c8be4",
   "F3": {
-   "hash": "6002febd6a27e900",
-   "ultimo_ok": "2026-11-23"
+   "hash": "8e94d470fb7c8be4",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0280": {
-  "F1_texto": "983fc15ea12e8d7f",
-  "F3_texto": "d37ae742ee43c553",
+  "F1_texto": "121eb093dadfeda5",
+  "F3_texto": "4bdebae122c962c7",
   "F3": {
-   "hash": "d37ae742ee43c553",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4bdebae122c962c7",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.esglesiapoblenou.cat/images/HorarisComunitatPastoral.pdf"
  },
  "BCN0281": {
-  "F3_texto": "bc64fa4086700133",
+  "F3_texto": "d921caedffd36c11",
   "F3": {
-   "hash": "bc64fa4086700133",
-   "ultimo_ok": "2026-11-23"
+   "hash": "d921caedffd36c11",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0282": {
-  "F3_texto": "4453963f2201f93b",
+  "F3_texto": "7b7b27e2d9f2494e",
   "F3": {
-   "hash": "4453963f2201f93b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7b7b27e2d9f2494e",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://santateclabcn.blogspot.com/"
  },
  "BCN0283": {
-  "F3_texto": "8db8841a1d97060f",
+  "F3_texto": "4884205411737be5",
   "F3": {
-   "hash": "8db8841a1d97060f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4884205411737be5",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.parroquiasantateresabcn.org"
  },
  "BCN0284": {
-  "F3_texto": "5eb1b2c8fa531777",
+  "F3_texto": "1cb6356048cadd6a",
   "F3": {
-   "hash": "55347c7b9472e32b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "24e71ca7f882d616",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
  },
  "BCN0285": {
-  "F1_texto": "f8449f83f7e250b4",
+  "F1_texto": "4afffbeef276a336",
   "F1": {
-   "hash": "f8449f83f7e250b4",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4afffbeef276a336",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiabonanova.com/horarios/"
  },
@@ -1454,10 +1462,10 @@
    "ultimo_ok": "2026-11-09"
   },
   "F1_desde": "https://lesplanesparroquia.blogspot.com/",
-  "F3_texto": "f3039d30f017d40c",
+  "F3_texto": "6e6ed9c492799a2b",
   "F3": {
-   "hash": "f3039d30f017d40c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6e6ed9c492799a2b",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0288": {},
@@ -1467,37 +1475,37 @@
  "BCN0290": {},
  "BCN0291": {
   "F1_url_descubierta": "https://santuarisantaeulalia.cat/celebracions/misses/",
-  "F1_texto": "1f3b3755b930c04f",
+  "F1_texto": "e8e9c1761cd92501",
   "F1": {
-   "hash": "1f3b3755b930c04f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "e8e9c1761cd92501",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://santuarisantaeulalia.cat"
  },
  "BCN0292": {
-  "F1_texto": "84260d4e67a7a53c",
+  "F1_texto": "12c1833d123eb4fa",
   "F1_desde": "http://www.santagemabcn.org/"
  },
  "BCN0293": {
-  "F1_texto": "228fb0723cd30ecd",
+  "F1_texto": "1650a8b8f801925a",
   "F1": {
-   "hash": "228fb0723cd30ecd",
-   "ultimo_ok": "2026-11-23"
+   "hash": "1650a8b8f801925a",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://padesantantoni.com/horaris-de-misses"
  },
  "BCN0294": {
-  "F3_texto": "3d371f5e8ebd5ee7",
+  "F3_texto": "efb5a28b34c21485",
   "F3": {
-   "hash": "3d371f5e8ebd5ee7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "efb5a28b34c21485",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0295": {
-  "F3_texto": "2e046c3bc8884cfe",
+  "F3_texto": "ce8ba10e13602363",
   "F3": {
-   "hash": "2e046c3bc8884cfe",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ce8ba10e13602363",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0296": {},
@@ -1513,38 +1521,38 @@
  },
  "BCN0301": {
   "F1_url_descubierta": "https://www.arxiprestatdegracia.cat/parroquies/josepets",
-  "F1_texto": "413f878e47ad6f08",
-  "F3_texto": "af180007f5d76b9a",
+  "F1_texto": "b709f62816c9dcfa",
+  "F3_texto": "0b7d981e666e412a",
   "F3": {
-   "hash": "af180007f5d76b9a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0b7d981e666e412a",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
  },
  "BCN0302": {
   "F1_url_descubierta": "https://www.parroquiavergedelapau.com/horaris",
-  "F1_texto": "5ebb98ddf5fa60a8",
+  "F1_texto": "d750df827a91b334",
   "F1": {
-   "hash": "5ebb98ddf5fa60a8",
-   "ultimo_ok": "2026-11-23"
+   "hash": "d750df827a91b334",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.parroquiavergedelapau.com"
  },
  "BCN0303": {
-  "F3_texto": "46a5b961d850be8b",
+  "F3_texto": "192e4aadf381c5c5",
   "F3": {
-   "hash": "46a5b961d850be8b",
-   "ultimo_ok": "2026-11-23"
+   "hash": "192e4aadf381c5c5",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0304": {
   "F1_desde": "http://www.fundacioaymaripuig.org"
  },
  "BCN0305": {
-  "F3_texto": "2f3b0f115313a127",
+  "F3_texto": "6c677cd74477dd3b",
   "F3": {
-   "hash": "2f3b0f115313a127",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6c677cd74477dd3b",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://esglesiadalella.org"
  },
@@ -1556,10 +1564,10 @@
  },
  "BCN0310": {},
  "BCN0311": {
-  "F3_texto": "d547761bc2d4f05e",
+  "F3_texto": "7b80fc1f53ce163a",
   "F3": {
-   "hash": "d547761bc2d4f05e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7b80fc1f53ce163a",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0312": {},
@@ -1572,7 +1580,7 @@
  "BCN0317": {},
  "BCN0318": {
   "F1_url_descubierta": "https://www.hospitalgermanstrias.cat/web/guest/horaris",
-  "F1_texto": "dc5baa5ee6bc4424",
+  "F1_texto": "82972912aeb25806",
   "F1_desde": "http://www.gencat.cat/ics/germanstrias"
  },
  "BCN0319": {
@@ -1585,34 +1593,34 @@
    "ultimo_ok": "2026-11-23"
   },
   "F1_desde": "http://mdd-salut-bdn.blogspot.com/",
-  "F3_texto": "6878ea648b051aad",
+  "F3_texto": "fa33da7abb74485e",
   "F3": {
-   "hash": "6878ea648b051aad",
-   "ultimo_ok": "2026-11-09"
+   "hash": "fa33da7abb74485e",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0321": {
-  "F3_texto": "48a3d140a009433e",
+  "F3_texto": "596ddebc4a3d8614",
   "F3": {
-   "hash": "48a3d140a009433e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "596ddebc4a3d8614",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://esglesiabadalona.org"
  },
  "BCN0322": {
-  "F3_texto": "e85a081314806769",
+  "F3_texto": "f4e64ee8dff3257e",
   "F3": {
-   "hash": "e85a081314806769",
-   "ultimo_ok": "2026-11-23"
+   "hash": "f4e64ee8dff3257e",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiamontserratbadalona.org"
  },
  "BCN0323": {
-  "F1_texto": "ff662c85f0d2e3f4",
-  "F3_texto": "e38f30d93cb1aa0d",
+  "F1_texto": "fb78ab97299bd437",
+  "F3_texto": "7e117de57f8c33a4",
   "F3": {
-   "hash": "e38f30d93cb1aa0d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7e117de57f8c33a4",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://marededeudelroserbadalona.jimdofree.com/"
  },
@@ -1624,35 +1632,35 @@
   "F1_desde": "http://www.rocaipi.cat"
  },
  "BCN0327": {
-  "F3_texto": "7fcda13a6ae05a64",
+  "F3_texto": "3b06b9423a9062f6",
   "F3": {
-   "hash": "7fcda13a6ae05a64",
-   "ultimo_ok": "2026-11-23"
+   "hash": "3b06b9423a9062f6",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0328": {
-  "F3_texto": "6d59e14bcf78f657",
+  "F3_texto": "6334670902c0b464",
   "F3": {
-   "hash": "6d59e14bcf78f657",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6334670902c0b464",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://parroquiabufala.cat/www/p-sant-crist-de-canyet/"
  },
  "BCN0329": {
-  "F3_texto": "305037c47824b969",
+  "F3_texto": "db811c0d6c7eceb0",
   "F3": {
-   "hash": "305037c47824b969",
-   "ultimo_ok": "2026-11-23"
+   "hash": "db811c0d6c7eceb0",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiabufala.cat"
  },
  "BCN0330": {
-  "F3_texto": "a86ff01903cd068d",
+  "F3_texto": "fb32544f625a5ce7",
   "F3": {
-   "hash": "a86ff01903cd068d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "fb32544f625a5ce7",
+   "ultimo_ok": "2026-11-30"
   },
-  "F1_texto": "bd4328724ca3da64",
+  "F1_texto": "8c73fa940a7d2748",
   "F1_desde": "http://parroquia-sant-jaume.blogspot.com/"
  },
  "BCN0331": {
@@ -1662,47 +1670,47 @@
    "ultimo_ok": "2026-11-16"
   },
   "F1_desde": "https://www.santjosepbadalona.cat/p/informacio-general.html",
-  "F3_texto": "6144b2bb7d114bff",
+  "F3_texto": "0ee6c4dae90df6e7",
   "F3": {
-   "hash": "6144b2bb7d114bff",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0ee6c4dae90df6e7",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0332": {
-  "F3_texto": "a40223357cf20ecd",
+  "F3_texto": "5d3b237f78d58a59",
   "F3": {
-   "hash": "a40223357cf20ecd",
-   "ultimo_ok": "2026-11-23"
+   "hash": "5d3b237f78d58a59",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0333": {
-  "F3_texto": "1e5cad7769dfd19d",
+  "F3_texto": "5e782af9ca53af48",
   "F3": {
-   "hash": "1e5cad7769dfd19d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "5e782af9ca53af48",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0334": {
-  "F1_texto": "756ea92e63448160",
+  "F1_texto": "c46f1d8eeef3d27d",
   "F1": {
-   "hash": "756ea92e63448160",
-   "ultimo_ok": "2026-11-23"
+   "hash": "c46f1d8eeef3d27d",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.psantsebastia.org/horarios"
  },
  "BCN0335": {
-  "F3_texto": "cdd5cf378a3ec76a",
+  "F3_texto": "c761ec95e1f95b97",
   "F3": {
-   "hash": "cdd5cf378a3ec76a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "c761ec95e1f95b97",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://esglesiabadalona.org"
  },
  "BCN0336": {
-  "F3_texto": "57cd554d7b14ba82",
+  "F3_texto": "9d9874bc8194c432",
   "F3": {
-   "hash": "57cd554d7b14ba82",
-   "ultimo_ok": "2026-11-23"
+   "hash": "9d9874bc8194c432",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://esglesiabadalona.org"
  },
@@ -1715,20 +1723,20 @@
  },
  "BCN0340": {},
  "BCN0341": {
-  "F3_texto": "4410f49e018b9bad",
+  "F3_texto": "f721f96ce0a26ebb",
   "F3": {
-   "hash": "4410f49e018b9bad",
-   "ultimo_ok": "2026-11-23"
+   "hash": "f721f96ce0a26ebb",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://dedaltidemar.org/eucaristia/"
  },
  "BCN0342": {},
  "BCN0343": {},
  "BCN0344": {
-  "F3_texto": "1ef5232e4b4596cc",
+  "F3_texto": "32971be5051e2153",
   "F3": {
-   "hash": "1ef5232e4b4596cc",
-   "ultimo_ok": "2026-11-23"
+   "hash": "32971be5051e2153",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://dedaltidemar.org/eucaristia/"
  },
@@ -1743,10 +1751,10 @@
   "F1_desde": "https://parroquies3viles.com"
  },
  "BCN0347": {
-  "F3_texto": "38c50b46ca8af78e",
+  "F3_texto": "a03b2cf374d9ab9f",
   "F3": {
-   "hash": "38c50b46ca8af78e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a03b2cf374d9ab9f",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_url_descubierta": "https://parroquies3viles.com/santa-maria-destrac/",
   "F1_texto": "10a691814539a988",
@@ -1765,86 +1773,86 @@
  "BCN0350": {},
  "BCN0351": {},
  "BCN0352": {
-  "F3_texto": "05f18ed85682b831",
+  "F3_texto": "afaf2fc10db30e06",
   "F3": {
-   "hash": "05f18ed85682b831",
-   "ultimo_ok": "2026-11-23"
+   "hash": "afaf2fc10db30e06",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0353": {
-  "F3_texto": "a4520e979752fc68",
+  "F3_texto": "826e53402288e189",
   "F3": {
-   "hash": "a4520e979752fc68",
-   "ultimo_ok": "2026-11-23"
+   "hash": "826e53402288e189",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0354": {
-  "F3_texto": "57a8f6e06bfa25b4",
+  "F3_texto": "c74f35836983a3c7",
   "F3": {
-   "hash": "57a8f6e06bfa25b4",
-   "ultimo_ok": "2026-11-23"
+   "hash": "c74f35836983a3c7",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0355": {
-  "F3_texto": "573012620e44a6a7",
+  "F3_texto": "4a90ec807f717544",
   "F3": {
-   "hash": "573012620e44a6a7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4a90ec807f717544",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0356": {
-  "F3_texto": "27499db886f226b9",
+  "F3_texto": "ffcc700ddb06ffa4",
   "F3": {
-   "hash": "27499db886f226b9",
-   "ultimo_ok": "2026-11-23"
+   "hash": "ffcc700ddb06ffa4",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0357": {},
  "BCN0358": {
-  "F3_texto": "0166d72cd3ac976d"
+  "F3_texto": "43fffb6ff7164858"
  },
  "BCN0359": {
-  "F3_texto": "0a6dcfa26a5fef71",
+  "F3_texto": "2f9cfe938e870aa4",
   "F3": {
-   "hash": "0a6dcfa26a5fef71",
-   "ultimo_ok": "2026-11-23"
+   "hash": "2f9cfe938e870aa4",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0360": {
-  "F3_texto": "2dc1561004dc1dee",
+  "F3_texto": "78df161b89fcc3f4",
   "F3": {
-   "hash": "2dc1561004dc1dee",
-   "ultimo_ok": "2026-11-23"
+   "hash": "78df161b89fcc3f4",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0361": {},
  "BCN0362": {},
  "BCN0363": {
   "OSM": {
-   "hash": "c19411ea647f1af7",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0a05bda356ec2923",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0364": {
-  "F3_texto": "b06bf0e3e02ec805",
+  "F3_texto": "a956a10fb635f028",
   "F3": {
-   "hash": "8d84749e665c000f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a956a10fb635f028",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0365": {},
  "BCN0366": {
-  "F3_texto": "d4eadd05f2475f4b"
+  "F3_texto": "68420983707f1691"
  },
  "BCN0367": {},
  "BCN0368": {
   "F1_desde": "https://www.esplugues.com/monestir-de-santa-maria-de-montsio-desplugues"
  },
  "BCN0371": {
-  "F3_texto": "69151c52403746f5",
+  "F3_texto": "03d854f8db3a3c3f",
   "F3": {
-   "hash": "69151c52403746f5",
-   "ultimo_ok": "2026-11-23"
+   "hash": "03d854f8db3a3c3f",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0372": {
@@ -1852,7 +1860,7 @@
  },
  "BCN0373": {
   "F1_url_descubierta": "http://www.xaloc.org/ca/collegi/informacio-general/horari-escolar",
-  "F1_texto": "2632046e46d939c0",
+  "F1_texto": "d9cc91fb755d633b",
   "F1_desde": "http://www.xaloc.org"
  },
  "BCN0374": {
@@ -1861,79 +1869,79 @@
  "BCN0376": {},
  "BCN0377": {},
  "BCN0378": {
-  "F3_texto": "0c20ffc39cf30084",
+  "F3_texto": "11b577f161111292",
   "F3": {
-   "hash": "0c20ffc39cf30084",
-   "ultimo_ok": "2026-11-23"
+   "hash": "11b577f161111292",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://pinmaculadalh.org"
  },
  "BCN0379": {
-  "F3_texto": "ce81c21b43a4892d",
+  "F3_texto": "8431b08100ef7780",
   "F3": {
-   "hash": "ce81c21b43a4892d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "8431b08100ef7780",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://sites.google.com/site/parroquiesbellvitgegornal/mare-de-deu-de-bellvitge"
  },
  "BCN0380": {
-  "F3_texto": "b966dd992703617e",
+  "F3_texto": "650b1af4890acc07",
   "F3": {
-   "hash": "b966dd992703617e",
-   "ultimo_ok": "2026-11-23"
+   "hash": "650b1af4890acc07",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0381": {
   "F1_url_descubierta": "https://sites.google.com/view/desemparatslh/misas-y-oraciones/horario",
-  "F1_texto": "89d0cb4a4576c397",
-  "F3_texto": "7c20073690df83cc",
+  "F1_texto": "33d8c47ff42ad5a0",
+  "F3_texto": "a2b97be803abc78c",
   "F3": {
-   "hash": "7c20073690df83cc",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a2b97be803abc78c",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.desemparats.org"
  },
  "BCN0382": {},
  "BCN0383": {
-  "F3_texto": "0166d72cd3ac976d"
+  "F3_texto": "43fffb6ff7164858"
  },
  "BCN0384": {
-  "F3_texto": "51c5127cd3863835"
+  "F3_texto": "b3ec1a2930cc6480"
  },
  "BCN0385": {
-  "F3_texto": "b0d62c75308d4f09",
+  "F3_texto": "c9e07d4a7c8b351c",
   "F3": {
-   "hash": "b0d62c75308d4f09",
-   "ultimo_ok": "2026-11-23"
+   "hash": "c9e07d4a7c8b351c",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://santenric.org"
  },
  "BCN0386": {
-  "F1_texto": "22e3a291a8c9ddb8",
-  "F3_texto": "d2e55ec2e1714c1f",
+  "F1_texto": "67fc97957b48c495",
+  "F3_texto": "4c744504159b988e",
   "F3": {
-   "hash": "d2e55ec2e1714c1f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4c744504159b988e",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiasantisidre.org/horario-de-misas/"
  },
  "BCN0387": {
-  "F3_texto": "a5ee97fdcbb47305",
+  "F3_texto": "8241f150e27ab0f3",
   "F3": {
-   "hash": "a5ee97fdcbb47305",
-   "ultimo_ok": "2026-11-23"
+   "hash": "8241f150e27ab0f3",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://sites.google.com/site/parroquiesbellvitgegornal/sant-joan-evangelista"
  },
  "BCN0388": {
-  "F3_texto": "9ada8a8b42f2d089"
+  "F3_texto": "2723a13a109a3685"
  },
  "BCN0389": {
   "F1_url_descubierta": "http://santaeulaliadelcentre.blog.cat/2020/04/03/horaris-de-setmana-santa-pasqua-2/",
-  "F1_texto": "45480beb81de864a",
+  "F1_texto": "43f0e0f4f68f7bec",
   "F1": {
-   "hash": "45480beb81de864a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "43f0e0f4f68f7bec",
+   "ultimo_ok": "2026-11-30"
   },
   "F3_texto": "3a5e270880b0107a",
   "F3": {
@@ -1943,33 +1951,33 @@
   "F1_desde": "http://santaeulaliadelcentre.blog.cat"
  },
  "BCN0390": {
-  "F1_texto": "94d1f30b173931a8",
+  "F1_texto": "7d6b86ad46b4a535",
   "F1": {
-   "hash": "94d1f30b173931a8",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7d6b86ad46b4a535",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.parroquiasantaeulalia.org/"
  },
  "BCN0391": {
-  "F3_texto": "251673250a980dcd",
+  "F3_texto": "a66e52de0299a2c4",
   "F3": {
-   "hash": "251673250a980dcd",
-   "ultimo_ok": "2026-11-23"
+   "hash": "a66e52de0299a2c4",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0392": {
-  "F3_texto": "764d1c1c0f6b852d",
+  "F3_texto": "202bf327a226a72b",
   "F3": {
-   "hash": "764d1c1c0f6b852d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "202bf327a226a72b",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://sites.google.com/site/parroquiesbellvitgegornal/santa-maria-del-gornal"
  },
  "BCN0393": {
-  "F3_texto": "eb161a5c729dabae",
+  "F3_texto": "fa9dcd2cffbcbf4c",
   "F3": {
-   "hash": "eb161a5c729dabae",
-   "ultimo_ok": "2026-11-23"
+   "hash": "fa9dcd2cffbcbf4c",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0394": {},
@@ -1994,24 +2002,24 @@
   "F1_desde": "http://www.csdm.es"
  },
  "BCN0409": {
-  "F3_texto": "d7aca877b2dc508d",
+  "F3_texto": "23bf693daaeb5097",
   "F3": {
-   "hash": "d7aca877b2dc508d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "23bf693daaeb5097",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0410": {
-  "F3_texto": "43cbc8bd87a13906",
+  "F3_texto": "4a61069bb332f8a2",
   "F3": {
-   "hash": "43cbc8bd87a13906",
-   "ultimo_ok": "2026-11-23"
+   "hash": "4a61069bb332f8a2",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0411": {
-  "F3_texto": "024dd9252b710c9f",
+  "F3_texto": "31308737dad27f4f",
   "F3": {
-   "hash": "024dd9252b710c9f",
-   "ultimo_ok": "2026-11-23"
+   "hash": "31308737dad27f4f",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0412": {},
@@ -2020,34 +2028,34 @@
  },
  "BCN0414": {},
  "BCN0415": {
-  "F3_texto": "5a69c3d4556ab953",
+  "F3_texto": "f82b2b00eef3dec6",
   "F3": {
-   "hash": "5a69c3d4556ab953",
-   "ultimo_ok": "2026-11-23"
+   "hash": "f82b2b00eef3dec6",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0416": {
-  "F3_texto": "5e53d4a8be2d6144",
+  "F3_texto": "9d8d4f5539049dbf",
   "F3": {
-   "hash": "5e53d4a8be2d6144",
-   "ultimo_ok": "2026-11-23"
+   "hash": "9d8d4f5539049dbf",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0417": {
-  "F3_texto": "27b96c47e951b308",
+  "F3_texto": "911df8fc362bf184",
   "F3": {
-   "hash": "27b96c47e951b308",
-   "ultimo_ok": "2026-11-23"
+   "hash": "911df8fc362bf184",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0418": {},
  "BCN0419": {},
  "BCN0420": {},
  "BCN0421": {
-  "F3_texto": "e0702a8e75499959",
+  "F3_texto": "6deacb7ac3c2e0d6",
   "F3": {
-   "hash": "e0702a8e75499959",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6deacb7ac3c2e0d6",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.parroquiademontgat.es"
  },
@@ -2055,10 +2063,10 @@
  "BCN0423": {},
  "BCN0424": {},
  "BCN0425": {
-  "F3_texto": "85610d650e2d14c9",
+  "F3_texto": "6abb7747dc7e7d48",
   "F3": {
-   "hash": "85610d650e2d14c9",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6abb7747dc7e7d48",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0426": {},
@@ -2066,48 +2074,48 @@
   "F1_desde": "http://www.elcasal.org"
  },
  "BCN0428": {
-  "F3_texto": "793b8188ac93049c",
+  "F3_texto": "521e60c698272a1d",
   "F3": {
-   "hash": "793b8188ac93049c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "521e60c698272a1d",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0429": {
-  "F3_texto": "702aa89fa39ee1a9",
+  "F3_texto": "9e89ae84c7f74d61",
   "F3": {
-   "hash": "702aa89fa39ee1a9",
-   "ultimo_ok": "2026-11-23"
+   "hash": "9e89ae84c7f74d61",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0430": {
-  "F3_texto": "d496a5609729e004",
+  "F3_texto": "cfd8bf1a584e4e1a",
   "F3": {
-   "hash": "d496a5609729e004",
-   "ultimo_ok": "2026-11-23"
+   "hash": "cfd8bf1a584e4e1a",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://salesianos.edu/contenido.asp?conte=967&amp;1"
  },
  "BCN0431": {
-  "F3_texto": "f5c3d56cb234b99d",
+  "F3_texto": "7241ccf4814639db",
   "F3": {
-   "hash": "f5c3d56cb234b99d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7241ccf4814639db",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.barnabitas.org"
  },
  "BCN0432": {
-  "F3_texto": "d946a47c202de041",
+  "F3_texto": "7383c522859c91e1",
   "F3": {
-   "hash": "d946a47c202de041",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7383c522859c91e1",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "http://www.barnabitas.org"
  },
  "BCN0433": {
-  "F3_texto": "0e8df2206fb944d0",
+  "F3_texto": "be43427d3ff57139",
   "F3": {
-   "hash": "0e8df2206fb944d0",
-   "ultimo_ok": "2026-11-23"
+   "hash": "be43427d3ff57139",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0434": {
@@ -2129,10 +2137,10 @@
   "F1_desde": "https://parroquies3viles.com"
  },
  "BCN0438": {
-  "F3_texto": "c89704ad43a522c9",
+  "F3_texto": "980037395e347022",
   "F3": {
-   "hash": "c89704ad43a522c9",
-   "ultimo_ok": "2026-11-23"
+   "hash": "980037395e347022",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_url_descubierta": "https://parroquies3viles.com/sant-andreu-de-llavaneres/",
   "F1_texto": "336e46597728aaf3",
@@ -2148,17 +2156,17 @@
  "BCN0440": {},
  "BCN0441": {},
  "BCN0442": {
-  "F3_texto": "d4d9966380598ba1",
+  "F3_texto": "70fcbfb9b40bd600",
   "F3": {
-   "hash": "d4d9966380598ba1",
-   "ultimo_ok": "2026-11-23"
+   "hash": "70fcbfb9b40bd600",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0444": {
-  "F3_texto": "0ffc9d58fc8745f4",
+  "F3_texto": "6ad9095cab2e25ed",
   "F3": {
-   "hash": "0ffc9d58fc8745f4",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6ad9095cab2e25ed",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_url_descubierta": "https://parroquies3viles.com/san-vicenc-de-montalt/",
   "F1_texto": "e7d43e914a0e310a",
@@ -2173,70 +2181,70 @@
   "F1_desde": "http://www.hospitalesperitsant.com"
  },
  "BCN0447": {
-  "F3_texto": "70dd3d05393610cc",
+  "F3_texto": "77415706aa3fa3ed",
   "F3": {
-   "hash": "70dd3d05393610cc",
-   "ultimo_ok": "2026-11-23"
+   "hash": "77415706aa3fa3ed",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0448": {
-  "F3_texto": "514afe2e010e94ba",
+  "F3_texto": "bb78e4c301ae1297",
   "F3": {
-   "hash": "514afe2e010e94ba",
-   "ultimo_ok": "2026-11-23"
+   "hash": "bb78e4c301ae1297",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0449": {
-  "F3_texto": "74e79ca78fe42bfe",
+  "F3_texto": "6132d6853d61b0c7",
   "F3": {
-   "hash": "74e79ca78fe42bfe",
-   "ultimo_ok": "2026-11-23"
+   "hash": "6132d6853d61b0c7",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0450": {
-  "F3_texto": "47443cb63f7f0225",
+  "F3_texto": "0dcdecf35fc8ba2b",
   "F3": {
-   "hash": "47443cb63f7f0225",
-   "ultimo_ok": "2026-11-23"
+   "hash": "0dcdecf35fc8ba2b",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0451": {
-  "F3_texto": "ddd1a79930cf031a",
+  "F3_texto": "b1eb77c86e282eba",
   "F3": {
-   "hash": "ddd1a79930cf031a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "b1eb77c86e282eba",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0452": {
-  "F3_texto": "0259348b4748502d",
+  "F3_texto": "75868ceb2a7fb748",
   "F3": {
-   "hash": "0259348b4748502d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "75868ceb2a7fb748",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://www.santacolomajove.com"
  },
  "BCN0453": {
-  "F3_texto": "2c9fbb3edd6e310d",
+  "F3_texto": "1468db5d593532cf",
   "F3": {
-   "hash": "2c9fbb3edd6e310d",
-   "ultimo_ok": "2026-11-23"
+   "hash": "1468db5d593532cf",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0454": {
-  "F3_texto": "5ffe2cad917c71b6",
+  "F3_texto": "fcbcb81086ccdf5b",
   "F3": {
-   "hash": "5ffe2cad917c71b6",
-   "ultimo_ok": "2026-11-23"
+   "hash": "fcbcb81086ccdf5b",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0455": {
   "F1_desde": "http://www.somascos.org/espanol/espanol.htm"
  },
  "BCN0456": {
-  "F3_texto": "cbcd7701e86fb5d6",
+  "F3_texto": "23c9eaf9172c2e57",
   "F3": {
-   "hash": "cbcd7701e86fb5d6",
-   "ultimo_ok": "2026-11-23"
+   "hash": "23c9eaf9172c2e57",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0457": {},
@@ -2245,7 +2253,7 @@
  },
  "BCN0459": {
   "F1_url_descubierta": "https://franciscanasdelossagradoscorazones.org/ceremonia-de-bendicion/",
-  "F1_texto": "862d67beedc9ebe1",
+  "F1_texto": "6daec4a882d748dc",
   "F1_desde": "https://franciscanasdelossagradoscorazones.org"
  },
  "BCN0460": {},
@@ -2254,33 +2262,33 @@
   "F1_desde": "http://www.santcebria.net"
  },
  "BCN0463": {
-  "F3_texto": "b2c972cb580caa7a",
+  "F3_texto": "2a19b9227f6656ec",
   "F3": {
-   "hash": "b2c972cb580caa7a",
-   "ultimo_ok": "2026-11-23"
+   "hash": "2a19b9227f6656ec",
+   "ultimo_ok": "2026-11-30"
   }
  },
  "BCN0464": {},
  "BCN0465": {
   "F1_url_descubierta": "https://parroquiadesantgenisdevilassar.blogspot.com/feeds/posts/default",
-  "F1_texto": "669552a541d9efaa",
+  "F1_texto": "5f485188cf3d86c3",
   "F1_desde": "https://parroquiadesantgenisdevilassar.blogspot.com"
  },
  "BCN0466": {},
  "BCN0467": {
-  "F3_texto": "15b121b14f2174a2",
+  "F3_texto": "e0eb817b7789d6b0",
   "F3": {
-   "hash": "15b121b14f2174a2",
-   "ultimo_ok": "2026-11-23"
+   "hash": "e0eb817b7789d6b0",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://dedaltidemar.org/eucaristia/"
  },
  "BCN0468": {},
  "BCN0469": {
-  "F3_texto": "f44f5de956cbab6c",
+  "F3_texto": "053aedf8a851d504",
   "F3": {
-   "hash": "f44f5de956cbab6c",
-   "ultimo_ok": "2026-11-23"
+   "hash": "053aedf8a851d504",
+   "ultimo_ok": "2026-11-30"
   },
   "F1_desde": "https://dedaltidemar.org/eucaristia/"
  },
@@ -2289,10 +2297,10 @@
   "F1_desde": "http://www.santperedeclara.net/ca/capella.htm"
  },
  "BCN0472": {
-  "F3_texto": "f275d39aa6755dfe",
+  "F3_texto": "7d8e7aa345a76e50",
   "F3": {
-   "hash": "f275d39aa6755dfe",
-   "ultimo_ok": "2026-11-23"
+   "hash": "7d8e7aa345a76e50",
+   "ultimo_ok": "2026-11-30"
   }
  }
 }

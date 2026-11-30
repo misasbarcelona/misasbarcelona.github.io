@@ -550,5 +550,125 @@
     "confianza": "alta"
    }
   ]
+ },
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F1",
+  "url": "https://jesuites.net/es/agenda-esglesies",
+  "confianza": "alta",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "17:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Hora: 17:00",
+    "fuente": "F1",
+    "url": "https://jesuites.net/es/agenda-esglesies",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "martes"
+    ],
+    "inicio": "19:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Hora: 19:30",
+    "fuente": "F1",
+    "url": "https://jesuites.net/es/agenda-esglesies",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Hora: 19:00",
+    "fuente": "F1",
+    "url": "https://jesuites.net/es/agenda-esglesies",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "miercoles"
+    ],
+    "inicio": "21:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Hora: 21:00",
+    "fuente": "F1",
+    "url": "https://jesuites.net/es/agenda-esglesies",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Hora: 19:00",
+    "fuente": "F1",
+    "url": "https://jesuites.net/es/agenda-esglesies",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "23:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Hora: 23:30",
+    "fuente": "F1",
+    "url": "https://jesuites.net/es/agenda-esglesies",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "17:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Hora: 17:30",
+    "fuente": "F1",
+    "url": "https://jesuites.net/es/agenda-esglesies",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   }
+  ]
  }
 ]

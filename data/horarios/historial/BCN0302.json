@@ -1,0 +1,168 @@
+[
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F1",
+  "url": "https://www.parroquiavergedelapau.com/horaris",
+  "confianza": "alta",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "11:30",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11:30h (castellà)",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20h (català)",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "11:30",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11:30h (castellà)",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20h (català - vigília)",
+    "vespertina_dominical": true,
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11:00h (català)",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "12:00h (castellà)",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "13:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "13:00h (català)",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "19:30",
+    "fin": null,
+    "idioma": "bilingue",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "19:30h (bilingüe)",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "adoracion",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "19:00",
+    "fin": "19:45",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Cada dijous de 19:00h a 19:45h, durant el curs.",
+    "fuente": "F1",
+    "url": "https://www.parroquiavergedelapau.com/horaris",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   }
+  ]
+ }
+]

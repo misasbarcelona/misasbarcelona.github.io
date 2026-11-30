@@ -1,0 +1,213 @@
+[
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F1",
+  "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+  "confianza": "alta",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "11:30",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11:30 h – En catalán",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "14:10",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "14:10 h – En castellano",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "19:00 h – En castellano y catalán",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:30",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11:30 h – En catalán",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo",
+     "festivo_precepto"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "19:00 h – En castellano",
+    "vespertina_dominical": true,
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "12:00 h – En catalán",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "13:15",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "13:15 h – En castellano",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "19:00 h – En castellano",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20:00 h – En catalán",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado",
+     "domingo"
+    ],
+    "inicio": "18:00",
+    "fin": "18:55",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Todos los días: de 18:00 h a 18:55 h, antes de la misa de la tarde.",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "adoracion",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "18:00",
+    "fin": "19:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Jueves: de 18:00 h a 19:00 h.",
+    "fuente": "F1",
+    "url": "https://www.santramondepenyafort.cat/es/horarios-de-misa/",
+    "comprobado": "2026-11-23",
+    "confianza": "alta"
+   }
+  ]
+ }
+]

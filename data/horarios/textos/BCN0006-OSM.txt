@@ -1,5 +1,5 @@
 # https://www.openstreetmap.org/way/625295824
-# 2026-11-23 · formato: osm
+# 2026-11-30 · formato: osm
 
 {
  "name": "Parròquia Basílica de Santa Maria del Pi",

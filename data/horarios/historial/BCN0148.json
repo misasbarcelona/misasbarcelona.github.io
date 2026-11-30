@@ -1,0 +1,480 @@
+[
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F1",
+  "url": "https://mariareina.barcelona",
+  "confianza": "media",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "10:30",
+    "fin": null,
+    "idioma": "otro",
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "10:30h English Mass and blessing of palms",
+    "idioma_detalle": "inglés",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "12:30h Santa Misa y bendición de ramos",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "20:00h Santa Misa",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "18:00h Oficio de la Cena del Señor",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "22:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "22:00h Hora Santa y adoración por turnos toda la noche",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "viernes"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "12:00h Via Crucis procesional con el Cos de Portants y Oficio de la Pasión en el Monestir",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "viernes"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "18:00h Oficio de la Pasión del Señor",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "22:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Semana Santa",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "22:00h Solemne Vigilia Pascual",
+    "vespertina_dominical": true,
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Lunes a Viernes, 20h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Domingos y días de precepto, 12:30h & 20h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Domingos y días de precepto, 12:30h & 20h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "10:30",
+    "fin": null,
+    "idioma": "otro",
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "English Mass Sundays, 10:30h",
+    "idioma_detalle": "inglés",
+    "dias_deducidos": true,
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Domingos y días de precepto, 12:30h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Julio",
+     "inicio": "07-01",
+     "fin": "07-31"
+    },
+    "semanas_mes": [],
+    "notas": "Lunes a Viernes (solo 1-15 de Julio), 20h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": null,
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "15min antes de la Misa, Lunes – Viernes",
+    "relativa_a_misa": {
+     "minutos_antes": 15
+    },
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "07:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Lunes a Viernes, 7h – 13:30h || 16h – 21h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "16:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Lunes a Viernes, 7h – 13:30h || 16h – 21h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Sábados, 10h – 14h || 17h – 21h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "17:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Sábados, 10h – 14h || 17h – 21h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "08:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Domingos y días de precepto, 8h – 14h || 17h – 21h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "17:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "Domingos y días de precepto, 8h – 14h || 17h – 21h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Domingos, 10h – 14h",
+    "fuente": "F1",
+    "url": "https://mariareina.barcelona",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   }
+  ]
+ }
+]

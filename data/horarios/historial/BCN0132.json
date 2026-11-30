@@ -271,5 +271,207 @@
     "confianza": "media"
    }
   ]
+ },
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F1",
+  "url": "https://www.medallamiraculosa.org/es/parroquia/",
+  "confianza": "media",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Abierta de 10 a 12 y de 18 a 20",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Abierta de 10 a 12 y de 18 a 20",
+    "vespertina_dominical": true,
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Abierta de 10 a 12 y de 19 a 20:45",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Abierta de 10 a 12 y de 19 a 20:45",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [],
+    "inicio": null,
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "15 min. antes de la Misa.",
+    "relativa_a_misa": {
+     "minutos_antes": 15
+    },
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "adoracion",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "19:00",
+    "fin": "20:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "De lunes a viernes de 19 a 20",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "adoracion",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "20:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [
+     3
+    ],
+    "notas": "Tercer jueves de mes de 20:30 a 24",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "viernes"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11 h. Missa de la Mare de Déu, (Rosari a les 10’30h)",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "viernes"
+    ],
+    "inicio": "10:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11 h. Missa de la Mare de Déu, (Rosari a les 10’30h)",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "viernes"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "19 h. Rosari meditat amb interpretació musical",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "viernes"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20 h. MISA SOLEMNE Concelebrada, presideix Mn. Antoni Barenys",
+    "fuente": "F1",
+    "url": "https://www.medallamiraculosa.org/es/parroquia/",
+    "comprobado": "2026-11-23",
+    "confianza": "media"
+   }
+  ]
  }
 ]

@@ -1,0 +1,98 @@
+[
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/immaculada-concepcio-i-sant-lorenzo-ruiz-personal/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "20:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20:30h. Miércoles Tagalo",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/immaculada-concepcio-i-sant-lorenzo-ruiz-personal/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20:30h. El 1º sábado de mes Tagalo",
+    "vespertina_dominical": true,
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/immaculada-concepcio-i-sant-lorenzo-ruiz-personal/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "10:00h. El 1º domingo de mes (inglés)",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/immaculada-concepcio-i-sant-lorenzo-ruiz-personal/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "10:00h. Excepto el 1º domingo de mes Tagalo",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/immaculada-concepcio-i-sant-lorenzo-ruiz-personal/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "18:00h. Excepto el 1º domingo de mes Tagalo",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/immaculada-concepcio-i-sant-lorenzo-ruiz-personal/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   }
+  ]
+ }
+]

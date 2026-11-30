@@ -1,0 +1,62 @@
+[
+ {
+  "comprobado": "2026-11-23",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/santa-clara/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Laborales 19:00h Jueves",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-clara/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo",
+     "festivo_precepto"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Vísperas de festivo 19:00h",
+    "vespertina_dominical": true,
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-clara/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos y Festivos 11:00h",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-clara/",
+    "comprobado": "2026-11-23",
+    "confianza": "baja"
+   }
+  ]
+ }
+]
