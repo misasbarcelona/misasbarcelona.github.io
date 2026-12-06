@@ -55,7 +55,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/horarios
           if ! git diff --cached --quiet; then git commit -q -m "Horarios actualizados ($(date -u +%F))"; fi
-          git pull --rebase -X theirs -q origin "${GITHUB_REF_NAME}"
+          git pull --rebase --autostash -X theirs -q origin "${GITHUB_REF_NAME}"
           # Lectura semanal completa: descarga entera de cada fuente (rama «fuentes»), comprobación de la web (K),
           # segunda lectura automática (C2) y huellas (M). Las usan las lecturas de Claude (D, E, L): scripts/lecturas.py.
           if [ "${{ github.event_name }}" = "schedule" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -z "${{ github.event.inputs.ids }}" ]; }; then
@@ -70,4 +70,4 @@ jobs:
           python scripts/paginas.py
           git add data/horarios data/avisos-parroquias.json p sitemap.xml robots.txt
           if ! git diff --cached --quiet; then git commit -q -m "Excel de revisión y web de horarios ($(date -u +%F))"; fi
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          bash scripts/subir.sh

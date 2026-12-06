@@ -4,7 +4,7 @@ name: comprobar
 on:
   push:
     branches: [main]
-    paths-ignore: [data/palabra/**]
+    paths-ignore: [data/palabra/**, data/estado/**, data/estadisticas/**]
   pull_request:
   workflow_dispatch:
 jobs:

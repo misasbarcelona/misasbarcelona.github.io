@@ -180,8 +180,9 @@ def translate_ca(paras):
     raise ValueError("sin traducción")
 
 
-def evangeli(day):
-    url = f"https://evangeli.net/evangeli/dia/{day:%Y-%m-%d}"
+def evangeli(day, lang="ca"):
+    """Reserva: evangeli.net (Albada Editorial), en catalán o en castellano, si la fuente principal falla."""
+    url = f"https://evangeli.net/{'evangeli' if lang == 'ca' else 'evangelio'}/dia/{day:%Y-%m-%d}"
     s = get(url)
     lit = s.select_one(".dia_liturgic")
     readings = []
@@ -220,13 +221,47 @@ def evangeli(day):
     # Orden de la misa: lecturas, salmo, (segunda lectura), evangelio.
     order = lambda r: 0 if r["kind"].startswith("1") else 1 if r["kind"].lower().startswith("salm") else 2 if r["kind"].startswith("2") else 3
     readings = [r for r in sorted(readings, key=order) if r["text"]]
-    names = {"1": "Primera lectura", "2": "Segona lectura", "t": "Evangeli"}
+    names = {"1": "Primera lectura", "2": "Segona lectura", "t": "Evangeli"} if lang == "ca" else \
+        {"1": "Primera lectura", "2": "Segunda lectura", "t": "Evangelio"}
+    readings = [r for r in readings if not r["kind"].lower().startswith(("vers", "salm", "aleluya", "al·leluia"))]
     for r in readings:
         r["kind"] = names.get(r["kind"][:1].lower(), r["kind"])
     if not readings:
-        raise ValueError("sense lectures")
+        raise ValueError("sense lectures" if lang == "ca" else "sin lecturas")
     return {"title": clean(lit.get_text(" ")) if lit else "", "url": url, "source": "evangeli.net",
             "copyright": "© Albada Editorial / evangeli.net", "readings": readings}
+
+
+GRIEGAS = re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]")
+
+
+def problemas(x, lang):
+    """Lo que le falta o tiene mal un día (lista vacía = está bien). Lo usan palabra.py y vigilante.py."""
+    if not x or not x.get("readings"):
+        return ["sin lecturas"]
+    out = []
+    rs = x["readings"]
+    if not any(r["kind"].lower().startswith("evangel") for r in rs):
+        out.append("sin evangelio")
+    if not any(not r["kind"].lower().startswith("evangel") for r in rs):
+        out.append("sin primera lectura")
+    for r in rs:
+        if not r.get("ref") or not re.search(r"\d", r["ref"]):
+            out.append(f"{r['kind']}: sin cita")
+        if not r.get("text") or sum(len(t) for t in r["text"]) < 80:
+            out.append(f"{r['kind']}: texto demasiado corto")
+        if r.get("ref") and len(r["ref"]) > 80:
+            out.append(f"{r['kind']}: la cita parece texto")
+    todo = json.dumps(x, ensure_ascii=False)
+    if GRIEGAS.search(todo):
+        out.append("letras griegas")
+    if re.search(r"&[a-z]+;|&#\d+;|#\w", todo):
+        out.append("marcas HTML o # sin limpiar")
+    if lang == "ca":
+        rf = x.get("reflection")
+        if rf and rf.get("translated") == "Apertium":
+            out.append("palabras de los Papas traducidas con Apertium (reserva)")
+    return out
 
 
 def catalan(day, es):
@@ -276,8 +311,7 @@ def main():
             x = json.loads(f.read_text())
         except json.JSONDecodeError:
             return True
-        tiene = lambda l: any(r["kind"].lower().startswith("evangel") for r in (x.get(l) or {}).get("readings", []))
-        return not tiene("es") or not tiene("ca")
+        return bool(problemas(x.get("es"), "es") or problemas(x.get("ca"), "ca"))
     repaso = [today - dt.timedelta(days=d) for d in range(KEEP_DAYS, DAYS_BACK, -1) if incompleto(today - dt.timedelta(days=d))]
     if repaso:
         print("Días del último mes que se vuelven a descargar:", ", ".join(f"{x:%Y-%m-%d}" for x in repaso))
@@ -286,20 +320,39 @@ def main():
         path = OUT / f"{day:%Y-%m-%d}.json"
         old = json.loads(path.read_text()) if path.exists() else {}
         data = {"date": f"{day:%Y-%m-%d}"}
-        for lang, fn in (("es", vatican), ("ca", lambda d: catalan(d, data.get("es")))):
-            try:
-                data[lang] = fn(day)
-                gospel = lambda x: any(r["kind"].lower().startswith("evangel") for r in (x or {}).get("readings", []))
-                if not gospel(data[lang]) and gospel(old.get(lang)):
-                    raise ValueError("sin evangelio (se queda la versión anterior, que sí lo tiene)")
-                ok += 1
-                rf = data[lang].get("reflection")
-                print(day, lang, "reflexión:", (len(rf["text"]), rf.get("translated"), rf["text"][0][:20]) if rf else None)
-                print(day, lang, [f"{r['kind']} | {r['title'][:40]} | {r['ref']} | {len(r['text'])}p {r['text'][0][:12]}…{r['text'][-1][-12:]}" for r in data[lang]["readings"]])
-            except Exception as e:
-                print(day, lang, "ERROR", e)
-                if lang in old:
-                    data[lang] = old[lang]
+        # Para cada idioma: la fuente principal; si falla o el resultado tiene algún problema, la versión que ya
+        # había (si está bien) y, si tampoco, la reserva (evangeli.net). Se queda la mejor, nunca una peor que la guardada.
+        fuentes = {"es": [("Vatican News", vatican), ("evangeli.net", lambda d: evangeli(d, "es"))],
+                   "ca": [("BCI", lambda d: catalan(d, data.get("es"))), ("evangeli.net", lambda d: evangeli(d, "ca"))]}
+        for lang in ("es", "ca"):
+            opciones = []
+            for i, (nombre, fn) in enumerate(fuentes[lang]):
+                if i and opciones and not opciones[0][1]:
+                    break  # la principal salió bien: no hace falta la reserva
+                if i:
+                    if lang in old:
+                        opciones.append((old[lang], problemas(old[lang], lang), "la versión guardada"))
+                        if not opciones[-1][1]:
+                            break
+                try:
+                    x = fn(day)
+                    pr = problemas(x, lang)
+                    if lang == "ca" and (data.get("es") or {}).get("title") and not x.get("title"):
+                        pr.append("nombre del día sin traducir")
+                    opciones.append((x, pr, nombre))
+                except Exception as e:
+                    print(day, lang, nombre, "ERROR", e)
+            if not opciones and lang in old:
+                opciones.append((old[lang], problemas(old[lang], lang), "la versión guardada"))
+            if not opciones:
+                continue
+            x, pr, nombre = min(opciones, key=lambda o: len(o[1]))  # a igualdad, la primera (orden de preferencia)
+            data[lang] = x
+            ok += 1
+            print(day, lang, "fuente:", nombre, "| problemas:", ", ".join(pr) or "ninguno")
+            rf = x.get("reflection")
+            print(day, lang, "reflexión:", (len(rf["text"]), rf.get("translated"), rf["text"][0][:20]) if rf else None)
+            print(day, lang, [f"{r['kind']} | {r['title'][:40]} | {r['ref']} | {len(r['text'])}p {r['text'][0][:12]}…{r['text'][-1][-12:]}" for r in x["readings"]])
         # Santos del día (Vatican News); en catalán, traducidos como la reflexión de los Papas.
         try:
             sa = santo(day)
