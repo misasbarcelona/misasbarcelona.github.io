@@ -7,9 +7,16 @@
   "readings": [
    {
     "kind": "Primera lectura",
-    "title": "Isaίas 61, 1-2. 10-11",
-    "ref": "El espíritu del Señor está sobre mí, porque me ha ungido y me ha enviado para anunciar la buena nueva a los pobres, a curar a los de corazón quebrantado, a proclamar el perdón a los cautivos, la libertad a los prisioneros, y a pregonar el año de gracia del Señor.",
+    "title": "",
+    "ref": "Isaías 61, 1-2. 10-11",
     "text": [
+     "El espíritu del Señor está sobre mí,",
+     "porque me ha ungido",
+     "y me ha enviado para anunciar la buena nueva a los pobres,",
+     "a curar a los de corazón quebrantado,",
+     "a proclamar el perdón a los cautivos,",
+     "la libertad a los prisioneros,",
+     "y a pregonar el año de gracia del Señor.",
      "Me alegro en el Señor con toda el alma",
      "y me lleno de júbilo en mi Dios,",
      "porque me revistió con vestiduras de salvación",
@@ -23,10 +30,19 @@
     ]
    },
    {
-    "kind": "Evangelio",
-    "title": "Juan 1, 6-8. 19-28",
-    "ref": "Hubo un hombre enviado por Dios, que se llamaba Juan. Éste vino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. Él no era la luz, sino testigo de la luz.",
+    "kind": "Segunda lectura",
+    "title": "",
+    "ref": "1 Tesalonicenses 5, 16-24",
     "text": [
+     "Hermanos: Vivan siempre alegres, oren sin cesar, den gracias en toda ocasión, pues esto es lo que Dios quiere de ustedes en Cristo Jesús. No impidan la acción del Espíritu Santo, ni desprecien el don de profecía; pero sométanlo todo a prueba y quédense con lo bueno. Absténganse de toda clase de mal. Que el Dios de la paz los santifique a ustedes en todo y que todo su ser, espíritu, alma y cuerpo, se conserve irreprochable hasta la llegada de nuestro Señor Jesucristo. El que los ha llamado es fiel y cumplirá su promesa."
+    ]
+   },
+   {
+    "kind": "Evangelio",
+    "title": "",
+    "ref": "Juan 1, 6-8. 19-28",
+    "text": [
+     "Hubo un hombre enviado por Dios, que se llamaba Juan. Éste vino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. Él no era la luz, sino testigo de la luz.",
      "Éste es el testimonio que dio Juan el Bautista, cuando los judíos enviaron desde Jerusalén a unos sacerdotes y levitas para preguntarle: “¿Quién eres tú?” Él reconoció y no negó quién era. Él afirmó: “Yo no soy el Mesías”. De nuevo le preguntaron: “¿Quién eres, pues? ¿Eres Elías?” Él les respondió: “No lo soy”. “¿Eres el profeta?” Respondió: “No”. Le dijeron: “Entonces dinos quién eres, para poder llevar una respuesta a los que nos enviaron. ¿Qué dices de ti mismo?” Juan les contestó: “Yo soy la voz que grita en el desierto: ‘Enderecen el camino del Señor’, como anunció el profeta Isaías”.",
      "Los enviados, que pertenecían a la secta de los fariseos, le preguntaron: “Entonces ¿por qué bautizas, si no eres el Mesías, ni Elías, ni el profeta?” Juan les respondió: “Yo bautizo con agua, pero en medio de ustedes hay uno, al que ustedes no conocen, alguien que viene detrás de mí, a quien yo no soy digno de desatarle las correas de sus sandalias”.",
      "Esto sucedió en Betania, en la otra orilla del Jordán, donde Juan bautizaba."
@@ -45,6 +61,78 @@
    "name": "Lucía, virgen y mártir de Siracusa",
    "text": "Santa Lucía padeció el martirio el 13 de diciembre del año 304. Se narra que durante el proceso, el juez se enamoró de sus hermosos ojos, y que ella misma se los arrancó para acabar con esa pasión, enviándolos al juez.",
    "url": "https://www.vaticannews.va/es/santos/12/13.html"
+  }
+ },
+ "ca": {
+  "title": "Tercer diumenge d'advent",
+  "url": "https://www.bible.com/bible/335/JHN.1.BCI",
+  "source": "Bíblia Catalana Interconfessional",
+  "readings": [
+   {
+    "kind": "Primera lectura",
+    "title": "Lectura del llibre d'Isaïes",
+    "ref": "Isaïes 61, 1-2. 10-11",
+    "text": [
+     "L’Esperit del Senyor Déu\nreposa sobre meu,\nperquè el Senyor m’ha ungit.\nM’ha enviat\na portar la bona nova als pobres,\na curar els cors desfets,\na proclamar als captius la llibertat\ni als presos el retorn de la llum,\na proclamar\nl’any de gràcia del Senyor,\nel dia que el nostre Déu\nfarà justícia,\na consolar\ntots els qui estan de dol,",
+     "Aclamo el Senyor ple de goig,\nla meva ànima celebra el meu Déu,\nque m’ha mudat\namb vestits de salvació,\nm’ha cobert\namb un mantell de justícia,\ncom el nuvi coronat amb la diadema,\ncom la núvia adornada amb joiells.\nCom la terra fa créixer la brotada\ni el jardí fa germinar la llavor,\nel Senyor Déu farà germinar\nla justícia i la lloança\ndavant de tots els pobles."
+    ]
+   },
+   {
+    "kind": "Segona lectura",
+    "title": "Lectura de la primera carta de sant Pau als cristians de Tessalònica",
+    "ref": "1 Tessalonicencs 5, 16-24",
+    "text": [
+     "Viviu sempre contents, pregueu contínuament,",
+     "doneu gràcies en tota ocasió. Això és el que Déu vol de vosaltres en Jesucrist.",
+     "No sufoqueu l’Esperit, no menyspreeu els dons de profecia. Examineu-ho tot i quedeu-vos amb el que és bo.",
+     "Allunyeu-vos de tota mena de mal.",
+     "Que el mateix Déu de la pau us santifiqui plenament i conservi totalment irreprensibles el vostre esperit, la vostra ànima i el vostre cos per al dia de la vinguda de nostre Senyor Jesucrist. El qui us crida és fidel, i ell mateix ho durà a terme."
+    ]
+   },
+   {
+    "kind": "Evangeli",
+    "title": "Lectura de l'evangeli segons sant Joan",
+    "ref": "Joan 1, 6-8. 19-28",
+    "text": [
+     "Déu envià un home que es deia Joan.\n– Vingué com a testimoni\na donar testimoni de la llum,\nperquè per ell tothom cregués.\nEll no era la llum,",
+     "venia solament a donar-ne testimoni.",
+     "Aquest és el testimoni que Joan va donar quan els jueus li enviaren sacerdots i levites des de Jerusalem a interrogar-lo. Li preguntaren:",
+     "– Qui ets, tu?",
+     "Ell no es va negar a respondre i confessà clarament:",
+     "– Jo no sóc el Messies.",
+     "Ells li preguntaren:",
+     "– Qui ets, doncs? Elies?",
+     "Els respon:",
+     "– No el sóc.",
+     "– Ets el Profeta?",
+     "Respongué:",
+     "– No.",
+     "Llavors li digueren:",
+     "– Doncs qui ets, tu? Què hem de respondre als qui ens han enviat? Què dius de tu mateix?",
+     "Ell va declarar:",
+     "– Sóc la veu d’un que crida en el desert: Adreceu el camí del Senyor. Així ho va dir el profeta Isaïes.",
+     "Alguns dels enviats, que eren dels fariseus, li van fer aquesta altra pregunta:",
+     "– Per què bateges, doncs, si no ets el Messies, ni Elies, ni el Profeta?",
+     "Joan els respongué:",
+     "– Jo batejo només amb aigua; però enmig vostre hi ha el qui vosaltres no coneixeu, el qui ve després de mi, i jo no sóc digne ni de deslligar-li les corretges de les sandàlies.",
+     "Això va passar a Betània, a l’altra banda del Jordà, on Joan batejava."
+    ]
+   }
+  ],
+  "reflection": {
+   "heading": "Les paraules dels Papes",
+   "text": [
+    "L'Evangeli ens parla de Joan el Baptista, (…) i ens el descriu com a «veu del qui crida al desert» (v. 3). El desert, lloc buit, on no es comunica, i la veu, mig per parlar, semblen dues imatges contradictòries, però al Baptista es conjuguen.",
+    "El desert. Joan predica allà, a la vora del riu Jordà, prop del punt en què el seu poble, molts segles abans, va entrar a la terra promesa (cf. Jos 3,1-17). Fent així és com si digués: per escoltar Déu hem de tornar al lloc on durant quaranta anys Ell va acompanyar, protegir i educar el seu poble, al desert. Aquest és el lloc del silenci i de l'essencialitat, on un no es pot permetre entretenir-se amb coses inútils, sinó que cal concentrar-se en allò que és indispensable per viure.",
+    "I això és un reclam sempre actual: per procedir en el camí de la vida cal desposseir-se del “de més”, perquè viure bé no vol dir omplir-se de coses inútils, sinó alliberar-se del que és superflu, per excavar en profunditat dins un mateix, per captar allò que és veritablement important davant Déu. Només si, a través del silenci i la pregària fem espai a Jesús, que és la Paraula del Pare, sabrem alliberar-nos de la contaminació de les paraules vanes i de la xerrameca. El silenci i la sobrietat –en les paraules, en l'ús de les coses, dels mitjans i de les xarxes– no són només “adorns” o virtuts, són elements essencials de la vida cristiana. (Papa Francesc, Àngelus, 10 de desembre de 2023)."
+   ],
+   "translated": "Google Translate"
+  },
+  "saint": {
+   "name": "Llúcia, verge i màrtir de Siracusa",
+   "text": "Santa Llúcia va patir el martiri el 13 de desembre de l'any 304. Es narra que durant el procés, el jutge es va enamorar dels seus bells ulls, i que ella mateixa se'ls va arrencar per acabar amb aquesta passió, enviant-los al jutge.",
+   "url": "https://www.vaticannews.va/es/santos/12/13.html",
+   "translated": "Google Translate"
   }
  }
 }

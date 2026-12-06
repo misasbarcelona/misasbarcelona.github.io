@@ -7,9 +7,19 @@
   "readings": [
    {
     "kind": "Primera lectura",
-    "title": "Isaίas 63, 16b-17. 19b; 64, 2b-7",
-    "ref": "Tú, Señor, eres nuestro padre y nuestro redentor; ése es tu nombre desde siempre. ¿Por qué, Señor, nos has permitido alejarnos de tus mandamientos y dejas endurecer nuestro corazón hasta el punto de no temerte? Vuélvete, por amor a tus siervos, a las tribus que son tu heredad. Ojalá rasgaras los cielos y bajaras, estremeciendo las montañas con tu presencia.",
+    "title": "",
+    "ref": "Isaías 63, 16b-17. 19b; 64, 2b-7",
     "text": [
+     "Tú, Señor, eres nuestro padre y nuestro redentor;",
+     "ése es tu nombre desde siempre.",
+     "¿Por qué, Señor, nos has permitido alejarnos de tus",
+     "mandamientos",
+     "y dejas endurecer nuestro corazón",
+     "hasta el punto de no temerte?",
+     "Vuélvete, por amor a tus siervos,",
+     "a las tribus que son tu heredad.",
+     "Ojalá rasgaras los cielos y bajaras,",
+     "estremeciendo las montañas con tu presencia.",
      "Descendiste y los montes se estremecieron con tu presencia.",
      "Jamás se oyó decir, ni nadie vio jamás",
      "que otro Dios, fuera de ti,",
@@ -34,10 +44,19 @@
    },
    {
     "kind": "Segunda lectura",
-    "title": "1 Corintios 1, 3-9",
-    "ref": "Hermanos: Les deseamos la gracia y la paz de parte de Dios, nuestro Padre, y de Cristo Jesús, el Señor.",
+    "title": "",
+    "ref": "1 Corintios 1, 3-9",
     "text": [
+     "Hermanos: Les deseamos la gracia y la paz de parte de Dios, nuestro Padre, y de Cristo Jesús, el Señor.",
      "Continuamente agradezco a mi Dios los dones divinos que les ha concedido a ustedes por medio de Cristo Jesús, ya que por él los ha enriquecido con abundancia en todo lo que se refiere a la palabra y al conocimiento; porque el testimonio que damos de Cristo ha sido confirmado en ustedes a tal grado, que no carecen de ningún don, ustedes, los que esperan la manifestación de nuestro Señor Jesucristo. Él los hará permanecer irreprochables hasta el fin, hasta el día de su advenimiento. Dios es quien los ha llamado a la unión con su Hijo Jesucristo, y Dios es fiel."
+    ]
+   },
+   {
+    "kind": "Evangelio",
+    "title": "",
+    "ref": "Marcos 13, 33-37",
+    "text": [
+     "En aquel tiempo, Jesús dijo a sus discípulos: “Velen y estén preparados, porque no saben cuándo llegará el momento. Así como un hombre que se va de viaje, deja su casa y encomienda a cada quien lo que debe hacer y encarga al portero que esté velando, así también velen ustedes, pues no saben a qué hora va a regresar el dueño de la casa: si al anochecer, a la medianoche, al canto del gallo o a la madrugada. No vaya a suceder que llegue de repente y los halle durmiendo. Lo que les digo a ustedes, lo digo para todos: permanezcan alerta”."
     ]
    }
   ],
@@ -51,6 +70,53 @@
    "name": "Saturnino, mártir en la via Salaria nueva",
    "text": "Es uno de los infinitos mártires de los primeros siglos. De Saturnino, originario de Cartago, habla el Papa San Dámaso, que recuerda su exilio en Roma a causa de su fe bajo el emperador Decio y, por lo tanto, su muerte cruel acaecida en el 304 bajo Maximiano.",
    "url": "https://www.vaticannews.va/es/santos/11/29.html"
+  }
+ },
+ "ca": {
+  "title": "Primer Diumenge d'Advent",
+  "url": "https://www.bible.com/bible/335/MRK.13.BCI",
+  "source": "Bíblia Catalana Interconfessional",
+  "readings": [
+   {
+    "kind": "Primera lectura",
+    "title": "Lectura del llibre d'Isaïes",
+    "ref": "Isaïes 63, 16b-17. 19b; 64, 2b-7",
+    "text": [
+     "Tu ets el nostre pare,\nperquè Abraham no sap qui som\ni Jacob no ens ha conegut.\nTu, Senyor, ets el nostre pare;\ndes de sempre, el teu nom és\n«Redemptor nostre».\nSenyor, per què permets\nque ens desviem del teu camí,\nque el nostre cor s’endureixi\ni no et veneri?\nReconcilia’t amb nosaltres,\nque som servents teus:\nsom el poble que tens per heretat.",
+     "Des de fa temps ja no ens governes,\ni nosaltres ja no portem el teu nom.\nOh, si esquincessis el cel i baixessis!\nAl teu davant\nes fondrien les muntanyes!",
+     "quan fessis prodigis\ninesperats i terribles.\nBaixaries, i les muntanyes\nes fondrien davant teu.\nMai no s’ha sentit a dir;\ncap orella no ha sentit\nni cap ull ha vist mai\nun altre Déu, fora de tu,\nque afavorís així\nels qui confien en ell!\nPerò ara has colpit\nels qui amb goig obraven el bé\ni es recordaven dels teus camins.\nTu t’has irritat\ni nosaltres ens hem desviat,\nper més que seguir-te\nera sempre la nostra salvació.\nTots som ara com gent impura,\nles nostres bones obres són\ncom una roba tacada d’impureses.\nEns hem marcit com la fulla caiguda\ni les nostres culpes\nse’ns emporten com el vent.\nNingú no invoca el teu nom\nni es desvetlla per recórrer a tu.\nEns amagues la teva mirada\ni permets que ens fonguem\nper les nostres culpes.\nPerò malgrat tot, Senyor,\ntu ets el nostre pare.\nNosaltres som l’argila,\ni tu, el terrisser:\ntots som obra de les teves mans."
+    ]
+   },
+   {
+    "kind": "Segona lectura",
+    "title": "Lectura de la primera carta de sant Pau als cristians de Corint",
+    "ref": "1 Corintis 1, 3-9",
+    "text": [
+     "Us desitgem la gràcia i la pau de part de Déu, el nostre Pare, i de Jesucrist, el Senyor.",
+     "Sempre dono gràcies al meu Déu per vosaltres, pensant en la gràcia que ell us ha concedit en Jesucrist, en qui heu rebut tota mena de riqueses, tant de paraula com de coneixement. I és que el testimoni de Crist s’ha refermat tant entre vosaltres, que no us manca cap mena de do, mentre espereu la seva manifestació. Déu també us mantindrà ferms fins a la fi, perquè el dia que vindrà nostre Senyor Jesucrist sigueu trobats irreprensibles. Déu és fidel, i és ell qui us ha cridat a viure en comunió amb el seu Fill Jesucrist, Senyor nostre."
+    ]
+   },
+   {
+    "kind": "Evangeli",
+    "title": "Lectura de l'evangeli segons sant Marc",
+    "ref": "Marc 13, 33-37",
+    "text": [
+     "»Estigueu alerta, vetlleu, perquè no sabeu quan serà el moment. Passa com amb un home que se’n va a terres llunyanes. Deixa casa seva, després de donar facultats als seus servents i confiar a cada un la seva tasca; i al porter li mana que vetlli. Vetlleu, doncs, perquè no sabeu quan vindrà l’amo de la casa: al vespre, a mitjanit, al cant del gall o a la matinada; no fos cas que arribés sobtadament i us trobés dormint. El que us dic a vosaltres, ho dic a tothom: Vetlleu!"
+    ]
+   }
+  ],
+  "reflection": {
+   "heading": "Les paraules dels Papes",
+   "text": [
+    "L'Evangeli de Marc ens va proposar avui la part final de l'últim discurs de Jesús, que es concentra en una sola paraula: “Vigileu!”. El Senyor la repeteix quatre vegades en cinc versets (cf. Mc 13,33-35.37). És important estar vigilants, perquè un error de la vida és perdre's en mil coses i no adonar-se de Déu. Sant Agustí deia: «Timeu Iesum transeuntem» (Sermones, 88,14,13), “Tinc por que Jesús passi i no me n'adoni”. Atrets pels nostres interessos― tots els dies experimentem això ―i distrets per tantes vanitats, correm el risc de perdre allò essencial. Per això avui el Senyor repeteix «a tots: estigueu vigilants!» (Mc 13,37). Vigileu, estigueu atents. Però, si cal vigilar, això vol dir que és de nit. Sí, ara no vivim al dia, sinó a l'espera del dia, enmig de la foscor i els treballs. Arribarà el dia quan estiguem amb el Senyor. Vindrà, no ens desanimem. Passarà la nit, apareixerà el Senyor; Ell, que va morir a la creu per nosaltres, ens jutjarà. Estar vigilants és esperar això, és no deixar-se portar pel desànim, i això s'anomena viure a l'esperança. Així com abans de néixer ens esperaven els qui ens estimaven, ara ens espera l'Amor mateix. I si ens esperen al Cel, per què viure amb pretensions terrenals? (…) Tot passa. Estiguin vigilants, diu el Senyor. (Papa Francesc, Homilia, Basílica de Sant Pere, 29 de novembre de 2020)"
+   ],
+   "translated": "Google Translate"
+  },
+  "saint": {
+   "name": "Saturnino, màrtir a la via Salària nova",
+   "text": "És un dels infinits màrtirs dels primers segles. De Saturnino, originari de Cartago, parla el Papa Sant Dàmas, que recorda el seu exili a Roma a causa de la seva fe sota l'emperador Decio i, per tant, la seva mort cruel esdevinguda el 304 sota Maximià.",
+   "url": "https://www.vaticannews.va/es/santos/11/29.html",
+   "translated": "Google Translate"
   }
  }
 }
