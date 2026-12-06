@@ -3,20 +3,13 @@
  "revisados": 5,
  "actualizados": [],
  "cambios": [],
- "caidas": [
-  {
-   "id": "BCN0092",
-   "nombre": "Església de Sant Sever i Sant Vicenç de Paül",
-   "fuente": "OSM",
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  }
- ],
+ "caidas": [],
  "discrepancias": [],
  "sin_horario": [
   {
    "id": "BCN0092",
    "nombre": "Església de Sant Sever i Sant Vicenç de Paül",
-   "motivo": "OSM: error: Expecting value: line 1 column 1 (char 0)"
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
   }
  ],
  "pendientes": [],
@@ -29,5 +22,5 @@
    ]
   }
  ],
- "osm": "OpenStreetMap: 0 iglesias católicas en la zona, 0 con horario de misas"
+ "osm": "OpenStreetMap: 542 iglesias católicas en la zona, 13 con horario de misas"
 }

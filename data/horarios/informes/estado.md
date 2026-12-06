@@ -20,8 +20,7 @@
 - Sant Martí del Clot (BCN0240)
 - Santa Teresa de l'Infant Jesús (BCN0284)
 
-## Webs que fallan (49)
-- Església de Sant Sever i Sant Vicenç de Paül (BCN0092) · OSM: Expecting value: line 1 column 1 (char 0)
+## Webs que fallan (48)
 - Basílica dels Sants Just i Pastor (BCN0008) · F1: Remote end closed connection without response
 - Capella de Sant Josep (BCN0024) · F1: <urlopen error [Errno 111] Connection refused>
 - Centre Cristià dels Universitaris (CCU) (BCN0037) · F1: <urlopen error [Errno -5] No address associated with hostname>
@@ -74,7 +73,7 @@
 ## Templos sin horario (245)
 
 ### Iglesia (94)
-- Església de Sant Sever i Sant Vicenç de Paül (BCN0092): OSM: error: Expecting value: line 1 column 1 (char 0)
+- Església de Sant Sever i Sant Vicenç de Paül (BCN0092): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Associació Cultural Catòlica Cristiana  i Social Conesti (BCN0001): OSM: no está en OpenStreetMap
 - Caputxins de Sarrià (BCN0032): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Casa Asil de Sant Andreu (BCN0033): OSM: no está en OpenStreetMap

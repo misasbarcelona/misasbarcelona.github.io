@@ -858,7 +858,7 @@
    "intentos": [
     {
      "fuente": "OSM",
-     "resultado": "error: Expecting value: line 1 column 1 (char 0)"
+     "resultado": "OpenStreetMap no tiene horario de misas para este templo"
     }
    ],
    "aviso": "Los horarios pueden cambiar en festivos, en verano y en Navidad o Semana Santa. Confírmalos con la parroquia.",
