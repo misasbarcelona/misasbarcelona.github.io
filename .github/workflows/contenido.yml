@@ -1,9 +1,9 @@
 name: contenido
-# Descarga las lecturas del día (dos veces al día) y, si cambian los scripts, las oraciones del Rosario.
+# Descarga las lecturas del día (cuatro veces al día, por si alguna se retrasa o falla) y, si cambian los scripts,
+# las oraciones del Rosario. Cada vez prepara de 3 días antes a 7 después, así que un fallo suelto no se nota.
 on:
   schedule:
-    - cron: "15 2 * * *"
-    - cron: "15 14 * * *"
+    - cron: "17 1,7,13,19 * * *"
   workflow_dispatch:
   push:
     paths: [scripts/palabra.py, scripts/bci.py, scripts/oraciones.py, .github/workflows/contenido.yml]
@@ -28,5 +28,4 @@ jobs:
           git add data/palabra data/oraciones.js 2>/dev/null || true
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -m "Lecturas y oraciones actualizadas ($(date -u +%F))"
-          git pull --rebase -q origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          bash scripts/subir.sh

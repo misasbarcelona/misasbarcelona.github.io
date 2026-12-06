@@ -15,7 +15,7 @@ desde la rama `main`: https://misasbarcelona.github.io/.
 - Todo con Guillem se habla y se escribe en **castellano**. La web está en castellano y catalán.
 - **Nada de IA en la web**: ni Gemini ni otra. El chat funciona con reglas (`parseQuery` en `app.js`) y **no se toca**.
 - **Repaso semanal con doble verificación** (25/11/2026, decisiones de Guillem). Cada lunes:
-  1. 4:30, GitHub (`horarios`): lectura automática **C**; descarga entera de cada fuente a la rama `fuentes` (`scripts/fuentes_texto.py`); segunda lectura automática **C2** (mismas reglas sobre la página entera); comprobación de la web **K** (salen la calle o el nombre); huella del texto: si cambia, **M** = «Sí».
+  1. Domingo 19:17 (hora de Madrid), GitHub (`horarios`), con una reserva el lunes a las 4:30 que no hace nada si la del domingo ya terminó (las programadas de GitHub llegan a veces con 10 horas de retraso): lectura automática **C**; descarga entera de cada fuente a la rama `fuentes` (`scripts/fuentes_texto.py`); segunda lectura automática **C2** (mismas reglas sobre la página entera); comprobación de la web **K** (salen la calle o el nombre); huella del texto: si cambia, **M** = «Sí».
   2. 7:00, tarea programada de Claude (sesión 1): comprueba la web (**L**: Sí/No) y hace la segunda lectura **D** de los templos con la fuente cambiada (`scripts/lecturas.py`).
   3. 9:00, tarea programada de Claude (sesión 2, distinta): tercera lectura **E** a ciegas (sin mirar C ni D).
   4. La sesión 2 **publica sola** (fusiona la PR a `main`; Guillem no tiene que decir «publica»). Amarillos y rojos no frenan la publicación: la web ya los muestra como «sin verificar».
@@ -62,12 +62,15 @@ desde la rama `main`: https://misasbarcelona.github.io/.
 
 | Acción | Cuándo | Qué hace |
 |---|---|---|
-| `horarios` | Lunes 03:30 UTC | Lee las fuentes de cada templo, actualiza `data/horarios/`, el Excel de revisión, la web de horarios y las páginas `p/`. |
-| `revision` | Cuando se sube `data/horarios/Horarios_revision.xlsx` | Aplica las columnas D y E (segunda y tercera lectura) y el semáforo de fiabilidad y regenera las páginas `p/`. |
-| `contenido` | Dos veces al día | Descarga las lecturas (`data/palabra/`) y las oraciones. |
+| `horarios` | Domingo 18:17 UTC (reserva: lunes 03:30 UTC) | Lee las fuentes de cada templo, actualiza `data/horarios/`, el Excel de revisión, la web de horarios y las páginas `p/`. |
+| `revision` | Cuando se sube `data/horarios/Horarios_revision.xlsx` (o cambia la propia acción) | Aplica las columnas D y E (segunda y tercera lectura) y el semáforo de fiabilidad y regenera las páginas `p/`. |
+| `contenido` | Cuatro veces al día | Descarga las lecturas (`data/palabra/`) y las oraciones. Castellano de Vatican News y catalán de la BCI; si fallan o salen incompletos, se queda la versión guardada si está bien y, si no, evangeli.net como reserva. Nunca cambia un día bueno por uno peor (regla `problemas` de `palabra.py`) y vuelve a descargar los días del último mes que faltan o tienen algún problema. |
 | `citas` | Al cambiar `scripts/citas.py` | Citas bíblicas de Voluntariado. |
 | `comprobar` | En cada PR y cada cambio en `main` | Revisa la sintaxis y abre la web en un navegador de prueba. **Si sale en rojo, no fusionar.** |
+| `vigilante` | Tres veces al día (5:47, 11:47 y 17:47 UTC) | Comprueba la Palabra (de ayer a dentro de 3 días), que la web enseñe el último Excel, la antigüedad de la lectura semanal, las horas, las demás acciones y la web publicada (`scripts/vigilante.py`). Si algo falla, relanza la acción que lo arregla y abre un aviso en GitHub («Aviso automático: algo falla en Misas Barcelona») que se cierra solo. Escribe `data/estado/salud.json` para el panel. No se ejecuta en local: con la sesión de GitHub abierta relanzaría acciones de verdad. |
 | `estadisticas` | Cada día 03:00 UTC | Guarda los totales de GoatCounter (cuenta `misasbarcelona`, secreto `GOATCOUNTER_TOKEN` de solo lectura) en `data/estadisticas/goatcounter.json` para el panel del proyecto. Solo cifras agregadas. |
+
+Todas las acciones suben sus cambios con `scripts/subir.sh`, que vuelve a intentarlo si otra acción ha subido algo a la vez.
 
 El contenedor de Claude no puede abrir las webs de las parroquias ni el mapa: por eso los datos se descargan en GitHub Actions.
 

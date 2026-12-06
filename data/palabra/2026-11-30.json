@@ -7,9 +7,10 @@
   "readings": [
    {
     "kind": "Primera lectura",
-    "title": "Romanos 10, 9-18",
-    "ref": "Hermanos: Basta que cada uno declare con su boca que Jesús es el Señor y que crea en su corazón que Dios lo resucitó de entre los muertos, para que pueda salvarse. En efecto, hay que creer con el corazón para alcanzar la santidad y declarar con la boca para alcanzar la salvación.",
+    "title": "",
+    "ref": "Romanos 10, 9-18",
     "text": [
+     "Hermanos: Basta que cada uno declare con su boca que Jesús es el Señor y que crea en su corazón que Dios lo resucitó de entre los muertos, para que pueda salvarse. En efecto, hay que creer con el corazón para alcanzar la santidad y declarar con la boca para alcanzar la salvación.",
      "Por eso dice la Escritura: Ninguno que crea en él quedará defraudado, porque no existe diferencia entre judío y no judío, ya que uno mismo es el Señor de todos, espléndido con todos los que lo invocan, pues todo el que invoque al Señor como a su Dios, será salvado por él.",
      "Ahora bien, ¿cómo van a invocar al Señor, si no creen en él? ¿Y cómo van a creer en él, si no han oído hablar de él? ¿Y cómo van a oír hablar de él, si no hay nadie que se lo anuncie? ¿Y cómo va a haber quienes lo anuncien, si no son enviados? Por eso dice la Escritura: ¡Qué hermoso es ver correr sobre los montes al mensajero que trae buenas noticias!",
      "Sin embargo, no todos han creído en el Evangelio. Ya lo dijo Isaías: Señor, ¿quién ha creído en nuestra predicación? Por lo tanto, la fe viene de la predicación y la predicación consiste en anunciar la palabra de Cristo.",
@@ -18,9 +19,10 @@
    },
    {
     "kind": "Evangelio",
-    "title": "Mateo 4, 18-22",
-    "ref": "Una vez que Jesús caminaba por la ribera del mar de Galilea, vio a dos hermanos, Simón, llamado después Pedro, y Andrés, los cuales estaban echando las redes al mar, porque eran pescadores. Jesús les dijo: “Síganme y los haré pescadores de hombres”. Ellos inmediatamente dejaron las redes y lo siguieron.",
+    "title": "",
+    "ref": "Mateo 4, 18-22",
     "text": [
+     "Una vez que Jesús caminaba por la ribera del mar de Galilea, vio a dos hermanos, Simón, llamado después Pedro, y Andrés, los cuales estaban echando las redes al mar, porque eran pescadores. Jesús les dijo: “Síganme y los haré pescadores de hombres”. Ellos inmediatamente dejaron las redes y lo siguieron.",
      "Pasando más adelante, vio a otros dos hermanos, Santiago y Juan, hijos de Zebedeo, que estaban con su padre en la barca, remendando las redes, y los llamó también. Ellos, dejando enseguida la barca y a su padre, lo siguieron."
     ]
    }
@@ -35,6 +37,46 @@
    "name": "Andrés, apóstol",
    "text": "San Andrés Apóstol es el Santo Patrón de la Iglesia Ortodoxa de Constantinopla. Hermano de Simón Pedro, se distingue entre los santos por haber sido el primero que recibió la llamada de Jesús, y haber recibido el martirio en una cruz decusata.",
    "url": "https://www.vaticannews.va/es/santos/11/30.html"
+  }
+ },
+ "ca": {
+  "title": "Festa de Sant Andreu, Apòstol",
+  "url": "https://www.bible.com/bible/335/MAT.4.BCI",
+  "source": "Bíblia Catalana Interconfessional",
+  "readings": [
+   {
+    "kind": "Primera lectura",
+    "title": "Lectura de la carta de sant Pau als cristians de Roma",
+    "ref": "Romans 10, 9-18",
+    "text": [
+     "Si amb els llavis confesses que Jesús és el Senyor i creus en el teu cor que Déu l’ha ressuscitat d’entre els morts, seràs salvat. Qui creu de cor, rep la justícia; qui confessa amb els llavis, obté la salvació. Diu l’Escriptura: Cap dels qui creuen en ell no quedarà confós. No hi ha, doncs, diferència entre els jueus i els no jueus, ja que tots tenen el mateix Senyor, generós amb tothom qui l’invoca. En efecte, tots els qui invoquin el nom del Senyor se salvaran.",
+     "Ara bé, com podran invocar-lo, si no hi creuen? I com creuran en ell, si no n’han sentit parlar? I com en sentiran parlar, si ningú no l’anuncia? I qui el podrà anunciar, si ningú no és enviat? Ja ho diu l’Escriptura: Que en són, de bonics, els peus dels missatgers de bones noves! Però no tots han estat obedients a la bona nova de l’evangeli. Així ho diu Isaïes: Senyor, ¿qui ha cregut allò que ha escoltat de nosaltres? La fe ve, doncs, de l’escolta, i l’escolta arriba per la predicació de la paraula de Crist. Ara bé, jo pregunto: És que no l’han escoltada? I tant que sí! El seu anunci s’ha escampat a tota la terra, i les seves paraules, fins als límits del món."
+    ]
+   },
+   {
+    "kind": "Evangeli",
+    "title": "Lectura de l'evangeli segons sant Mateu",
+    "ref": "Mateu 4, 18-22",
+    "text": [
+     "Tot caminant vora el llac de Galilea, veié dos germans, Simó, l’anomenat Pere, i el seu germà Andreu, que tiraven les xarxes a l’aigua. Eren pescadors. Jesús els diu:",
+     "– Veniu amb mi i us faré pescadors d’homes.",
+     "Ells immediatament deixaren les xarxes i el van seguir.",
+     "Una mica més enllà veié altres dos germans, Jaume, fill de Zebedeu, i el seu germà Joan. Eren a la barca amb Zebedeu, el seu pare, repassant les xarxes, i Jesús els va cridar. Ells immediatament deixaren la barca i el pare i el van seguir."
+    ]
+   }
+  ],
+  "reflection": {
+   "heading": "Les paraules dels Papes",
+   "text": [
+    "A qui va començar Jesús a parlar? L'Evangeli diu que «passejant al costat del mar de Galilea va veure dos germans […] que estaven tirant la xarxa al mar, ja que eren pescadors. Els digué: “Veniu darrere meu i us faré pescadors d'homes”» (Mt 4,18-19). Els primers destinataris de la trucada van ser pescadors; no persones acuradament seleccionades sobre la base de les seves habilitats, ni homes piadosos que estaven al temple resant, sinó persones comunes i corrents que treballaven. Evidenciem allò que Jesús els va dir: us faré pescadors d'homes. Parla als pescadors i utilitza un llenguatge comprensible per a ells. Els atrau a partir de la pròpia vida. Els truca on són i com són, per involucrar-los en la mateixa missió. «Immediatament van deixar les xarxes i el van seguir» (v. 20). Per què immediatament? Senzillament perquè es van sentir atrets. No foren ràpids i disposats perquè havien rebut una ordre, sinó perquè havien estat atrets per l'amor. Els bons compromisos no són suficients per seguir Jesús, sinó que cal escoltar la seva crida cada dia. Només Ell, que ens coneix i estima fins al final, ens fa sortir al mar de la vida. Com ho va fer amb aquells deixebles que ho van escoltar. Per això necessitem la vostra Paraula: enmig de tantes paraules diàries, necessitem escoltar aquesta Paraula que no ens parla de coses, sinó que ens parla de vida. (Papa Francesc, Homilia, 26 de gener de 2020)"
+   ],
+   "translated": "Google Translate"
+  },
+  "saint": {
+   "name": "Andreu, apòstol",
+   "text": "Sant Andreu Apòstol és el Sant Patró de l'Església Ortodoxa de Constantinoble. Germà de Simó Pere, es distingeix entre els sants per haver estat el primer que va rebre la crida de Jesús, i haver rebut el martiri en una creu decusata.",
+   "url": "https://www.vaticannews.va/es/santos/11/30.html",
+   "translated": "Google Translate"
   }
  }
 }

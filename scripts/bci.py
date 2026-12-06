@@ -142,6 +142,12 @@ def book_key(book):
     """Nombre del libro tal como está en BOOKS; tolera letras repetidas por error («1 TTesalonicenses»)."""
     if book in BOOKS:
         return book
+    # «Eclesiástico (Sirácide)»: se prueba el nombre sin el paréntesis y el del paréntesis.
+    m = re.fullmatch(r"(.+?)\s*\((.+)\)", book)
+    if m:
+        for b in m.groups():
+            if book_key(b.strip()) in BOOKS:
+                return book_key(b.strip())
     squash = lambda s: re.sub(r"(\w)\1+", r"\1", s)
     for k in BOOKS:
         if squash(k) == squash(book):
