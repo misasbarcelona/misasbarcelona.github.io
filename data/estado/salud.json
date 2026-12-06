@@ -1,0 +1,160 @@
+{
+ "generado": "2026-12-06T17:15+00:00",
+ "estado": "ok",
+ "problemas": 0,
+ "comprobaciones": [
+  {
+   "area": "Palabra",
+   "nombre": "Palabra de ayer a dentro de 3 días",
+   "estado": "ok",
+   "detalle": "Completa en castellano y catalán",
+   "enlace": null
+  },
+  {
+   "area": "Horarios",
+   "nombre": "Horas válidas en la web",
+   "estado": "ok",
+   "detalle": "Todas las horas son correctas",
+   "enlace": null
+  },
+  {
+   "area": "Horarios",
+   "nombre": "Lectura semanal de las fuentes",
+   "estado": "ok",
+   "detalle": "Última: 2026-11-30 (hace 6 días)",
+   "enlace": null
+  },
+  {
+   "area": "Horarios",
+   "nombre": "La web enseña el último Excel",
+   "estado": "ok",
+   "detalle": "Coinciden",
+   "enlace": null
+  },
+  {
+   "area": "Tareas",
+   "nombre": "Acciones de GitHub",
+   "estado": "ok",
+   "detalle": "La última ejecución de cada una salió bien",
+   "enlace": null
+  },
+  {
+   "area": "Web",
+   "nombre": "La web publicada está al día",
+   "estado": "ok",
+   "detalle": "Igual que en el repositorio",
+   "enlace": null
+  },
+  {
+   "area": "Web",
+   "nombre": "La Palabra de hoy se descarga desde la web",
+   "estado": "ok",
+   "detalle": "HTTP 200",
+   "enlace": null
+  }
+ ],
+ "arreglos": [],
+ "palabra": [
+  {
+   "fecha": "2026-12-05",
+   "es": "ok",
+   "fuente_es": "Vatican News",
+   "papas_es": true,
+   "ca": "ok",
+   "fuente_ca": "Bíblia Catalana Interconfessional",
+   "papas_ca": true
+  },
+  {
+   "fecha": "2026-12-06",
+   "es": "ok",
+   "fuente_es": "Vatican News",
+   "papas_es": true,
+   "ca": "ok",
+   "fuente_ca": "Bíblia Catalana Interconfessional",
+   "papas_ca": true
+  },
+  {
+   "fecha": "2026-12-07",
+   "es": "ok",
+   "fuente_es": "Vatican News",
+   "papas_es": true,
+   "ca": "ok",
+   "fuente_ca": "Bíblia Catalana Interconfessional",
+   "papas_ca": true
+  },
+  {
+   "fecha": "2026-12-08",
+   "es": "ok",
+   "fuente_es": "Vatican News",
+   "papas_es": true,
+   "ca": "ok",
+   "fuente_ca": "Bíblia Catalana Interconfessional",
+   "papas_ca": true
+  },
+  {
+   "fecha": "2026-12-09",
+   "es": "ok",
+   "fuente_es": "Vatican News",
+   "papas_es": true,
+   "ca": "ok",
+   "fuente_ca": "Bíblia Catalana Interconfessional",
+   "papas_ca": true
+  }
+ ],
+ "horarios": {
+  "verificado": "2026-11-30",
+  "templos": 459,
+  "verdes": 142,
+  "rojos": 50,
+  "sin_horario": 227,
+  "por_estado": {
+   "no_coinciden": 50,
+   "sin_horario": 227,
+   "fiable": 37,
+   "web_pendiente": 37,
+   "fiable_de": 105,
+   "sin_revisar": 2,
+   "web_dudosa": 1
+  },
+  "web_al_dia": true
+ },
+ "tareas": [
+  {
+   "accion": "contenido",
+   "fecha": "2026-12-06T17:14:20Z",
+   "resultado": "success",
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/47677846315"
+  },
+  {
+   "accion": "horarios",
+   "fecha": "2026-12-06T17:15:11Z",
+   "resultado": "success",
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/47677846226"
+  },
+  {
+   "accion": "revision",
+   "fecha": "2026-12-06T17:15:21Z",
+   "resultado": "success",
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/47677846305"
+  },
+  {
+   "accion": "estadisticas",
+   "fecha": "2026-12-06T11:13:07Z",
+   "resultado": "success",
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/47642601124"
+  },
+  {
+   "accion": "comprobar",
+   "fecha": "2026-12-06T17:14:32Z",
+   "resultado": "success",
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/47677846264"
+  },
+  {
+   "accion": "pages build and deployment",
+   "fecha": "2026-12-06T17:15:39Z",
+   "resultado": "success",
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/47677969919"
+  }
+ ],
+ "web_publicada_al_dia": true
+}
