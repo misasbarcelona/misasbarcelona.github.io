@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-06",
+ "revisados": 5,
+ "actualizados": [],
+ "cambios": [],
+ "caidas": [
+  {
+   "id": "BCN0092",
+   "nombre": "Església de Sant Sever i Sant Vicenç de Paül",
+   "fuente": "OSM",
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "discrepancias": [],
+ "sin_horario": [
+  {
+   "id": "BCN0092",
+   "nombre": "Església de Sant Sever i Sant Vicenç de Paül",
+   "motivo": "OSM: error: Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "pendientes": [],
+ "sospechosos": [
+  {
+   "id": "BCN0003",
+   "nombre": "Basílica de la Puríssima Concepció",
+   "motivos": [
+    "hora fuera de 06:00–23:00: adoracion 01:00"
+   ]
+  }
+ ],
+ "osm": "OpenStreetMap: 0 iglesias católicas en la zona, 0 con horario de misas"
+}
