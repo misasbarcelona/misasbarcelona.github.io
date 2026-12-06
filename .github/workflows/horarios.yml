@@ -2,8 +2,12 @@ name: horarios
 # Una vez por semana lee las fuentes de cada templo (web propia, Arzobispado, OpenStreetMap) y guarda
 # los horarios en data/horarios/ y en el Excel de revisión. Al tocar los scripts, solo prueba los 5 templos de ejemplo.
 # La lectura semanal guarda además el texto entero de cada fuente en la rama «fuentes» (ver scripts/fuentes_texto.py).
+# Las acciones programadas de GitHub llegan a veces con 10 horas de retraso (23 y 30 de noviembre de 2026), y las
+# lecturas de Claude del lunes (6:47 y 8:53, hora de Madrid) necesitan esta lectura ya hecha. Por eso se programa
+# el domingo por la tarde y otra vez el lunes de madrugada como reserva: la del lunes no hace nada si la del domingo ya terminó.
 on:
   schedule:
+    - cron: "17 18 * * 0"
     - cron: "30 3 * * 1"
   workflow_dispatch:
     inputs:
@@ -23,16 +27,29 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - name: ¿Ya se hizo la lectura de esta semana?
+        id: hecha
+        run: |
+          ULTIMA=$(python3 -c "import json; print(json.load(open('data/horarios/verificacion.json')).get('ultima', ''))" 2>/dev/null || true)
+          AYER=$(date -u -d yesterday +%F)
+          echo "Última lectura completa: ${ULTIMA:-ninguna}"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -n "$ULTIMA" ] && [ ! "$ULTIMA" \< "$AYER" ]; then
+            echo "Ya está hecha (domingo o lunes): esta ejecución de reserva no hace nada."
+            echo "saltar=1" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.hecha.outputs.saltar != '1'
+        run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-cat tesseract-ocr-spa poppler-utils >/dev/null
           pip install -q beautifulsoup4 pypdf openpyxl
       - name: Leer las fuentes
+        if: steps.hecha.outputs.saltar != '1'
         run: |
           IDS="${{ github.event.inputs.ids }}"
           if [ "${{ github.event_name }}" = "push" ]; then IDS="$PRUEBA"; fi
           python scripts/horarios.py actualizar --ids "$IDS"
       - name: Guardar cambios
+        if: steps.hecha.outputs.saltar != '1'
         run: |
           git config user.name "misas-barcelona bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -51,6 +68,6 @@ jobs:
           python scripts/horarios_excel.py generar
           python scripts/horarios_app.py
           python scripts/paginas.py
-          git add data/horarios p sitemap.xml robots.txt
+          git add data/horarios data/avisos-parroquias.json p sitemap.xml robots.txt
           if ! git diff --cached --quiet; then git commit -q -m "Excel de revisión y web de horarios ($(date -u +%F))"; fi
           git push origin "HEAD:${GITHUB_REF_NAME}"

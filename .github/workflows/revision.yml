@@ -4,7 +4,7 @@ name: revision
 on:
   push:
     branches: [main]
-    paths: [data/horarios/Horarios_revision.xlsx]
+    paths: [data/horarios/Horarios_revision.xlsx, .github/workflows/revision.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,8 +21,11 @@ jobs:
         run: |
           git config user.name "misas-barcelona bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/horarios/horarios_app.js p sitemap.xml robots.txt
+          # paginas.py también reescribe la lista de parroquias del formulario de avisos: si no se guarda,
+          # git no deja traer lo último y la web no se actualiza (pasó el 1 de diciembre de 2026).
+          git add data/horarios/horarios_app.js data/avisos-parroquias.json p sitemap.xml robots.txt
+          git add -A p
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -q -m "Horarios revisados a mano ($(date -u +%F))"
-          git pull --rebase -X theirs -q origin "${GITHUB_REF_NAME}"
+          git pull --rebase --autostash -X theirs -q origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
