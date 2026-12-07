@@ -1,0 +1,1751 @@
+{
+ "fecha": "2026-12-07",
+ "revisados": 459,
+ "actualizados": [
+  {
+   "id": "BCN0011",
+   "nombre": "Capella de l'Hospital Clínic",
+   "fuente": "F3",
+   "celebraciones": 3
+  },
+  {
+   "id": "BCN0031",
+   "nombre": "Capilla de Nuestra Señora de la Merced y San Pedro Apóstol",
+   "fuente": "F1",
+   "celebraciones": 17
+  },
+  {
+   "id": "BCN0097",
+   "nombre": "Església del Sagrat Cor de Jesús (Jesuites)",
+   "fuente": "F1",
+   "celebraciones": 9
+  },
+  {
+   "id": "BCN0102",
+   "nombre": "Esperit Sant",
+   "fuente": "F1",
+   "celebraciones": 10
+  },
+  {
+   "id": "BCN0132",
+   "nombre": "Mare de Déu de la Medalla Miraculosa",
+   "fuente": "F1",
+   "celebraciones": 11
+  },
+  {
+   "id": "BCN0146",
+   "nombre": "Maria Auxiliadora (Sarrià, Santuari)",
+   "fuente": "F1",
+   "celebraciones": 2
+  },
+  {
+   "id": "BCN0201",
+   "nombre": "Sant Andreu de Palomar",
+   "fuente": "F1",
+   "celebraciones": 5
+  },
+  {
+   "id": "BCN0207",
+   "nombre": "Sant Crist",
+   "fuente": "F3",
+   "celebraciones": 4
+  },
+  {
+   "id": "BCN0219",
+   "nombre": "Sant Gregori Taumaturg",
+   "fuente": "F1",
+   "celebraciones": 12
+  },
+  {
+   "id": "BCN0223",
+   "nombre": "Sant Joan Bosco",
+   "fuente": "F1",
+   "celebraciones": 5
+  },
+  {
+   "id": "BCN0278",
+   "nombre": "Santa Maria de Vallvidrera",
+   "fuente": "F3",
+   "celebraciones": 1
+  },
+  {
+   "id": "BCN0320",
+   "nombre": "Mare de Déu de la Salut",
+   "fuente": "F1",
+   "celebraciones": 10
+  },
+  {
+   "id": "BCN0331",
+   "nombre": "Sant Josep",
+   "fuente": "F1",
+   "celebraciones": 44
+  },
+  {
+   "id": "BCN0341",
+   "nombre": "Sant Feliu",
+   "fuente": "F3",
+   "celebraciones": 4
+  },
+  {
+   "id": "BCN0359",
+   "nombre": "Sant Esteve de Canyamars",
+   "fuente": "F3",
+   "celebraciones": 1
+  },
+  {
+   "id": "BCN0364",
+   "nombre": "Mare de Déu del Pilar",
+   "fuente": "F3",
+   "celebraciones": 10
+  },
+  {
+   "id": "BCN0410",
+   "nombre": "Mare de Déu de Montserrat",
+   "fuente": "F3",
+   "celebraciones": 1
+  },
+  {
+   "id": "BCN0472",
+   "nombre": "Sant Andreu",
+   "fuente": "F3",
+   "celebraciones": 1
+  }
+ ],
+ "cambios": [
+  {
+   "id": "BCN0031",
+   "nombre": "Capilla de Nuestra Señora de la Merced y San Pedro Apóstol",
+   "fuente": "F1",
+   "antes": 15,
+   "ahora": 17
+  },
+  {
+   "id": "BCN0097",
+   "nombre": "Església del Sagrat Cor de Jesús (Jesuites)",
+   "fuente": "F1",
+   "antes": 10,
+   "ahora": 9
+  },
+  {
+   "id": "BCN0102",
+   "nombre": "Esperit Sant",
+   "fuente": "F1",
+   "antes": 6,
+   "ahora": 10
+  },
+  {
+   "id": "BCN0219",
+   "nombre": "Sant Gregori Taumaturg",
+   "fuente": "F1",
+   "antes": 12,
+   "ahora": 12
+  },
+  {
+   "id": "BCN0223",
+   "nombre": "Sant Joan Bosco",
+   "fuente": "F1",
+   "antes": 9,
+   "ahora": 5
+  },
+  {
+   "id": "BCN0320",
+   "nombre": "Mare de Déu de la Salut",
+   "fuente": "F1",
+   "antes": 5,
+   "ahora": 10
+  },
+  {
+   "id": "BCN0331",
+   "nombre": "Sant Josep",
+   "fuente": "F1",
+   "antes": 7,
+   "ahora": 44
+  },
+  {
+   "id": "BCN0341",
+   "nombre": "Sant Feliu",
+   "fuente": "F3",
+   "antes": 4,
+   "ahora": 4
+  }
+ ],
+ "caidas": [
+  {
+   "id": "BCN0008",
+   "nombre": "Basílica dels Sants Just i Pastor",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0024",
+   "nombre": "Capella de Sant Josep",
+   "fuente": "F1",
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+   "id": "BCN0037",
+   "nombre": "Centre Cristià dels Universitaris (CCU)",
+   "fuente": "F1",
+   "error": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "id": "BCN0044",
+   "nombre": "Centro Médico Teknon",
+   "fuente": "F1",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "BCN0047",
+   "nombre": "Clínica Nostra Senyora del Remei",
+   "fuente": "F1",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "BCN0052",
+   "nombre": "Col·legi Mary Ward",
+   "fuente": "F1",
+   "error": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "id": "BCN0056",
+   "nombre": "Comunitat de Jesús",
+   "fuente": "F1",
+   "error": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "id": "BCN0090",
+   "nombre": "Església de Sant Llàtzer",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0109",
+   "nombre": "Hospital de Barcelona",
+   "fuente": "F1",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "BCN0111",
+   "nombre": "Hospital de la Mare de Déu de la Mercè",
+   "fuente": "F1",
+   "error": "HTTP Error 522: <none>"
+  },
+  {
+   "id": "BCN0115",
+   "nombre": "Hospital Delfos",
+   "fuente": "F1",
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "id": "BCN0126",
+   "nombre": "Immaculat Cor de Maria",
+   "fuente": "F1",
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "id": "BCN0141",
+   "nombre": "Mare de Déu del Pilar",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0149",
+   "nombre": "Misioneras del Santísimo Sacramento y de María Inmaculada",
+   "fuente": "F1",
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'mariaemiliariquelme.com'. (_ssl.c:1081)>"
+  },
+  {
+   "id": "BCN0162",
+   "nombre": "Nou Hospital de la Santa Creu i Sant Pau",
+   "fuente": "F1",
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "id": "BCN0166",
+   "nombre": "Oratori de Santa Maria de Bonaigua",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0180",
+   "nombre": "Reial Santuari de Sant Josep de la Muntanya",
+   "fuente": "F1",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "BCN0211",
+   "nombre": "Sant Eugeni I, Papa",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0235",
+   "nombre": "Sant Llorenç",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0250",
+   "nombre": "Sant Pau del Camp",
+   "fuente": "F1",
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+   "id": "BCN0262",
+   "nombre": "Sant Tomàs d'Aquino",
+   "fuente": "F1",
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "id": "BCN0282",
+   "nombre": "Santa Tecla",
+   "fuente": "F1",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "BCN0287",
+   "nombre": "Santuari de la Mare de Déu de la Salut (Les Planes)",
+   "fuente": "F1",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "BCN0326",
+   "nombre": "Residència Roca i Pi",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0341",
+   "nombre": "Sant Feliu",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0344",
+   "nombre": "Santa Creu",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0345",
+   "nombre": "Capella de la Mare de Déu del Remei",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0346",
+   "nombre": "Església del Carme",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0347",
+   "nombre": "Santa Maria",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0348",
+   "nombre": "Capella de Betània",
+   "fuente": "F1",
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+  },
+  {
+   "id": "BCN0349",
+   "nombre": "Església de la Sagrada Família",
+   "fuente": "F1",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "BCN0408",
+   "nombre": "Hospital de Mataró",
+   "fuente": "F1",
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.csdm.es'. (_ssl.c:1081)>"
+  },
+  {
+   "id": "BCN0427",
+   "nombre": "Casal Benèfic Premianenc",
+   "fuente": "F1",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "BCN0430",
+   "nombre": "Mare de Déu de les Neus",
+   "fuente": "F1",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "BCN0435",
+   "nombre": "Ermita de Sant Sebastià",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0436",
+   "nombre": "Església de Sant Pere",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0437",
+   "nombre": "Església Vella de Sant Andreu",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0438",
+   "nombre": "Sant Andreu de Llavaneres",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0439",
+   "nombre": "Capella de la Mare de Déu del Bon Viatge",
+   "fuente": "F1",
+   "error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "id": "BCN0444",
+   "nombre": "Sant Vicenç de Montalt",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0455",
+   "nombre": "Llar Santa Rosalía",
+   "fuente": "F1",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "id": "BCN0467",
+   "nombre": "Sant Genís",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "id": "BCN0469",
+   "nombre": "Sant Joan",
+   "fuente": "F1",
+   "error": "Remote end closed connection without response"
+  }
+ ],
+ "discrepancias": [
+  {
+   "id": "BCN0006",
+   "nombre": "Basílica de Santa Maria del Pi i Sant Jaume",
+   "solo_en_F1": "sabado 16:30, sabado 18:30, sabado 20:00, domingo 13:00, domingo 20:00",
+   "solo_en_F2": "sabado 19:00",
+   "entre": "Arzobispado / OpenStreetMap"
+  },
+  {
+   "id": "BCN0197",
+   "nombre": "Sagrat Cor de Jesús (Poblenou)",
+   "solo_en_F1": "domingo 11:00",
+   "solo_en_F2": "lunes 08:00, lunes 20:00, martes 08:00, martes 20:00, miercoles 08:00, miercoles 20:00, jueves 08:00, jueves 20:00, viernes 08:00, viernes 20:00, sabado 20:00, domingo 12:00",
+   "entre": "Arzobispado / OpenStreetMap"
+  },
+  {
+   "id": "BCN0240",
+   "nombre": "Sant Martí del Clot",
+   "solo_en_F1": "martes 19:00, miercoles 19:00, jueves 19:00, viernes 19:00, domingo 11:00, domingo 12:30, domingo 20:00",
+   "solo_en_F2": "lunes 20:00, martes 20:00, miercoles 20:00, jueves 20:00",
+   "entre": "Arzobispado / OpenStreetMap"
+  },
+  {
+   "id": "BCN0284",
+   "nombre": "Santa Teresa de l'Infant Jesús",
+   "solo_en_F1": "lunes 07:30, lunes 10:00, lunes 20:00, martes 07:30, martes 10:00, martes 20:00, miercoles 07:30, miercoles 10:00, miercoles 20:00, jueves 07:30, jueves 10:00, jueves 20:00, viernes 07:30, viernes 10:00, viernes 20:00",
+   "solo_en_F2": "",
+   "entre": "Arzobispado / OpenStreetMap"
+  },
+  {
+   "id": "BCN0364",
+   "nombre": "Mare de Déu del Pilar",
+   "solo_en_F1": "lunes 08:00, lunes 19:30, lunes 20:00, martes 08:00, martes 19:30, martes 20:00, miercoles 08:00, miercoles 19:30, miercoles 20:00, jueves 08:00, jueves 19:30, jueves 20:00, viernes 08:00, viernes 19:30, viernes 20:00, sabado 08:00, sabado 19:00, sabado 19:30, sabado 20:00, domingo 10:00, domingo 12:00, domingo 13:00, domingo 19:00",
+   "solo_en_F2": "",
+   "entre": "Arzobispado / OpenStreetMap"
+  }
+ ],
+ "sin_horario": [
+  {
+   "id": "BCN0001",
+   "nombre": "Associació Cultural Catòlica Cristiana  i Social Conesti",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0007",
+   "nombre": "Basílica del Sagrat Cor de Jesús del Tibidabo",
+   "motivo": "F1: no se reconoce ningún horario de misa (25 líneas dudosas); F3: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0009",
+   "nombre": "Capella d'En Marcús",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0010",
+   "nombre": "Capella de l'Escola Pia Balmes",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0012",
+   "nombre": "Capella de l'Hospital Universitari Vall d'Hebron",
+   "motivo": "F3: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0013",
+   "nombre": "Capella de l'Hospitalitat de la Mare de Déu de Lourdes",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0014",
+   "nombre": "Capella de la Fundació Balmesiana",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0015",
+   "nombre": "Capella de la Mare de Déu de Guadalupe",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0016",
+   "nombre": "Capella de la Mare de Déu de l'Esperança",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0017",
+   "nombre": "Capella de la Mare de Déu del Came (Pol. Eduard Aunós)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0019",
+   "nombre": "Capella de les MM. Escolàpies",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0020",
+   "nombre": "Capella de les Serventes de Maria",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0021",
+   "nombre": "Capella de Maria Reina (Can Caralleu)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0022",
+   "nombre": "Capella de Nostra Senyora de la Mercè",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0023",
+   "nombre": "Capella de Sant Cristòfol",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0024",
+   "nombre": "Capella de Sant Josep",
+   "motivo": "F1: error: <urlopen error [Errno 111] Connection refused>; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0025",
+   "nombre": "Capella de Sant Josep Oriol",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0026",
+   "nombre": "Capella de Sant Lluc",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0027",
+   "nombre": "Capella de Santa Llúcia",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0028",
+   "nombre": "Capella de Stella Maris (Apostolado del Mar)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0029",
+   "nombre": "Capella del Polvorí",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0030",
+   "nombre": "Capilla de Mercedarias Misioneras",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0032",
+   "nombre": "Caputxins de Sarrià",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0033",
+   "nombre": "Casa Asil de Sant Andreu",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0034",
+   "nombre": "Casa de Família",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0036",
+   "nombre": "Catedral Basílica de Barcelona",
+   "motivo": "F1: no se reconoce ningún horario de misa (6 líneas dudosas); F3: no se reconoce ningún horario de misa (2 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0037",
+   "nombre": "Centre Cristià dels Universitaris (CCU)",
+   "motivo": "F1: error: <urlopen error [Errno -5] No address associated with hostname>; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0038",
+   "nombre": "Centre Fòrum - Hospital del Mar",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0039",
+   "nombre": "Centre Juvenil Martí-Codolar",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0040",
+   "nombre": "Centre Obert Glamparetes",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0041",
+   "nombre": "Centre Passatge",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0042",
+   "nombre": "Centre Sociosanitari Palau",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0043",
+   "nombre": "Centro Eucarístico María Emilia Riquelme y Zayas",
+   "motivo": "F1: robots.txt no permite leer https://www.facebook.com/familiamissami; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0044",
+   "nombre": "Centro Médico Teknon",
+   "motivo": "F1: error: HTTP Error 403: Forbidden; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0045",
+   "nombre": "Clínica Barraquer",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0046",
+   "nombre": "Clínica de la Sagrada Familia",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0047",
+   "nombre": "Clínica Nostra Senyora del Remei",
+   "motivo": "F1: error: HTTP Error 403: Forbidden; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0048",
+   "nombre": "Clínica Nuestra Señora del Pilar",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0049",
+   "nombre": "Clínica Solarium",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0050",
+   "nombre": "CMU Monterols",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0051",
+   "nombre": "Col·legi Adela de Trenquelléon",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0052",
+   "nombre": "Col·legi Mary Ward",
+   "motivo": "F1: error: <urlopen error [Errno -5] No address associated with hostname>; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0053",
+   "nombre": "Col·legi Salesià Sant Joan Bosco (Horta)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0054",
+   "nombre": "Col·legi Sant Ignasi-Sarrià (Jesuïtes)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0055",
+   "nombre": "Comunitat Cristiana de Sant Pere Claver del Clot (Jesuïtes)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0056",
+   "nombre": "Comunitat de Jesús",
+   "motivo": "F1: error: HTTP Error 503: Service Temporarily Unavailable; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0057",
+   "nombre": "Convent de les Darderes",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0058",
+   "nombre": "Convent de Santa Maria de Jerusalem (Clarisas)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0060",
+   "nombre": "Convento de Santa Margarida la Reial (Clarisas Capuchinas)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0062",
+   "nombre": "Cottolengo del Padre Alegre",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0066",
+   "nombre": "Ermita de la Mare de Déu de Fàtima",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0067",
+   "nombre": "Ermita de la Mare de Déu de la Salut",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0068",
+   "nombre": "Ermita de Sant Cebrià d'Horta i Santa Justina",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0069",
+   "nombre": "Ermita de Santa Madrona",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0070",
+   "nombre": "Escola Sant Vicenç de Paül",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0071",
+   "nombre": "Església Col·legi Sagrada Família-Horta",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0072",
+   "nombre": "Església de la Casa Santa Creu",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0073",
+   "nombre": "Església de la Fundació Valldejuli",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0074",
+   "nombre": "Església de la Mare de Déu de la Salut (Serventes de Maria)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0075",
+   "nombre": "Església de la Mare de Déu de la Victòria (Jesuites)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0076",
+   "nombre": "Església de la Mare de Déu del Carme (Carmelitas de San José)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0077",
+   "nombre": "Església de la Mare de Déu del Roser",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0078",
+   "nombre": "Església de la Mare de Déu del Roser (Dominiques)",
+   "motivo": "F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0079",
+   "nombre": "Església de la Sagrada Família",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0080",
+   "nombre": "Església de la Verge de la Medalla Miraculosa",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0081",
+   "nombre": "Església de les Llars Mundet",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0083",
+   "nombre": "Església de Nostra Senyora de la Visitació",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0084",
+   "nombre": "Església de Nostra Senyora de Pompeia (Caputxins)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0085",
+   "nombre": "Església de Sant  Francesc d'Assís",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0086",
+   "nombre": "Església de Sant Antoni Abat (Escolapios)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0087",
+   "nombre": "Església de Sant Gaietà (Padres Teatinos)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0088",
+   "nombre": "Església de Sant Jaume",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0089",
+   "nombre": "Església de Sant Josep i Maria Auxiliadora (Salesianos)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0091",
+   "nombre": "Església de Sant Sever",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0092",
+   "nombre": "Església de Sant Sever i Sant Vicenç de Paül",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0094",
+   "nombre": "Església de Santa Maria de Vallvidrera",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0095",
+   "nombre": "Església del Barri de Can Clos",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0096",
+   "nombre": "Església del Sagrat Cor (Scala Dei)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0098",
+   "nombre": "Església dels Germans Missioners de malalts pobres",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0099",
+   "nombre": "Església dels Pares Camils",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0100",
+   "nombre": "Església dels Sagrats Cors",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0101",
+   "nombre": "Església Romànica del Poble Espanyol",
+   "motivo": "F3: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0103",
+   "nombre": "Franciscanas Misioneras de María",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0104",
+   "nombre": "Fraternidad de la Comunidad del Cordero",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0105",
+   "nombre": "Germanetes dels Pobres",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0106",
+   "nombre": "Germanetes dels Pobres (Residència d'Ancians)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0107",
+   "nombre": "Hermanas de Jesús Paciente",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0108",
+   "nombre": "Hospital Creu Roja Dos de Maig",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0109",
+   "nombre": "Hospital de Barcelona",
+   "motivo": "F1: error: HTTP Error 403: Forbidden; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0110",
+   "nombre": "Hospital de l'Esperança",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0111",
+   "nombre": "Hospital de la Mare de Déu de la Mercè",
+   "motivo": "F1: error: HTTP Error 522: <none>; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0113",
+   "nombre": "Hospital de Sant Miquel (Fundació Albà)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0114",
+   "nombre": "Hospital del Mar",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0115",
+   "nombre": "Hospital Delfos",
+   "motivo": "F1: error: <urlopen error timed out>; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0116",
+   "nombre": "Hospital Quirón",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0117",
+   "nombre": "Hospital Sant Rafael",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0118",
+   "nombre": "Hospital Universitari Sagrat Cor",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0119",
+   "nombre": "Hospital Vall d'Hebron (Área de Traumatología)",
+   "motivo": "F1: no se reconoce ningún horario de misa (2 líneas dudosas); OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0120",
+   "nombre": "Hospital Vall d'Hebron (Área Materno Infantil)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0121",
+   "nombre": "IESE Business School Barcelona (Campus Norte)",
+   "motivo": "F1: no hay bloque del templo ni enlace a su horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0122",
+   "nombre": "IESE Business School Barcelona (Campus Sur)",
+   "motivo": "F1: no hay bloque del templo ni enlace a su horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0124",
+   "nombre": "Iglesia del Santísimo Sacramento (Sede de ANFE)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0127",
+   "nombre": "Institut del Desert de Sarrià",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0128",
+   "nombre": "Llar Verge de Gràcia",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0149",
+   "nombre": "Misioneras del Santísimo Sacramento y de María Inmaculada",
+   "motivo": "F1: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'mariaemiliariquelme.com'. (_ssl.c:1081)>; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0150",
+   "nombre": "Monestir de Jesús i María (Mínimes de Sant Francesc de Paula)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0151",
+   "nombre": "Monestir de l'Adoració Perpètua",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0152",
+   "nombre": "Monestir de l'Encarnació (Madres Carmelitas)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0153",
+   "nombre": "Monestir de la Immaculada (Carmelitas Descalzas)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0154",
+   "nombre": "Monestir de la Mare de Déu de la Divina Providència (Clarisses)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0155",
+   "nombre": "Monestir de la Visitació de Santa Maria (Saleses)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0156",
+   "nombre": "Monestir de Sant Maties",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0157",
+   "nombre": "Monestir de Sant Pere de les Puel·les (Benedictinas)",
+   "motivo": "F1: no se reconoce ningún horario de misa (10 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0160",
+   "nombre": "Monestir de Santa Maria Magdalena (Madres Agustinas)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0161",
+   "nombre": "Monestir Romànic de Sant Miquel (Poble Espanyol)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0162",
+   "nombre": "Nou Hospital de la Santa Creu i Sant Pau",
+   "motivo": "F1: error: <urlopen error timed out>; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0163",
+   "nombre": "Oratori de la Divina Misericòrdia",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0164",
+   "nombre": "Oratori de Sant Felip Neri",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0165",
+   "nombre": "Oratori de Sant Felip Neri de Gràcia",
+   "motivo": "F1: no se reconoce ningún horario de misa (2 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0167",
+   "nombre": "Oratorio de la Universitat Abat Oliba CEU",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0168",
+   "nombre": "Pares Trinitaris",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0176",
+   "nombre": "Patronat d'Obreres (Llar Marillac)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0178",
+   "nombre": "Refugi d'Obreres",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0179",
+   "nombre": "Reial Monestir de Santa Isabel (Regnum Christi)",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0180",
+   "nombre": "Reial Santuari de Sant Josep de la Muntanya",
+   "motivo": "F1: error: HTTP Error 404: Not Found; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0181",
+   "nombre": "Religioses Darderes",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0182",
+   "nombre": "Residencia Corazón de Jesús (Missioneres de Betània)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0183",
+   "nombre": "Residencia de la Inmaculada (Hermanas Carmelitas de San José)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0184",
+   "nombre": "Residencia del Amor de Dios",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0185",
+   "nombre": "Residencia Geriátrica de Nuestra Señora de Fátima del Tibidabo",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0186",
+   "nombre": "Residencial Mas d'Anglí",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0187",
+   "nombre": "Residència Betània (Hijas de la Caridad de San Vicente de Paúl)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0188",
+   "nombre": "Residència d'Ancians Associació Sagrada Família",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0189",
+   "nombre": "Residència de Sant Josep",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0190",
+   "nombre": "Residència Fort Pienc",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0191",
+   "nombre": "Residència Madre Caterina (Josefinas)",
+   "motivo": "F1: robots.txt no permite leerla; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0192",
+   "nombre": "Residència Pare Batllori",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0193",
+   "nombre": "Residència Reina de la Pau (Dominiques de la Presentació)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0194",
+   "nombre": "Residència Sacerdotal Sant Josep Oriol",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0195",
+   "nombre": "Residència Sant Ignasi de Loiola (Darderes)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0269",
+   "nombre": "Santa Creu d'Olorda",
+   "motivo": "F3: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0286",
+   "nombre": "Santuari de la Mare de Déu de l'Ajuda",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0288",
+   "nombre": "Santuari de la Mare de Déu de la Salut (Les Planes)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0289",
+   "nombre": "Santuari de la Mare de Déu del Carme (Carmelites Descalços)",
+   "motivo": "F1: robots.txt no permite leerla; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0290",
+   "nombre": "Santuari de la Mare de Déu del Sagrat Cor",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0292",
+   "nombre": "Santuari de Santa Gemma (Padres Pasionistas)",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0296",
+   "nombre": "SAR La Salut - Josep Servat",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0297",
+   "nombre": "Seminari Conciliar de Barcelona",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0298",
+   "nombre": "Universitat de Barcelona",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0299",
+   "nombre": "Universitat Internacional de Catalunya (Edificio Beta)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0300",
+   "nombre": "Universitat Internacional de Catalunya (Edificio Gamma/Delta)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0304",
+   "nombre": "Residència Germans Aymar i Puig",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0306",
+   "nombre": "Capella de Santa Maria del Cros",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0307",
+   "nombre": "Ermita de Sant Miquel del Cros",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0308",
+   "nombre": "Ermita de Sant Sebastià",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0309",
+   "nombre": "La Nostra Llar Santa Anna",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0310",
+   "nombre": "Monasterio del Oasis de Jesús Sacerdote",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0312",
+   "nombre": "Capella de Sant Joan Baptista (Salut Alta)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0313",
+   "nombre": "Ermita de Sant Climent",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0314",
+   "nombre": "Ermita de Sant Onofre",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0315",
+   "nombre": "Església de Nostra Senyora del Carme",
+   "motivo": "F1: robots.txt no permite leerla; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0316",
+   "nombre": "Església de Sant Lluís de Manresà",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0317",
+   "nombre": "Hospital Municipal",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0318",
+   "nombre": "Hospital Universitari Germans Trias i Pujol",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0319",
+   "nombre": "Institut Guttmann - Hospital de Neurorehabilitació",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0324",
+   "nombre": "Monestir de la Divina Providència (Clarisas)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0325",
+   "nombre": "Monestir de Sant Jeroni de la Murtra",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0326",
+   "nombre": "Residència Roca i Pi",
+   "motivo": "F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0337",
+   "nombre": "Santuari de Maria Auxiliadora",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0338",
+   "nombre": "Capella de Sant Sebastià",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0339",
+   "nombre": "Capella de Santa Helena d'Agell",
+   "motivo": "F1: robots.txt no permite leerla; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0340",
+   "nombre": "Centre Cívic Pla de l'Avellà",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0342",
+   "nombre": "Ermita de Sant Cristòfol",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0343",
+   "nombre": "Oratori de Can Vilumara",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0345",
+   "nombre": "Capella de la Mare de Déu del Remei",
+   "motivo": "F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0346",
+   "nombre": "Església del Carme",
+   "motivo": "F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0348",
+   "nombre": "Capella de Betània",
+   "motivo": "F1: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0349",
+   "nombre": "Església de la Sagrada Família",
+   "motivo": "F1: error: HTTP Error 404: Not Found; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0350",
+   "nombre": "Església de Sant Felip Neri",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0351",
+   "nombre": "Església de Santa Sílvia (Riera)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0357",
+   "nombre": "Ermita de Sant Llop",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0358",
+   "nombre": "Sant Andreu d'Alfar",
+   "motivo": "F3: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0361",
+   "nombre": "Santuari del Corredor",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0362",
+   "nombre": "Casa Benèfica",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0365",
+   "nombre": "Oratori de Santa Maria d'Ocata",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0366",
+   "nombre": "Sant Pere",
+   "motivo": "F3: no se reconoce ningún horario de misa (5 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0367",
+   "nombre": "Hospital de Sant Joan de Déu",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0368",
+   "nombre": "Monasterio de Santa María de Montsió",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0372",
+   "nombre": "Capella Germanes Franciscanes",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0373",
+   "nombre": "Col·legi Xaloc",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0374",
+   "nombre": "Ermita de Bellvitge",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0376",
+   "nombre": "Hospital General de L'Hospitalet",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0377",
+   "nombre": "Hospital Universitari de Bellvitge",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0382",
+   "nombre": "Residència Collblanc",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0383",
+   "nombre": "Sant Albert Magne",
+   "motivo": "F3: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0384",
+   "nombre": "Sant Benet",
+   "motivo": "F3: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0388",
+   "nombre": "Sant Josep",
+   "motivo": "F3: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0394",
+   "nombre": "Ermita de Sant Martí de Mata",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0395",
+   "nombre": "Ermita de Sant Miquel de Mata",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0396",
+   "nombre": "Ermita de Sant Simó",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0397",
+   "nombre": "Ermita de Santa Maria de Cirera",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0398",
+   "nombre": "Ermita de Santa Rita (Valldeix)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0399",
+   "nombre": "Església de la Divina Providència de les Clarisses",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0400",
+   "nombre": "Església de les Franciscanes dels Sagrats Cors",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0401",
+   "nombre": "Església de les Serventes de Maria",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0402",
+   "nombre": "Església de Sant Jaume i de Santa Magdalena de l'Hospital",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0403",
+   "nombre": "Església de Sant Joan Bosco",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0404",
+   "nombre": "Església de Santa Anna",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0405",
+   "nombre": "Església del Col·legi de Valldemia (Maristes)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0406",
+   "nombre": "Església del Sagrat Cor",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0407",
+   "nombre": "Església dels Pares Salesians",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0408",
+   "nombre": "Hospital de Mataró",
+   "motivo": "F1: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.csdm.es'. (_ssl.c:1081)>; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0412",
+   "nombre": "Monestir de l'Assumpció de Maria Santíssima (Clarisses Caputxines)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0413",
+   "nombre": "Monestir de la Immaculada Concepció (Carmelites Descalces)",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0414",
+   "nombre": "Residència ICASS (Gatassa)",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0418",
+   "nombre": "Capella del Cor de Maria",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0419",
+   "nombre": "Ermita de Sant Martí",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0420",
+   "nombre": "Residència Sant Jordi",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0422",
+   "nombre": "Capella de Santa Anna",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0423",
+   "nombre": "Capella del Remei",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0424",
+   "nombre": "Ermita de Sant Mateu",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0426",
+   "nombre": "Santuari de la Mare de Déu de la Cisa",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0427",
+   "nombre": "Casal Benèfic Premianenc",
+   "motivo": "F1: error: HTTP Error 403: Forbidden; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0434",
+   "nombre": "Capella dels Germans Franciscans de la Creu Blanca",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0435",
+   "nombre": "Ermita de Sant Sebastià",
+   "motivo": "F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0436",
+   "nombre": "Església de Sant Pere",
+   "motivo": "F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0437",
+   "nombre": "Església Vella de Sant Andreu",
+   "motivo": "F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0439",
+   "nombre": "Capella de la Mare de Déu del Bon Viatge",
+   "motivo": "F1: error: <urlopen error [Errno -2] Name or service not known>; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0440",
+   "nombre": "Església de Santa Maria del Pla del Vent",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0441",
+   "nombre": "Hospital de Sant Joan Despí Moisès Broggi",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0445",
+   "nombre": "Capella del Recinte Torribera",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0446",
+   "nombre": "Hospital de l'Esperit Sant",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0455",
+   "nombre": "Llar Santa Rosalía",
+   "motivo": "F1: error: HTTP Error 404: Not Found; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0457",
+   "nombre": "Capella de Ca la Godó",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0458",
+   "nombre": "Cartoixa de Santa Maria de Montalegre",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0459",
+   "nombre": "Casa de Espiritualidad María Inmaculada",
+   "motivo": "F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0460",
+   "nombre": "Ermita de la Mare de Déu de l'Alegria",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0461",
+   "nombre": "Monestir de la Sagrada Família (Carmelitas Descalzas)",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0462",
+   "nombre": "Residència Sant Cebrià",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0464",
+   "nombre": "Ermita de Sant Salvador",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0465",
+   "nombre": "Ermita de Sant Sebastià",
+   "motivo": "F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0466",
+   "nombre": "Hospital de Sant Pere",
+   "motivo": "OSM: OpenStreetMap no tiene horario de misas para este templo"
+  },
+  {
+   "id": "BCN0468",
+   "nombre": "Església de les Religioses Franciscanes",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0470",
+   "nombre": "Ermita de Sant Bartomeu de Cabanyes",
+   "motivo": "OSM: no está en OpenStreetMap"
+  },
+  {
+   "id": "BCN0471",
+   "nombre": "Ermita de Sant Pere de Clarà",
+   "motivo": "F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap"
+  }
+ ],
+ "pendientes": [
+  {
+   "id": "BCN0090",
+   "nombre": "Església de Sant Llàtzer"
+  },
+  {
+   "id": "BCN0166",
+   "nombre": "Oratori de Santa Maria de Bonaigua"
+  }
+ ],
+ "sospechosos": [
+  {
+   "id": "BCN0003",
+   "nombre": "Basílica de la Puríssima Concepció",
+   "motivos": [
+    "hora fuera de 06:00–23:00: adoracion 01:00"
+   ]
+  },
+  {
+   "id": "BCN0097",
+   "nombre": "Església del Sagrat Cor de Jesús (Jesuites)",
+   "motivos": [
+    "hora fuera de 06:00–23:00: misa 23:30"
+   ]
+  },
+  {
+   "id": "BCN0234",
+   "nombre": "Sant Josep Obrer",
+   "motivos": [
+    "parroquia sin ninguna misa dominical"
+   ]
+  },
+  {
+   "id": "BCN0254",
+   "nombre": "Sant Pere Ermengol",
+   "motivos": [
+    "parroquia sin ninguna misa dominical"
+   ]
+  },
+  {
+   "id": "BCN0274",
+   "nombre": "Santa Joaquima de Vedruna",
+   "motivos": [
+    "parroquia sin ninguna misa dominical"
+   ]
+  },
+  {
+   "id": "BCN0330",
+   "nombre": "Sant Jaume Apòstol",
+   "motivos": [
+    "parroquia sin ninguna misa dominical"
+   ]
+  }
+ ],
+ "osm": "OpenStreetMap: 542 iglesias católicas en la zona, 13 con horario de misas"
+}

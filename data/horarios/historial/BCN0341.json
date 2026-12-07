@@ -1,0 +1,87 @@
+[
+ {
+  "comprobado": "2026-11-30",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/sant-feliu-2/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Feiners: 19:00h",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-feliu-2/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Disabtes: vigiliar 20:00h",
+    "dias_deducidos": true,
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-feliu-2/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "09:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 9:30h i a Santa Helena d'Agell a les 11:00h",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-feliu-2/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 9:30h i a Santa Helena d'Agell a les 11:00h",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-feliu-2/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   }
+  ]
+ }
+]

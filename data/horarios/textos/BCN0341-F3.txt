@@ -1,7 +1,8 @@
 # https://esglesia.barcelona/es/parroquies/sant-feliu-2/
-# 2026-11-30 · formato: html
+# 2026-12-07 · formato: html
 
 Horario de misas
-Feiners: 19:00h
-Disabtes: vigiliar 20:00h
-Diumenges i festius: 9:30h i a Santa Helena d'Agell a les 11:00h
+Martes: 11:00h
+Miércoles y viernes: 08:00h
+Sábados: 20:00h
+Domingos: 11:00h (Ermita de Santa Helena)

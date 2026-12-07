@@ -96,5 +96,201 @@
     "confianza": "alta"
    }
   ]
+ },
+ {
+  "comprobado": "2026-11-30",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "10:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos y festivos: 10:30, 12, 19",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos y festivos: 10:30, 12, 19",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos y festivos: 10:30, 12, 19",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "miercoles",
+     "viernes"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": "es",
+    "temporada": {
+     "nombre": "Agosto",
+     "inicio": "08-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Lunes, Miércoles, Viernes: 12:00 español",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "martes",
+     "jueves",
+     "sabado"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": {
+     "nombre": "Agosto",
+     "inicio": "08-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Martes, Jueves, Sábado: 12:00 catalán",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "miercoles",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": {
+     "nombre": "Agosto",
+     "inicio": "08-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Lunes, Miércoles, Viernes, Sábado: 19:00 catalán",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "martes",
+     "jueves"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": "es",
+    "temporada": {
+     "nombre": "Agosto",
+     "inicio": "08-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Martes, Jueves: 19:00 español",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado",
+     "domingo"
+    ],
+    "inicio": null,
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Agosto",
+     "inicio": "08-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Confesiones: Cada dia, una hora antes de las misas",
+    "relativa_a_misa": {
+     "minutos_antes": 60
+    },
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "adoracion",
+    "dias": [
+     "jueves"
+    ],
+    "inicio": "19:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Agosto",
+     "inicio": "08-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Adoracion: Jueves, 19:30",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-joan-bosco/",
+    "comprobado": "2026-11-30",
+    "confianza": "baja"
+   }
+  ]
  }
 ]

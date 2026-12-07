@@ -249,5 +249,274 @@
     "confianza": "alta"
    }
   ]
+ },
+ {
+  "comprobado": "2026-11-30",
+  "fuente": "F1",
+  "url": "https://misatradicional.es/laforja/#horarios",
+  "confianza": "media",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Santa Misa cantada 12:30h",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "miercoles"
+    ],
+    "inicio": "19:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Santa Misa rezada 19:30h",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [],
+    "inicio": null,
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Confesiones antes de Misa",
+    "relativa_a_misa": {
+     "antes": true
+    },
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "13:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "07:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "08:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "20:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "12:00 p. m. – 1:00 p. m.12:00 – 13:0012:00 – 13:00",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "13:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "12:00 p. m. – 1:00 p. m.12:00 – 13:0012:00 – 13:00",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Navidad",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "13:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Navidad",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "07:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Navidad",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "08:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Navidad",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "20:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Navidad",
+     "inicio": null,
+     "fin": null
+    },
+    "semanas_mes": [],
+    "notas": "7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30",
+    "fuente": "F1",
+    "url": "https://misatradicional.es/laforja/#horarios",
+    "comprobado": "2026-11-30",
+    "confianza": "media"
+   }
+  ]
  }
 ]
