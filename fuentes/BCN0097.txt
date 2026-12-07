@@ -4,12 +4,12 @@
 === WEB https://jesuites.net/es/agenda-esglesies (html)
 Agenda d'Esglésies i Comunitats | Jesuites Catalunya
 Buscar
-01 Dec
-Martes
-Hora: 19:30
-STOP CELEBREMOS ADVIENTO: Una llamada a la esperanza
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Cristianisme i Justícia - Església del Sagrat Cor
+10 Dec
+Jueves
+Hora: 19:00
+Una experiencia en África a la luz de los Ejercicios Espirituales
+Lugar: Centre Borja Sant Cugat del Vallès
+Organiza: Centre Borja - Missió Ignasiana Sant Cugat
 12 Dec
 Sábado
 Hora: 20:30
@@ -19,10 +19,22 @@ Organiza: Cor Gospel Clot
 Página Web: más información y entradas
 13 Dec
 Domingo
+Hora: 09:30
+Retiro de Adviento: ¡Abrid las puertas a Cristo!
+Lugar: Centre Borja Sant Cugat del Vallès
+Organiza: Centre Borja - Missió Ignasiana Sant Cugat
+13 Dec
+Domingo
 Hora: 19:00
 Oración de Taizé en Sant Cugat
 Lugar: Centre Borja Sant Cugat del Vallès
 Organiza: Centre Borja
+15 Dec
+Martes
+Hora: 19:00
+Celebración del Perdón de Adviento
+Lugar: Centre Borja Sant Cugat del Vallès
+Organiza: Centre Borja - Missió Ignasiana Sant Cugat
 15 Dec
 Martes
 Hora: 19:30
@@ -36,6 +48,18 @@ Penitencial de Adviento
 Lugar: Casal Loiola. C/Balmes, 138. Barcelona
 Organiza: Casal Loiola
 Página Web: Web Casal Loiola
+17 Dec
+Jueves
+Hora: 19:00
+El poema de Nadal de Josep M. de Sagarra
+Lugar: Centre Borja Sant Cugat del Vallès
+Organiza: Centre Borja
+24 Dec
+Jueves
+Hora: 19:00
+Missa del Pollet a l'Església de Casp
+Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
 24 Dec
 Jueves
 Hora: 19:00
@@ -45,76 +69,51 @@ Organiza: Casal Loiola
 Página Web: Casal Loiola
 24 Dec
 Jueves
-Hora: 19:00
-Missa del Pollet a l'Església de Casp
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
+Hora: 23:30
+Missa del gall al Casal Loiola
+Lugar: Casal Loiola. Barcelona
+Organiza: Casal Loiola
+Página Web: Casal Loiola
 24 Dec
 Jueves
 Hora: 23:30
 Misa del Gallo en la Iglesia de Casp
 Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
 Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
-24 Dec
-Jueves
-Hora: 23:30
-Missa del gall al Casal Loiola
-Lugar: Casal Loiola. Barcelona
-Organiza: Casal Loiola
-Página Web: Casal Loiola
-31 Dec
-Jueves
-Hora: 19:30
-Vigilia de oración de fin de año
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor - Cristianisme i Justícia
-02 Jan
-Sábado
-Hora: 17:00
-Pastorets del Clot: el centenari
-Lugar: Escola del Clot – Jesuïtes El Clot, c/ València 680 (Barcelona)
-Organiza: Comunitat Cristiana St. Pere Claver del Clot
-Página Web: Comunitat Cristiana Sant Pere Claver
-03 Jan
-Domingo
-Hora: 17:00
-Pastorets del Clot: el centenari
-Lugar: Escola del Clot – Jesuïtes El Clot, c/ València 680 (Barcelona)
-Organiza: Comunitat Cristiana St. Pere Claver del Clot
-Página Web: Comunitat Cristiana Sant Pere Claver
-=== ENLACE «» https://jesuites.net/es/agenda/celebracion-de-la-reconciliacion-de-adviento (html)
-Celebración de la reconciliación de Adviento | Jesuites Catalunya
+=== ENLACE «» https://jesuites.net/es/agenda/celebracion-del-perdon-de-adviento (html)
+Celebración del Perdón de Adviento | Jesuites Catalunya
 Buscar
 Iglesias y comunidades
-23-Nov-2026
-Celebración de la reconciliación de Adviento
+02-Dec-2026
+Celebración del Perdón de Adviento
 15 Dec
 Martes
-Hora: 19:30
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
-Eucaristía con la celebración comunitaria de la reconciliación
+Hora: 19:00
+Lugar: Centre Borja Sant Cugat del Vallès
+Organiza: Centre Borja - Missió Ignasiana Sant Cugat
+Un tiempo para revisar nuestra vida bajo la mirada de Jesús. Dejemos que su amor nos mueva a acogerlo más plenamente en nuestro corazón.
+Una experiencia de perdón para caminar hacia la Navidad con un corazón generoso, reconciliado y renovado, abierto al Señor que viene.
 Etiquetes
-Església Casp
+Centre Borja
 Agenda
-01 Dic
-Martes
-Hora: 13:30
-Eucaristia de Adviento en Esade
-Capilla de San Ignacio de Loyola. Esade. Campus Pedralbes. Barcelona
-Mar, 12/01/2026 - 13:30
+09 Dic
+Miércoles
+Hora: 14:30
+Misa de Adviento en IQS
+Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
+Mié, 12/09/2026 - 14:30
 + añadir a mi agenda
 Google
 Yahoo!
 Outlook.com
 Office.com
 iCal / Thunderbird / Outlook
-01 Dic
-Martes
-Hora: 19:30
-STOP CELEBREMOS ADVIENTO: Una llamada a la esperanza
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/01/2026 - 19:30
+10 Dic
+Jueves
+Hora: 19:00
+Una experiencia en África a la luz de los Ejercicios Espirituales
+Centre Borja Sant Cugat del Vallès
+Jue, 12/10/2026 - 19:00
 + añadir a mi agenda
 Google
 Yahoo!
@@ -147,6 +146,18 @@ Office.com
 iCal / Thunderbird / Outlook
 13 Dic
 Domingo
+Hora: 09:30
+Retiro de Adviento: ¡Abrid las puertas a Cristo!
+Centre Borja Sant Cugat del Vallès
+Dom, 12/13/2026 - 09:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+13 Dic
+Domingo
 Hora: 19:00
 Oración de Taizé en Sant Cugat
 Centre Borja Sant Cugat del Vallès
@@ -157,12 +168,175 @@ Yahoo!
 Outlook.com
 Office.com
 iCal / Thunderbird / Outlook
-15 Dic
+Más eventos de agenda
+=== ENLACE «» https://jesuites.net/es/agenda/celebracion-de-la-reconciliacion-de-adviento (html)
+Celebración de la reconciliación de Adviento | Jesuites Catalunya
+Buscar
+Iglesias y comunidades
+23-Nov-2026
+Celebración de la reconciliación de Adviento
+15 Dec
 Martes
 Hora: 19:30
-Celebración de la reconciliación de Adviento
+Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
+Eucaristía con la celebración comunitaria de la reconciliación
+Etiquetes
+Església Casp
+Agenda
+09 Dic
+Miércoles
+Hora: 14:30
+Misa de Adviento en IQS
+Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
+Mié, 12/09/2026 - 14:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+10 Dic
+Jueves
+Hora: 19:00
+Una experiencia en África a la luz de los Ejercicios Espirituales
+Centre Borja Sant Cugat del Vallès
+Jue, 12/10/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+10 Dic
+Jueves
+Hora: 19:30
+Eucaristía en recuerdo del P. Jacint Alegre SJ
 Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
+Jue, 12/10/2026 - 19:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+12 Dic
+Sábado
+Hora: 20:30
+Concierto de Gospel Clot: «Concierto solidario por la casa de Viladrau»
+Comunitat Cristiana Sant Pere Claver del Clot. Barcelona
+Sáb, 12/12/2026 - 20:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+13 Dic
+Domingo
+Hora: 09:30
+Retiro de Adviento: ¡Abrid las puertas a Cristo!
+Centre Borja Sant Cugat del Vallès
+Dom, 12/13/2026 - 09:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+13 Dic
+Domingo
+Hora: 19:00
+Oración de Taizé en Sant Cugat
+Centre Borja Sant Cugat del Vallès
+Dom, 12/13/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+Más eventos de agenda
+=== ENLACE «» https://jesuites.net/es/agenda/missa-del-pollet-lesglesia-de-casp (html)
+Missa del Pollet a l'Església de Casp | Jesuites Catalunya
+Buscar
+Iglesias y comunidades
+23-Nov-2026
+Missa del Pollet a l'Església de Casp
+24 Dec
+Jueves
+Hora: 19:00
+Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
+Etiquetes
+Església Casp
+Agenda
+09 Dic
+Miércoles
+Hora: 14:30
+Misa de Adviento en IQS
+Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
+Mié, 12/09/2026 - 14:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+10 Dic
+Jueves
+Hora: 19:00
+Una experiencia en África a la luz de los Ejercicios Espirituales
+Centre Borja Sant Cugat del Vallès
+Jue, 12/10/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+10 Dic
+Jueves
+Hora: 19:30
+Eucaristía en recuerdo del P. Jacint Alegre SJ
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/10/2026 - 19:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+12 Dic
+Sábado
+Hora: 20:30
+Concierto de Gospel Clot: «Concierto solidario por la casa de Viladrau»
+Comunitat Cristiana Sant Pere Claver del Clot. Barcelona
+Sáb, 12/12/2026 - 20:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+13 Dic
+Domingo
+Hora: 09:30
+Retiro de Adviento: ¡Abrid las puertas a Cristo!
+Centre Borja Sant Cugat del Vallès
+Dom, 12/13/2026 - 09:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+13 Dic
+Domingo
+Hora: 19:00
+Oración de Taizé en Sant Cugat
+Centre Borja Sant Cugat del Vallès
+Dom, 12/13/2026 - 19:00
 + añadir a mi agenda
 Google
 Yahoo!
@@ -185,24 +359,24 @@ Página Web: Casal Loiola
 Etiquetes
 Casal Loiola
 Agenda
-01 Dic
-Martes
-Hora: 13:30
-Eucaristia de Adviento en Esade
-Capilla de San Ignacio de Loyola. Esade. Campus Pedralbes. Barcelona
-Mar, 12/01/2026 - 13:30
+09 Dic
+Miércoles
+Hora: 14:30
+Misa de Adviento en IQS
+Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
+Mié, 12/09/2026 - 14:30
 + añadir a mi agenda
 Google
 Yahoo!
 Outlook.com
 Office.com
 iCal / Thunderbird / Outlook
-01 Dic
-Martes
-Hora: 19:30
-STOP CELEBREMOS ADVIENTO: Una llamada a la esperanza
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/01/2026 - 19:30
+10 Dic
+Jueves
+Hora: 19:00
+Una experiencia en África a la luz de los Ejercicios Espirituales
+Centre Borja Sant Cugat del Vallès
+Jue, 12/10/2026 - 19:00
 + añadir a mi agenda
 Google
 Yahoo!
@@ -235,85 +409,10 @@ Office.com
 iCal / Thunderbird / Outlook
 13 Dic
 Domingo
-Hora: 19:00
-Oración de Taizé en Sant Cugat
+Hora: 09:30
+Retiro de Adviento: ¡Abrid las puertas a Cristo!
 Centre Borja Sant Cugat del Vallès
-Dom, 12/13/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-15 Dic
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-Más eventos de agenda
-=== ENLACE «» https://jesuites.net/es/agenda/missa-del-pollet-lesglesia-de-casp (html)
-Missa del Pollet a l'Església de Casp | Jesuites Catalunya
-Buscar
-Iglesias y comunidades
-23-Nov-2026
-Missa del Pollet a l'Església de Casp
-24 Dec
-Jueves
-Hora: 19:00
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
-Etiquetes
-Església Casp
-Agenda
-01 Dic
-Martes
-Hora: 13:30
-Eucaristia de Adviento en Esade
-Capilla de San Ignacio de Loyola. Esade. Campus Pedralbes. Barcelona
-Mar, 12/01/2026 - 13:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-01 Dic
-Martes
-Hora: 19:30
-STOP CELEBREMOS ADVIENTO: Una llamada a la esperanza
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/01/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-10 Dic
-Jueves
-Hora: 19:30
-Eucaristía en recuerdo del P. Jacint Alegre SJ
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Jue, 12/10/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-12 Dic
-Sábado
-Hora: 20:30
-Concierto de Gospel Clot: «Concierto solidario por la casa de Viladrau»
-Comunitat Cristiana Sant Pere Claver del Clot. Barcelona
-Sáb, 12/12/2026 - 20:30
+Dom, 12/13/2026 - 09:30
 + añadir a mi agenda
 Google
 Yahoo!
@@ -326,105 +425,6 @@ Hora: 19:00
 Oración de Taizé en Sant Cugat
 Centre Borja Sant Cugat del Vallès
 Dom, 12/13/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-15 Dic
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-Más eventos de agenda
-=== ENLACE «» https://jesuites.net/es/agenda/misa-del-gallo-en-la-iglesia-de-casp (html)
-Misa del Gallo en la Iglesia de Casp | Jesuites Catalunya
-Buscar
-Iglesias y comunidades
-23-Nov-2026
-Misa del Gallo en la Iglesia de Casp
-24 Dec
-Jueves
-Hora: 23:30
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
-Etiquetes
-Església Casp
-Agenda
-01 Dic
-Martes
-Hora: 13:30
-Eucaristia de Adviento en Esade
-Capilla de San Ignacio de Loyola. Esade. Campus Pedralbes. Barcelona
-Mar, 12/01/2026 - 13:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-01 Dic
-Martes
-Hora: 19:30
-STOP CELEBREMOS ADVIENTO: Una llamada a la esperanza
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/01/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-10 Dic
-Jueves
-Hora: 19:30
-Eucaristía en recuerdo del P. Jacint Alegre SJ
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Jue, 12/10/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-12 Dic
-Sábado
-Hora: 20:30
-Concierto de Gospel Clot: «Concierto solidario por la casa de Viladrau»
-Comunitat Cristiana Sant Pere Claver del Clot. Barcelona
-Sáb, 12/12/2026 - 20:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-13 Dic
-Domingo
-Hora: 19:00
-Oración de Taizé en Sant Cugat
-Centre Borja Sant Cugat del Vallès
-Dom, 12/13/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-15 Dic
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
 + añadir a mi agenda
 Google
 Yahoo!

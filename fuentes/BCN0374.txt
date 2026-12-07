@@ -1,7 +1,7 @@
 ### BCN0374 · Ermita de Bellvitge · Carrer Ermita de Bellvitge, 2 · L'Hospitalet de Llobregat
 ### web: https://sites.google.com/site/parroquiesbellvitgegornal/ermita-de-bellvitge
 ### f3: -
-=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/ermita-de-bellvitge&followup=https://sites.google.com/site/parroquiesbellvitgegornal/ermita-de-bellvitge&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S100900460:1796049476102362 (html)
+=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/ermita-de-bellvitge&followup=https://sites.google.com/site/parroquiesbellvitgegornal/ermita-de-bellvitge&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-737599585:1796604263795747 (html)
 Google Drive: inici de sessió
 Inicia la sessió
 Ves a Google Drive

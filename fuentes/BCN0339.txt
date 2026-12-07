@@ -1,4 +1,7 @@
 ### BCN0339 · Capella de Santa Helena d'Agell · Camí de Santa Elena, s/n · Cabrera de Mar
 ### web: http://parroquiasantfeliudecabrera.blogspot.com
 ### f3: -
-=== WEB http://parroquiasantfeliudecabrera.blogspot.com: error: HTTP Error 429: Too Many Requests
+=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://www.blogger.com/blogin?u%3Dhttp://parroquiasantfeliudecabrera.blogspot.com/&followup=https://www.blogger.com/blogin?u%3Dhttp://parroquiasantfeliudecabrera.blogspot.com/&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1389064506:1796604236500980 (html)
+Inici de sessió: Comptes de Google
+Inicia la sessió
+Utilitza el teu Compte de Google

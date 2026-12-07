@@ -20,6 +20,7 @@ Misión, visión y valores
 Dónde estamos
 Qué hacemos
 Modelo asistencial
+Modelo de atención
 Servicios
 Especialidades
 Salud Mental
@@ -71,6 +72,7 @@ Misión, visión y valores
 Dónde estamos
 Qué hacemos
 Modelo asistencial
+Modelo de atención
 Servicios
 Especialidades
 Salud Mental
