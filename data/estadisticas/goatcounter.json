@@ -1,19 +1,15 @@
 {
- "generado": "2026-12-12T17:33+00:00",
+ "generado": "2026-12-13T16:53+00:00",
  "sitio": "misasbarcelona",
  "periodo_dias": [
-  "2026-09-19",
-  "2026-12-12"
+  "2026-09-20",
+  "2026-12-13"
  ],
  "periodo_listas": [
-  "2026-11-14",
-  "2026-12-12"
+  "2026-11-15",
+  "2026-12-13"
  ],
  "por_dia": [
-  {
-   "dia": "2026-09-19",
-   "visitas": 0
-  },
   {
    "dia": "2026-09-20",
    "visitas": 0
@@ -349,9 +345,14 @@
   {
    "dia": "2026-12-12",
    "visitas": 0
+  },
+  {
+   "dia": "2026-12-13",
+   "visitas": 0
   }
  ],
  "total_12_semanas": 76,
+ "aviso_total": "HTTP Error 404: Not Found",
  "paginas": [
   {
    "ruta": "/",
@@ -373,7 +374,7 @@
  "navegadores": [
   {
    "nombre": "Safari",
-   "visitas": 59
+   "visitas": 63
   },
   {
    "nombre": "Chrome",
@@ -383,7 +384,7 @@
  "sistemas": [
   {
    "nombre": "iOS",
-   "visitas": 55
+   "visitas": 57
   },
   {
    "nombre": "Android",
@@ -391,7 +392,7 @@
   },
   {
    "nombre": "macOS",
-   "visitas": 5
+   "visitas": 7
   },
   {
    "nombre": "Linux",
@@ -405,7 +406,7 @@
  "pantallas": [
   {
    "nombre": "phone",
-   "visitas": 68
+   "visitas": 70
   },
   {
    "nombre": "tablet",
@@ -413,13 +414,13 @@
   },
   {
    "nombre": "desktop",
-   "visitas": 6
+   "visitas": 8
   }
  ],
  "zonas": [
   {
    "nombre": "Spain",
-   "visitas": 72
+   "visitas": 76
   },
   {
    "nombre": "France",
@@ -441,7 +442,7 @@
  "idiomas": [
   {
    "nombre": "(unknown)",
-   "visitas": 76
+   "visitas": 80
   }
  ]
 }
