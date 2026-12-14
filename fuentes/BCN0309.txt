@@ -3,6 +3,7 @@
 ### f3: -
 === WEB https://llarsantaanna.net/ (html)
 Inici - Fundació Llar Santa Anna
+Omet la barra d'eines
 Quant al WordPress
 WordPress.org (en anglès)
 Documentació (en anglès)
