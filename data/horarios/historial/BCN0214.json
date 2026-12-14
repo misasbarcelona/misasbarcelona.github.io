@@ -541,5 +541,206 @@
     "confianza": "media"
    }
   ]
+ },
+ {
+  "comprobado": "2026-12-07",
+  "fuente": "F1",
+  "url": "https://www.sanfranciscodepaula.org/horarios",
+  "confianza": "alta",
+  "celebraciones": [
+   {
+    "tipo": "confesion",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "09:00",
+    "fin": "13:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Sábados: 9:00 a 13:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "17:00",
+    "fin": "20:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos: 17:00 a 20:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "lunes",
+     "miercoles"
+    ],
+    "inicio": "17:00",
+    "fin": "20:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Lunes y miércoles: 17:00 a 20:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "martes",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "09:00",
+    "fin": "14:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Martes, jueves y viernes: 9:00 a 14:00 y 17:00 a 20:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "martes",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "17:00",
+    "fin": "20:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Martes, jueves y viernes: 9:00 a 14:00 y 17:00 a 20:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "sabado",
+     "domingo"
+    ],
+    "inicio": "09:00",
+    "fin": "13:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "​Sábados y domingos: 9:00 a 13:00 y 17:00 a 20:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "confesion",
+    "dias": [
+     "sabado",
+     "domingo"
+    ],
+    "inicio": "17:00",
+    "fin": "20:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "​Sábados y domingos: 9:00 a 13:00 y 17:00 a 20:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Lunes a sábado: 19:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:15",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos y solemnidades de precepto: 11:15",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "adoracion",
+    "dias": [
+     "martes",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "09:00",
+    "fin": "14:00",
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Martes, jueves y viernes: 9:00 a 14:00",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "adoracion",
+    "dias": [
+     "viernes"
+    ],
+    "inicio": "19:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [
+     1
+    ],
+    "notas": "Nocturna: primer viernes de mes, desde las 19:30",
+    "fuente": "F1",
+    "url": "https://www.sanfranciscodepaula.org/horarios",
+    "comprobado": "2026-12-07",
+    "confianza": "alta"
+   }
+  ]
  }
 ]
