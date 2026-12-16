@@ -1,19 +1,15 @@
 {
- "generado": "2026-12-15T22:25+00:00",
+ "generado": "2026-12-16T13:51+00:00",
  "sitio": "misasbarcelona",
  "periodo_dias": [
-  "2026-09-22",
-  "2026-12-15"
+  "2026-09-23",
+  "2026-12-16"
  ],
  "periodo_listas": [
-  "2026-11-17",
-  "2026-12-15"
+  "2026-11-18",
+  "2026-12-16"
  ],
  "por_dia": [
-  {
-   "dia": "2026-09-22",
-   "visitas": 0
-  },
   {
    "dia": "2026-09-23",
    "visitas": 0
@@ -348,23 +344,26 @@
   },
   {
    "dia": "2026-12-15",
+   "visitas": 2
+  },
+  {
+   "dia": "2026-12-16",
    "visitas": 0
   }
  ],
- "total_12_semanas": 83,
- "aviso_total": "HTTP Error 404: Not Found",
+ "total_12_semanas": 85,
  "paginas": [
   {
    "ruta": "/",
    "titulo": "Misas Barcelona",
-   "visitas": 83
+   "visitas": 85
   }
  ],
  "eventos": [],
  "origen": [
   {
    "nombre": "(desconocido)",
-   "visitas": 82
+   "visitas": 84
   },
   {
    "nombre": "duckduckgo.com",
