@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T23:35+00:00",
+ "generado": "2026-12-17T11:55+00:00",
  "estado": "ok",
  "problemas": 0,
  "comprobaciones": [
@@ -122,9 +122,9 @@
  "tareas": [
   {
    "accion": "contenido",
-   "fecha": "2026-12-16T21:42:51Z",
+   "fecha": "2026-12-17T07:17:56Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/49912066899"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/49999297835"
   },
   {
    "accion": "horarios",
@@ -140,9 +140,9 @@
   },
   {
    "accion": "estadisticas",
-   "fecha": "2026-12-16T13:51:20Z",
+   "fecha": "2026-12-17T09:04:33Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/49812289208"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/50016487479"
   },
   {
    "accion": "comprobar",
@@ -152,9 +152,9 @@
   },
   {
    "accion": "pages build and deployment",
-   "fecha": "2026-12-16T16:20:09Z",
+   "fecha": "2026-12-17T09:04:56Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/49844492496"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/50016528648"
   }
  ],
  "web_publicada_al_dia": true
