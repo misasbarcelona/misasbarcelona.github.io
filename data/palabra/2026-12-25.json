@@ -66,43 +66,55 @@
   }
  },
  "ca": {
-  "title": "Nadal (Missa de Mitjanit)",
-  "url": "https://evangeli.net/evangeli/dia/2026-12-25",
-  "source": "evangeli.net",
-  "copyright": "© Albada Editorial / evangeli.net",
+  "title": "La Nativitat del Senyor (Nadal) Missa de mitjanit",
+  "url": "https://www.bible.com/bible/335/LUK.2.BCI",
+  "source": "Bíblia Catalana Interconfessional",
   "readings": [
    {
     "kind": "Primera lectura",
-    "title": "",
-    "ref": "Is 9,1-6",
+    "title": "Lectura del llibre d'Isaïes",
+    "ref": "Isaïes 9, 1-3. 5-6",
     "text": [
-     "El poble que avançava a les fosques ha vist una gran llum, una llum resplendeix per als qui vivien al país tenebrós. Els heu omplert de goig, d'una alegria immensa; s'alegren davant vostre com la gent a la sega, com fan festa els vencedors quan reparteixen el botí. Heu trossejat el jou que li pesava, la barra que duia a l'espatlla i l'agulló del qui l'arriava; tot ho heu trossejat com al dia de Madian. Les botes dels soldats que marquen el pas i els mantells rebolcats en la sang seran cremats i el foc els devorarà. Ens ha nascut un noi, ens ha estat donat un fill que porta a l'espatlla la insígnia de príncep. Déu li ha posat aquest nom: Conseller-prodigiós, Déu-heroi, Pare-per-sempre, Príncep-de-pau. Serà immens el principat, la pau no tindrà fi en el tron de David i en el seu regne, fonamentat i sostingut, des d'ara i per sempre, sobre el dret i la justícia. Això és el que farà el zel del Senyor de l'univers."
+     "El poble que caminava en la foscaha vist una gran llum;",
+     "una llum ha resplendit\nper als qui vivien\nal país tenebrós.\nEls has multiplicat, Senyor,\nels has omplert\nd’una alegria immensa.\nS’alegren davant teu\ncom la gent a la sega,\ncom els vencedors\nque es reparteixen el botí.\nEl jou que els afeixugava,\nla barra que duien a l’espatlla,\nel garrot del seu opressor,\ntot ho has trossejat\ncom el dia de Madian.",
+     "Perquè ens ha nascut un infant,\nens ha estat donat un fill\nque porta a l’espatlla\nla insígnia de príncep.\nAquest és el seu nom:\n«Conseller prodigiós», «Déu heroi»,\n«Pare per sempre»,\n«Príncep de pau».\nEstendrà arreu la sobirania,\ni la pau no tindrà fi.\nAssegut al tron de David,\nestablirà i refermarà el seu regne\nsobre el dret i la justícia,\ndes d’ara i per sempre.\nAixò és el que farà\nl’amor ardent del Senyor de l’univers."
     ]
    },
    {
     "kind": "Segona lectura",
-    "title": "",
-    "ref": "Tt 2,11-14",
+    "title": "Lectura de la carta de sant Pau a Titus",
+    "ref": "Titus 2, 11-14",
     "text": [
-     "Estimats: s'ha revelat l'amor de Déu, que vol salvar tots els homes, i ens ensenya que abandonem la impietat i els desigs mundans, per viure en aquest món una vida de sobrietat, de justícia i de pietat, mentre esperem que es compleixi feliçment la nostra esperança, que es manifesti la glòria de Jesucrist, Déu gran i salvador nostre. Ell s'entregà a si mateix per nosaltres, per rescatar-nos de l'esclavatge de les culpes, deixar-nos nets i fer de nosaltres un poble ben seu, apassionat per fer el bé."
+     "Déu ha manifestat la seva gràcia, que és font de salvació per a tothom i que ens ensenya a abandonar la impietat i els desigs mundans per viure en aquest món una vida de sobrietat, de justícia i de pietat, mentre esperem que es compleixi la benaurada esperança, que es manifesti la glòria del gran Déu i salvador nostre Jesucrist. Ell s’ha entregat a si mateix per nosaltres, per rescatar-nos de tota maldat i purificar-nos, perquè siguem el seu poble, la seva heretat preferida, apassionat per fer el bé."
     ]
    },
    {
     "kind": "Evangeli",
-    "title": "",
-    "ref": "Lc 2,1-14",
+    "title": "Lectura de l'evangeli segons sant Lluc",
+    "ref": "Lluc 2, 1-14",
     "text": [
-     "I s’esdevingué en aquells dies que sortí un edicte de Cèsar August perquè es fes un cens de tot l’imperi. Aquest primer cens es feu tenint Quirini el comandament de la Síria. I anaven tots a censar-se, cadascú a la seva ciutat. I pujà també Josep des de la Galilea, de la ciutat de Natzaret, a la Judea, a la ciutat de David, anomenada Betlem, ja que era de la casa i família de David, per tal de censar-se amb Maria, la seva esposa, que estava encinta. I s’esdevingué que, mentre eren allí, se li complí el temps del part, i infantà el seu fill primogènit, l’embolcallà i l’ajagué en una menjadora, perquè no hi havia per a ells lloc a la posada.",
-     "I hi havia uns pastors en aquell indret que pernoctaven al ras, vetllant a la nit per torns els seus ramats. I un àngel del Senyor se’ls presentà, i la glòria del Senyor els envoltà de llum i s’ompliren d’un gran temor. I l’àngel els digué: «No tingueu por, perquè vinc a anunciar-vos una gran alegria, que ho serà per a tot el poble: que avui us ha nascut a la ciutat de David el Salvador, que és el Crist, el Senyor. I això us servirà de senyal: trobareu un nadó embolcallat i ajagut en una menjadora». I de sobte s’ajuntà a l’àngel una multitud de la milícia celestial que lloaven Déu, dient: «Glòria a Déu en les altures i a la terra pau als homes en els quals ell es complau».",
-     "© Albada Editorial / evangeli.net"
+     "Per aquells dies sortí un edicte de Cèsar August ordenant que es fes el cens de tot l’imperi. Aquest cens va ser anterior al que es féu quan Quirini era governador de Síria. Tothom anava a inscriure’s, cadascú a la seva població. També Josep va pujar de Galilea, del poble de Natzaret, a Judea, al poble de David, que es diu Betlem, perquè era de la casa i la família de David. Josep havia d’inscriure’s juntament amb Maria, que estava compromesa amb ell en matrimoni. Maria esperava un fill.",
+     "Mentre eren allà, se li van complir els dies i va infantar el seu fill primogènit; el va faixar amb bolquers i el posà en una menjadora, perquè no hi havia lloc per a ells a la sala de l’hostal.",
+     "A la mateixa contrada hi havia uns pastors que vivien al ras i de nit es rellevaven per guardar el seu ramat. Un àngel del Senyor se’ls presentà i la glòria del Senyor els envoltà de llum. Ells es van espantar molt. Però l’àngel els digué:",
+     "– No tingueu por. Us anuncio una bona nova que portarà a tot el poble una gran alegria: avui, a la ciutat de David, us ha nascut un salvador, que és el Messies, el Senyor. Això us servirà de senyal: trobareu un infant faixat amb bolquers i posat en una menjadora.",
+     "I de sobte s’uní a l’àngel un estol dels exèrcits celestials que lloava Déu cantant:",
+     "– Glòria a Déu a dalt del cel, i a la terra pau als homes que ell estima."
     ]
    }
   ],
+  "reflection": {
+   "heading": "Les paraules dels Papes",
+   "text": [
+    "Admirem, estimats amics, la saviesa del Nadal. En el nen Jesús, Déu dóna al món una nova vida ―la seva―, per a tothom. No és una idea que resolgui tots els problemes sinó una història d'amor que ens involucra. Davant les expectatives dels pobles, Ell envia un nen perquè sigui paraula d'esperança; davant el dolor dels miserables, Ell envia un indefens, perquè sigui força per aixecar-se; davant la violència i l'opressió, Ell encén una llum suau que il·lumina amb la salvació tots els fills d'aquest món. (…) Mentre l'home vol convertir-se en Déu per dominar el proïsme, Déu vol convertir-se en home per alliberar-nos de tota esclavitud. Serà suficient aquest amor per canviar la nostra història?",
+    "La resposta arriba així que ens despertem, com els pastors, d'una nit mortal, a la llum de la vida naixent, contemplant el nen Jesús. A l'estable de Betlem, on Maria i Josep, plens de sorpresa, vetllen el nadó, el cel estavellat es converteix en «una multitud de l'exèrcit celestial» (Lc 2,13). Són hosts desarmades i desarmants, perquè canten la glòria de Déu, la manifestació de la qual a la terra és la pau (cf. v. 14); en el cor de Crist, en efecte, batega l'enllaç que uneix en l'amor el cel i la terra i el Creador amb les criatures. (…) Germanes i germans, la contemplació del Verb fet carn suscita a tota l'Església una paraula nova i veritable: proclamem, doncs, l'alegria del Nadal, que és festa de la fe, de la caritat i de l'esperança. És festa de la fe, perquè Déu es fa home, naixent de la Verge. És festa de la caritat, perquè el do del Fill redemptor es realitza a l'entrega fraterna. És festa de l'esperança, perquè el nen Jesús l'encén en nosaltres fent-nos missatgers de pau. Amb aquestes virtuts al cor, sense témer la nit, podem anar a trobar el clarejar del nou dia. (Papa Lleó XIV, Homilia del 24 de desembre de 2025)."
+   ],
+   "translated": "Google Translate"
+  },
   "saint": {
-   "name": "Anastasia, dt. de Sirmio",
-   "text": "Viu en el temps de Diocleciano, ajuda als cristians de Roma perseguits per l'emperador. Arrestada en Sirmio, en Iliria, no acceptant renegar la fe, és embarcada en una nau foradada, però se salva.",
+   "name": "Anastàsia, mart. de Sirmi",
+   "text": "Viu en el temps de Dioclecià, ajuda els cristians de Roma perseguits per l'emperador. Aturada a Sirmi, a Ilíria, no acceptant renegar la fe, és embarcada en una nau foradada, però se salva.",
    "url": "https://www.vaticannews.va/es/santos/12/25.html",
-   "translated": "Apertium"
+   "translated": "Google Translate"
   }
  }
 }
