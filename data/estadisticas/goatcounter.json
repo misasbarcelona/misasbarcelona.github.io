@@ -1,19 +1,15 @@
 {
- "generado": "2026-12-17T09:04+00:00",
+ "generado": "2026-12-18T08:59+00:00",
  "sitio": "misasbarcelona",
  "periodo_dias": [
-  "2026-09-24",
-  "2026-12-17"
+  "2026-09-25",
+  "2026-12-18"
  ],
  "periodo_listas": [
-  "2026-11-19",
-  "2026-12-17"
+  "2026-11-20",
+  "2026-12-18"
  ],
  "por_dia": [
-  {
-   "dia": "2026-09-24",
-   "visitas": 0
-  },
   {
    "dia": "2026-09-25",
    "visitas": 0
@@ -349,10 +345,13 @@
   {
    "dia": "2026-12-17",
    "visitas": 1
+  },
+  {
+   "dia": "2026-12-18",
+   "visitas": 0
   }
  ],
  "total_12_semanas": 86,
- "aviso_total": "HTTP Error 404: Not Found",
  "paginas": [
   {
    "ruta": "/",
@@ -374,7 +373,7 @@
  "navegadores": [
   {
    "nombre": "Safari",
-   "visitas": 68
+   "visitas": 71
   },
   {
    "nombre": "Chrome",
@@ -384,7 +383,7 @@
  "sistemas": [
   {
    "nombre": "iOS",
-   "visitas": 62
+   "visitas": 65
   },
   {
    "nombre": "Android",
@@ -406,7 +405,7 @@
  "pantallas": [
   {
    "nombre": "phone",
-   "visitas": 75
+   "visitas": 78
   },
   {
    "nombre": "tablet",
@@ -420,7 +419,7 @@
  "zonas": [
   {
    "nombre": "Spain",
-   "visitas": 81
+   "visitas": 84
   },
   {
    "nombre": "France",
@@ -442,7 +441,7 @@
  "idiomas": [
   {
    "nombre": "(unknown)",
-   "visitas": 86
+   "visitas": 89
   }
  ]
 }
