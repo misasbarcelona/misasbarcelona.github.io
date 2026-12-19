@@ -76,11 +76,18 @@
     ]
    }
   ],
+  "reflection": {
+   "heading": "Les paraules dels Papes",
+   "text": [
+    "És evident el contrast entre Maria, que tenia fe, i Zacaries, l'espòs d'Elisabet, que havia dubtat i no havia cregut la promesa de l'àngel i, per tant, va romandre en silenci fins al naixement de Joan. (…) De fet, Maria és beneïda perquè va creure: la trobada amb Déu és el fruit de la fe. Zacaries en canvi, qui va dubtar i no va creure, va romandre sord i mut. Créixer en fe durant el llarg silenci: sense fe, inevitablement romanem sords a la veu consoladora de Déu; i seguim sense poder pronunciar paraules de consol i esperança per als nostres germans. (…) La fe, al seu torn, es nodreix de la caritat. L'evangelista ens diu que «es va aixecar Maria i se'n va anar amb promptitud» (v. 39) cap a Elisabet: precipitada, no ansiosa, no ansiosa, sinó amb promptitud, en pau. «Es va aixecar»: un gest ple de preocupació. Podria haver-se quedat a casa per preparar-se per al naixement del seu fill, en lloc d'això, es preocupa primer dels altres que de si mateixa, demostrant, de fet, que ja és una deixebla d'aquest Senyor que porta al ventre. L'esdeveniment del naixement de Jesús va començar així amb un simple gest de caritat; a més, l'autèntica caritat sempre és el fruit de l'amor de Déu. La visita de l'evangeli de Maria a Elisabet, (...) Que la Mare de Déu ens obtingui la gràcia de viure un Nadal extravertit, però no dispers, extravertit: al centre no hi ha el nostre «Jo», sinó el Tu de Jesús i tu dels germans, especialment aquells que necessiten ajuda. Aleshores deixarem espai a l'amor que, també avui, vol fer-se carn i venir a viure entre nosaltres. (Papa Francesc, Àngelus del 23 de desembre de 2018)."
+   ],
+   "translated": "Google Translate"
+  },
   "saint": {
-   "name": "Pere Canisio, sacerdot jesuïta i doctor de l'Església",
-   "text": "Primer jesuïta holandès, Sant Pere Canisio, va viure en el segle XVI. Venerat com a segon Apòstol d'Alemanya després de sant Bonifaci.",
+   "name": "Pere Canisio, capellà jesuïta i doctor de l'Església",
+   "text": "Primer jesuïta holandès, Sant Pere Canisi, va viure al segle XVI. Venerat com a segon Apòstol d'Alemanya després de sant Bonifaci.",
    "url": "https://www.vaticannews.va/es/santos/12/21.html",
-   "translated": "Apertium"
+   "translated": "Google Translate"
   }
  }
 }
