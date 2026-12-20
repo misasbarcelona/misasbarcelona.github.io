@@ -9,64 +9,64 @@
   "web": "sin web"
  },
  "BCN0002": {
-  "actual": "ff3ab7daadc2",
-  "c2": "Misas: Lun, Mar, Jue, Vie 19:00; Mié 12:00; Sáb y vísperas 11:00, 19:15; Dom y festivos 11:00, 12:30, 19:00\nAdoración: Cada día 19:00; Jue 17:30",
+  "actual": "9a5d29f3ee81",
+  "c2": "",
   "d_hecha": "ff3ab7daadc2",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "ff3ab7daadc2",
   "leida": "ff3ab7daadc2",
   "web": "sin texto"
  },
  "BCN0003": {
-  "actual": "79f83bec5ea3",
+  "actual": "79820397062a",
   "c2": "Misas: Lun–Vie 8:00 (cat), 10:00 (cat), 11:00 (cat), 19:00 (cat), 20:15 (cat); Sáb 8:00 (cat), 10:00 (cat), 11:00 (cat), 18:00 (cat), 20:00 (cat); Sáb y vísperas 8:00 (cat), 10:00 (cat), 11:00 (cat), 18:00 (cat), 20:00 (cat); Dom 20:30 (cat); Dom y festivos 8:00 (cat), 8:00 (cast), 10:00 (cast), 11:30 (cat), 13:00 (cat), 18:00 (cast), 20:00 (cat), 20:30 (cat)\nConfesiones: Cada día 8:00–13:00, 18:00–21:00\nAdoración: Lun–Vie 18:00–19:00; Mié 21:00",
   "d_hecha": "79f83bec5ea3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "79f83bec5ea3",
   "leida": "79f83bec5ea3",
   "web": "ok"
  },
  "BCN0004": {
-  "actual": "bbd5d3191537",
-  "c2": "Misas: Lun–Vie 20:00; Sáb y vísperas 20:00; Dom y festivos 10:00 (cast), 12:00, 20:00",
+  "actual": "9cf2476bf3e5",
+  "c2": "",
   "d_hecha": "bbd5d3191537",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "bbd5d3191537",
   "leida": "bbd5d3191537",
   "web": "no responde"
  },
  "BCN0005": {
-  "actual": "e48981b66e69",
-  "c2": "Misas: Lun–Sáb 19:30 (cat); Mié 17:30; Dom y festivos 12:00 (cat), 19:30",
+  "actual": "eb6b1fc756b5",
+  "c2": "",
   "d_hecha": "e48981b66e69",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "e48981b66e69",
   "leida": "e48981b66e69",
   "web": "sin texto"
  },
  "BCN0006": {
-  "actual": "e50b5c9795be",
-  "c2": "Misas: Lun–Vie 19:00 (cat); Sáb 16:30, 18:30, 20:00 (cat); Dom y festivos 12:00 (cat), 13:00 (cast), 20:00 (cat)",
+  "actual": "a8a2781837d2",
+  "c2": "",
   "d_hecha": "e50b5c9795be",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "e50b5c9795be",
   "leida": "e50b5c9795be",
   "web": "no responde"
  },
  "BCN0007": {
-  "actual": "f2f0891a4b14",
+  "actual": "e1679c9269a8",
   "c2": "",
   "d_hecha": "f2f0891a4b14",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "f2f0891a4b14",
   "leida": "f2f0891a4b14",
   "web": "ok"
  },
  "BCN0008": {
-  "actual": "e39ae352d109",
-  "c2": "Misas: Sáb 20:00 (cat); Dom 11:00 (cat)",
+  "actual": "1a40b1863dc6",
+  "c2": "",
   "d_hecha": "e39ae352d109",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "e39ae352d109",
   "leida": "e39ae352d109",
   "web": "no responde"
@@ -90,19 +90,19 @@
   "web": "sin web"
  },
  "BCN0011": {
-  "actual": "eb81747a1ec4",
-  "c2": "Misas: Lun–Vie 11:00 (cat/cast); Sáb y vísperas 20:00 (cat/cast); Dom y festivos 11:00 (cast)",
+  "actual": "6d220d24476d",
+  "c2": "",
   "d_hecha": "eb81747a1ec4",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "eb81747a1ec4",
   "leida": "eb81747a1ec4",
   "web": "sin web"
  },
  "BCN0012": {
-  "actual": "97fb11129c1b",
+  "actual": "275157f7eb16",
   "c2": "",
   "d_hecha": "97fb11129c1b",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "97fb11129c1b",
   "leida": "97fb11129c1b",
   "web": "sin web"
@@ -270,19 +270,19 @@
   "web": "sin web"
  },
  "BCN0031": {
-  "actual": "42c7d3af7b72",
-  "c2": "Misas: Mié 19:30; Dom 12:30\nConfesiones: Mié 7:30, 8:30, 12:30, 13:30, 20:30; Dom 7:30, 8:30, 12:00, 12:30, 13:00, 13:30, 20:30; antes de misa\nAdoración: Mié 7:30, 8:30, 12:30, 13:30, 20:30; Dom 7:30, 8:00, 8:30, 10:30, 12:00, 12:30, 13:30, 14:00, 20:00, 20:30, 22:30",
+  "actual": "e7b5d841c5d9",
+  "c2": "Misas: Mié 19:30; Dom 12:30\nConfesiones: antes de misa\nAdoración: Mié 7:30, 8:30, 12:30, 13:30, 20:30; Dom 7:30, 8:00, 8:30, 10:30, 12:00, 12:30, 13:30, 14:00, 20:00, 20:30, 22:30",
   "d_hecha": "698259a3f11c",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "698259a3f11c",
   "leida": "698259a3f11c",
   "web": "ok"
  },
  "BCN0032": {
-  "actual": "657e87feb9be",
+  "actual": "c30391eb38b1",
   "c2": "",
   "d_hecha": "657e87feb9be",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "657e87feb9be",
   "leida": "657e87feb9be",
   "web": "ok"
@@ -306,19 +306,19 @@
   "web": "sin web"
  },
  "BCN0035": {
-  "actual": "840ebdcd85fc",
+  "actual": "37c8ea0e3760",
   "c2": "Misas: Sáb 19:30",
   "d_hecha": "bc0db9c116fa",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "bc0db9c116fa",
   "leida": "bc0db9c116fa",
   "web": "ok"
  },
  "BCN0036": {
-  "actual": "a54f2da03db5",
+  "actual": "d3a95a62ff30",
   "c2": "",
   "d_hecha": "a54f2da03db5",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "a54f2da03db5",
   "leida": "a54f2da03db5",
   "web": "ok"
@@ -450,10 +450,10 @@
   "web": "ok"
  },
  "BCN0051": {
-  "actual": "7bb4d0e80be2",
+  "actual": "adda013c9f75",
   "c2": "",
   "d_hecha": "a9460e057a27",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "a9460e057a27",
   "leida": "a9460e057a27",
   "web": "ok"
@@ -540,10 +540,10 @@
   "web": "sin web"
  },
  "BCN0061": {
-  "actual": "3a58d5829b4e",
-  "c2": "Misas: Lun–Vie 9:00 (cast), 19:30; Sáb y vísperas 20:00; Dom y festivos 10:30, 12:00 (cast), 13:00, 20:45",
+  "actual": "2c7f20a8349f",
+  "c2": "",
   "d_hecha": "3a58d5829b4e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "3a58d5829b4e",
   "leida": "3a58d5829b4e",
   "web": "no coincide"
@@ -558,28 +558,28 @@
   "web": "ok"
  },
  "BCN0063": {
-  "actual": "346ee9c1d5b2",
-  "c2": "Misas: Lun–Vie 18:30; Sáb 18:30; Dom 11:30, 19:30\nConfesiones: antes de misa",
+  "actual": "77f8c14679fc",
+  "c2": "",
   "d_hecha": "346ee9c1d5b2",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "346ee9c1d5b2",
   "leida": "346ee9c1d5b2",
   "web": "sin web"
  },
  "BCN0064": {
-  "actual": "1339423ce0e2",
+  "actual": "273ba4a78dcb",
   "c2": "",
   "d_hecha": "1339423ce0e2",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "1339423ce0e2",
   "leida": "1339423ce0e2",
   "web": "no responde"
  },
  "BCN0065": {
-  "actual": "2e04593fc058",
-  "c2": "Misas: Lun, Mié 12:00; Mar, Jue, Vie, Sáb 19:30; Dom 11:00",
+  "actual": "81461c6d2cea",
+  "c2": "",
   "d_hecha": "2e04593fc058",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2e04593fc058",
   "leida": "2e04593fc058",
   "web": "sin web"
@@ -801,10 +801,10 @@
   "web": "no responde"
  },
  "BCN0091": {
-  "actual": "70ac7f4c2c42",
+  "actual": "29ed291fd628",
   "c2": "",
   "d_hecha": "13b8f389e725",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "13b8f389e725",
   "leida": "13b8f389e725",
   "web": "ok"
@@ -855,10 +855,10 @@
   "web": "sin web"
  },
  "BCN0097": {
-  "actual": "91687dda501c",
-  "c2": "Misas: Mar 19:00, 19:30; Mié 21:00 (fr); Jue 19:00, 19:30, 23:30; Sáb 17:00; Dom 17:00\nConfesiones: Mar 19:00, 19:30; Mié 14:30, 21:00; Jue 19:00",
+  "actual": "8b2d1dc57a62",
+  "c2": "Misas: Mar 19:30; Mié 14:30; Jue 19:00 (fr), 19:00, 19:30, 23:30; Sáb 17:00, 17:30; Sáb y vísperas 19:30; Dom 17:00",
   "d_hecha": "6fcc5ad52008",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "6fcc5ad52008",
   "leida": "6fcc5ad52008",
   "web": "ok"
@@ -891,22 +891,22 @@
   "web": "sin web"
  },
  "BCN0101": {
-  "actual": "131b2601a172",
+  "actual": "a01bd418b309",
   "c2": "",
   "d_hecha": "131b2601a172",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "131b2601a172",
   "leida": "131b2601a172",
   "web": "sin web"
  },
  "BCN0102": {
-  "actual": "2744ce4617f7",
-  "c2": "Misas: Lun–Sáb 8:30 (cat), 20:00 (cast); Jue 19:45, 20:00; Sáb y vísperas 20:00; Dom y festivos 9:00 (cat), 12:00 (cast), 19:30 (cat/cast)\nAdoración: Mié 8:30, 9:00",
+  "actual": "a5682ef37e95",
+  "c2": "",
   "d_hecha": "f946617466c5",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "f946617466c5",
   "leida": "f946617466c5",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0103": {
   "actual": "da39a3ee5e6b",
@@ -1044,13 +1044,13 @@
   "web": "sin web"
  },
  "BCN0119": {
-  "actual": "d71c2e76c48d",
+  "actual": "7d69ae0e4d6d",
   "c2": "",
   "d_hecha": "d71c2e76c48d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "d71c2e76c48d",
   "leida": "d71c2e76c48d",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0120": {
   "actual": "da39a3ee5e6b",
@@ -1098,19 +1098,19 @@
   "web": "sin web"
  },
  "BCN0125": {
-  "actual": "1b9d9f39ae9a",
-  "c2": "Misas: Lun–Vie 20:30; Sáb y vísperas 20:30; Dom 10:00, 18:00; Dom y festivos 10:00",
+  "actual": "a9107ce506c0",
+  "c2": "",
   "d_hecha": "1b9d9f39ae9a",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "1b9d9f39ae9a",
   "leida": "1b9d9f39ae9a",
   "web": "sin web"
  },
  "BCN0126": {
-  "actual": "27e3fb149612",
-  "c2": "Misas: Lun–Vie 8:00, 9:00; Sáb 20:00; Sáb y vísperas 20:00; Dom y festivos 9:00, 11:45, 13:00 (cast), 19:30, 20:00",
+  "actual": "8393224234bd",
+  "c2": "",
   "d_hecha": "27e3fb149612",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "27e3fb149612",
   "leida": "27e3fb149612",
   "web": "no responde"
@@ -1134,181 +1134,181 @@
   "web": "ok"
  },
  "BCN0129": {
-  "actual": "07d3716fb5d9",
-  "c2": "Misas: Lun–Vie 9:00 (cat), 11:00 (cast), 13:00 (cat), 20:00 (cat); Sáb y vísperas 11:00 (cast), 13:00 (cat), 19:00 (cast), 20:00 (cat); Dom y festivos 9:30 (cat), 11:00 (cast), 12:00 (cat), 13:00 (cast), 19:00 (cat), 20:00 (cast)",
+  "actual": "50387d55e38c",
+  "c2": "",
   "d_hecha": "d59322b3ba3f",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "d59322b3ba3f",
   "leida": "d59322b3ba3f",
   "web": "ok"
  },
  "BCN0130": {
-  "actual": "46bbb2d40d20",
-  "c2": "Misas: Cada día 10:00 (cast), 19:30 (cast); Sáb y vísperas 10:00 (cast), 19:30 (cast); Dom y festivos 10:30 (cat), 12:00 (cast), 19:30 (cast)",
+  "actual": "acb44a1055d0",
+  "c2": "",
   "d_hecha": "46bbb2d40d20",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "46bbb2d40d20",
   "leida": "46bbb2d40d20",
   "web": "sin web"
  },
  "BCN0131": {
-  "actual": "30e1228d71fd",
-  "c2": "Misas: Lun, Vie 10:00; Dom y festivos 11:00",
+  "actual": "9af1ab2162a5",
+  "c2": "",
   "d_hecha": "30e1228d71fd",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "30e1228d71fd",
   "leida": "30e1228d71fd",
   "web": "sin web"
  },
  "BCN0132": {
-  "actual": "c89a5a72c2fe",
-  "c2": "Misas: Lun–Vie 10:00, 19:00; Sáb y vísperas 10:00, 18:00\nConfesiones: antes de misa\nAdoración: Lun–Vie 19:00–20:00; Vie 10:30, 11:00, 20:00",
+  "actual": "57d9096b766c",
+  "c2": "Misas: Lun–Vie 10:00, 19:00; Sáb y vísperas 10:00, 18:00\nConfesiones: antes de misa\nAdoración: Lun–Vie 19:00–20:00",
   "d_hecha": "c829398851a7",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "c829398851a7",
   "leida": "c829398851a7",
   "web": "ok"
  },
  "BCN0133": {
-  "actual": "6a15fa0b5df0",
-  "c2": "Misas: Lun–Vie 12:00; Sáb y vísperas 20:00; Dom y festivos 9:30, 12:00, 20:00",
+  "actual": "b260dbe0c2ec",
+  "c2": "",
   "d_hecha": "6a15fa0b5df0",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "6a15fa0b5df0",
   "leida": "6a15fa0b5df0",
   "web": "ok"
  },
  "BCN0134": {
-  "actual": "9b693c3ec843",
-  "c2": "Misas: Dom 11:30",
+  "actual": "96c3dc9323fd",
+  "c2": "",
   "d_hecha": "9b693c3ec843",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "9b693c3ec843",
   "leida": "9b693c3ec843",
   "web": "ok"
  },
  "BCN0135": {
-  "actual": "fd08ae0e54ef",
-  "c2": "Misas: Mar, Mié, Vie 19:00; Dom 11:00 (cat), 13:00 (cast)",
+  "actual": "6a6db0edc797",
+  "c2": "",
   "d_hecha": "fd08ae0e54ef",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "fd08ae0e54ef",
   "leida": "fd08ae0e54ef",
   "web": "no responde"
  },
  "BCN0136": {
-  "actual": "80e7793c7d8e",
-  "c2": "Misas: Mar, Mié 10:00; Jue 19:30; Sáb 19:30; Dom y festivos 12:00",
+  "actual": "18666e0be2db",
+  "c2": "",
   "d_hecha": "80e7793c7d8e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "80e7793c7d8e",
   "leida": "80e7793c7d8e",
   "web": "sin web"
  },
  "BCN0137": {
-  "actual": "6ce3f4d7da4b",
-  "c2": "Misas: Lun–Sáb y vísperas 20:00; Dom 11:30 (cat), 13:00 (cast)",
+  "actual": "daa503b2ee66",
+  "c2": "",
   "d_hecha": "6ce3f4d7da4b",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "6ce3f4d7da4b",
   "leida": "6ce3f4d7da4b",
   "web": "sin web"
  },
  "BCN0138": {
-  "actual": "b2f8d8a5e7c2",
-  "c2": "Misas: Lun–Sáb y vísperas 9:30, 13:00, 20:00; Sáb 9:30, 13:00, 18:00; Dom y festivos 10:30, 12:00, 13:00, 18:00, 20:00",
+  "actual": "011d8f726966",
+  "c2": "",
   "d_hecha": "86e243a6173c",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "86e243a6173c",
   "leida": "86e243a6173c",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0139": {
-  "actual": "b3f4be5d5a19",
-  "c2": "Misas: Lun–Sáb 9:00; Dom 12:00, 20:00",
+  "actual": "63ed67a20ebf",
+  "c2": "",
   "d_hecha": "b3f4be5d5a19",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b3f4be5d5a19",
   "leida": "b3f4be5d5a19",
   "web": "ok"
  },
  "BCN0140": {
-  "actual": "e5e50ef1cb41",
-  "c2": "Misas: Lun–Vie 20:00; Sáb y vísperas 20:00 (cast); Dom y festivos 11:00, 13:00 (cast), 20:00 (cast)",
+  "actual": "11549ca39f5d",
+  "c2": "",
   "d_hecha": "e5e50ef1cb41",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "e5e50ef1cb41",
   "leida": "e5e50ef1cb41",
   "web": "no coincide"
  },
  "BCN0141": {
-  "actual": "a8eb324a9ea3",
-  "c2": "Misas: Lun–Sáb 19:00; Sáb y vísperas 19:00; Dom y festivos 10:00 (cat), 12:00 (cast)",
+  "actual": "e6f2687b0df5",
+  "c2": "",
   "d_hecha": "a8eb324a9ea3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a8eb324a9ea3",
   "leida": "a8eb324a9ea3",
   "web": "no responde"
  },
  "BCN0142": {
-  "actual": "147c22c5e104",
+  "actual": "10ceea6c524e",
   "c2": "",
   "d_hecha": "147c22c5e104",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "147c22c5e104",
   "leida": "147c22c5e104",
   "web": "sin web"
  },
  "BCN0143": {
-  "actual": "30c970e31c1d",
-  "c2": "Misas: Lun–Vie 9:00 (cast), 20:00 (cat); Sáb y festivos 9:00, 20:00 (cat); Dom y festivos 9:00, 12:00, 13:00 (cast), 20:00 (cat)\nConfesiones: antes de misa",
+  "actual": "9e1c734d303f",
+  "c2": "",
   "d_hecha": "30c970e31c1d",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "30c970e31c1d",
   "leida": "30c970e31c1d",
   "web": "sin web"
  },
  "BCN0144": {
-  "actual": "28f8e1a3a1e0",
+  "actual": "10bcbd3a7b61",
   "c2": "Misas: Lun–Vie 20:00; Sáb 19:00; Dom 11:30 (cat), 13:00 (cast)\nConfesiones: antes de misa\nAdoración: Jue 9:00–20:00",
   "d_hecha": "28f8e1a3a1e0",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "28f8e1a3a1e0",
   "leida": "28f8e1a3a1e0",
   "web": "ok"
  },
  "BCN0145": {
-  "actual": "1962f8ebd192",
+  "actual": "6ee0e3000fa0",
   "c2": "Misas: Lun–Vie 13:00, 19:00, 19:30; Lun–Sáb 13:30; Sáb 13:00 (pt); Dom y festivos 11:30, 19:30",
   "d_hecha": "18efdbbaad4a",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "18efdbbaad4a",
   "leida": "18efdbbaad4a",
   "web": "ok"
  },
  "BCN0146": {
-  "actual": "919f6c4d2166",
+  "actual": "08af3e41fb9d",
   "c2": "Confesiones: a petición",
   "d_hecha": "919f6c4d2166",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "919f6c4d2166",
   "leida": "919f6c4d2166",
   "web": "ok"
  },
  "BCN0147": {
-  "actual": "7e40b97b45a8",
+  "actual": "fc81a7709162",
   "c2": "Misas: Lun–Vie 7:30, 8:00 (cat), 19:00, 20:00 (cast); Sáb 13:00 (cast), 19:00, 20:00 (cat); Sáb y festivos 12:00; Dom y festivos 10:00, 11:00 (cat), 13:00 (cast), 19:00, 20:00 (cat/cast); festivos 13:00 (cat), 20:00 (cast)",
   "d_hecha": "7e40b97b45a8",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "7e40b97b45a8",
   "leida": "7e40b97b45a8",
   "web": "ok"
  },
  "BCN0148": {
-  "actual": "ce3ffe54a156",
+  "actual": "28a4da668866",
   "c2": "Misas: Lun–Vie 7:00, 16:00, 20:00; Sáb 10:00, 17:00; Dom y festivos 8:00, 10:30 (en), 12:30, 17:00, 20:00\nConfesiones: antes de misa",
   "d_hecha": "ce3ffe54a156",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "ce3ffe54a156",
   "leida": "ce3ffe54a156",
   "web": "ok"
@@ -1332,13 +1332,13 @@
   "web": "sin web"
  },
  "BCN0151": {
-  "actual": "9e06c5e457a3",
+  "actual": "21c0145a88b5",
   "c2": "",
   "d_hecha": "9e06c5e457a3",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "9e06c5e457a3",
   "leida": "9e06c5e457a3",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0152": {
   "actual": "da39a3ee5e6b",
@@ -1386,10 +1386,10 @@
   "web": "sin web"
  },
  "BCN0157": {
-  "actual": "a0eb14dc8be0",
+  "actual": "fe43af094450",
   "c2": "",
   "d_hecha": "74d5c1eef4f9",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "74d5c1eef4f9",
   "leida": "74d5c1eef4f9",
   "web": "ok"
@@ -1449,10 +1449,10 @@
   "web": "ok"
  },
  "BCN0165": {
-  "actual": "269826c0e7d3",
+  "actual": "f46aa6e4b62e",
   "c2": "",
   "d_hecha": "c1c7a610118b",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "c1c7a610118b",
   "leida": "c1c7a610118b",
   "web": "ok"
@@ -1485,10 +1485,10 @@
   "web": "sin web"
  },
  "BCN0169": {
-  "actual": "eb36bda61d0c",
-  "c2": "Misas: Dom y festivos 12:00 (cast)",
+  "actual": "dc8008495f3d",
+  "c2": "",
   "d_hecha": "eb36bda61d0c",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "eb36bda61d0c",
   "leida": "eb36bda61d0c",
   "web": "sin web"
@@ -1503,10 +1503,10 @@
   "web": "sin web"
  },
  "BCN0177": {
-  "actual": "83009526ba42",
-  "c2": "Misas: Sáb y vísperas 20:00; Dom y festivos 10:00 (cat); festivos 10:00, 12:00",
+  "actual": "1fa9982682cb",
+  "c2": "",
   "d_hecha": "83009526ba42",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "83009526ba42",
   "leida": "83009526ba42",
   "web": "sin web"
@@ -1674,811 +1674,811 @@
   "web": "sin web"
  },
  "BCN0196": {
-  "actual": "b9b1c0a828c3",
+  "actual": "1b8e019521ed",
   "c2": "Misas: Lun–Vie 9:00 (cast), 10:00 (en), 20:00 (cat); Lun–Sáb y festivos 10:00; Sáb 9:00 (cast), 20:00; Dom 9:00, 10:30 (cat), 11:45 (cast), 13:00 (cat), 18:30 (cat), 20:00 (cast); Dom y festivos 9:00, 10:30 (cat), 11:45 (cast), 13:00 (cat), 18:30 (cat), 20:00 (cast)\nConfesiones: antes de misa\nAdoración: Jue 20:30–22:30, 20:30–21:30",
   "d_hecha": "b9b1c0a828c3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b9b1c0a828c3",
   "leida": "b9b1c0a828c3",
   "web": "ok"
  },
  "BCN0197": {
-  "actual": "074e0962c93e",
-  "c2": "Misas: Dom 11:00",
+  "actual": "ebe6399ad7a8",
+  "c2": "",
   "d_hecha": "074e0962c93e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "074e0962c93e",
   "leida": "074e0962c93e",
   "web": "ok"
  },
  "BCN0198": {
-  "actual": "6a04d32abca6",
-  "c2": "Misas: Cada día 10:00 (tl), 16:00 (tl); Vie 19:00, 19:00 (cast), 19:30 (tl), 19:30; Sáb 19:00, 19:00 (cast); Dom y festivos 10:00 (tl), 11:30 (cast), 12:45 (cast), 16:00, 16:00 (en), 18:00, 18:00 (tl)\nAdoración: Mié 19:30; Jue 18:00, 19:00, 19:00 (cast)",
+  "actual": "109d06f7f604",
+  "c2": "",
   "d_hecha": "6a04d32abca6",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "6a04d32abca6",
   "leida": "6a04d32abca6",
   "web": "sin web"
  },
  "BCN0199": {
-  "actual": "90f284db8148",
-  "c2": "Misas: Dom 11:00",
+  "actual": "446b027ed0d0",
+  "c2": "",
   "d_hecha": "90f284db8148",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "90f284db8148",
   "leida": "90f284db8148",
   "web": "no coincide"
  },
  "BCN0200": {
-  "actual": "8be9d578ad35",
-  "c2": "Misas: Lun–Vie 8:30, 19:30; Sáb y vísperas 19:30; Dom y festivos 9:00, 12:00",
+  "actual": "f2c21a5b97be",
+  "c2": "",
   "d_hecha": "8be9d578ad35",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "8be9d578ad35",
   "leida": "8be9d578ad35",
   "web": "sin web"
  },
  "BCN0201": {
-  "actual": "f288912f9b53",
-  "c2": "Misas: Lun–Vie 19:30; Mar 18:00; Sáb 19:30; Dom y festivos 12:30\nConfesiones: Vie 19:30",
+  "actual": "b8e4e5bc36aa",
+  "c2": "Misas: Lun–Vie 19:30; Mar 18:00; Sáb 19:30; Dom y festivos 12:30",
   "d_hecha": "ffdfa7646ac1",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "ffdfa7646ac1",
   "leida": "ffdfa7646ac1",
   "web": "ok"
  },
  "BCN0202": {
-  "actual": "4c8668dd3428",
-  "c2": "Misas: Mar–Jue 19:30; Sáb y vísperas 20:00 (cat); Dom y festivos 10:30 (cast), 12:00 (cat)",
+  "actual": "283d750778e1",
+  "c2": "",
   "d_hecha": "4c8668dd3428",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "4c8668dd3428",
   "leida": "4c8668dd3428",
   "web": "sin web"
  },
  "BCN0203": {
-  "actual": "d233df0f3105",
+  "actual": "aa1d1c858711",
   "c2": "",
   "d_hecha": "d233df0f3105",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "d233df0f3105",
   "leida": "d233df0f3105",
   "web": "sin web"
  },
  "BCN0204": {
-  "actual": "a77864c48f78",
+  "actual": "587abf4c315b",
   "c2": "Confesiones: Sáb 18:00, 19:00; Dom 12:00",
   "d_hecha": "a77864c48f78",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a77864c48f78",
   "leida": "a77864c48f78",
   "web": "ok"
  },
  "BCN0205": {
-  "actual": "98112f092c7e",
-  "c2": "Misas: Mié, Vie 9:00; Dom 19:00; Dom y festivos 11:00",
+  "actual": "1474854f03d4",
+  "c2": "",
   "d_hecha": "98112f092c7e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "98112f092c7e",
   "leida": "98112f092c7e",
   "web": "ok"
  },
  "BCN0206": {
-  "actual": "1a36dc846f06",
-  "c2": "Misas: Lun–Vie 19:00; Sáb y vísperas 19:00; Dom y festivos 10:00, 12:00, 19:00",
+  "actual": "cacb87b42147",
+  "c2": "",
   "d_hecha": "1a36dc846f06",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "1a36dc846f06",
   "leida": "1a36dc846f06",
   "web": "sin web"
  },
  "BCN0207": {
-  "actual": "360c887fd525",
-  "c2": "Misas: Lun–Vie 9:30; Sáb y vísperas 19:00; Dom y festivos 11:30, 13:00 (cast)",
+  "actual": "0c07b576cc1b",
+  "c2": "",
   "d_hecha": "360c887fd525",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "360c887fd525",
   "leida": "360c887fd525",
   "web": "sin web"
  },
  "BCN0208": {
-  "actual": "fa155e73cbaf",
+  "actual": "2ebac4812692",
   "c2": "",
   "d_hecha": "fa155e73cbaf",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "fa155e73cbaf",
   "leida": "fa155e73cbaf",
   "web": "sin web"
  },
  "BCN0209": {
-  "actual": "53d916536c12",
-  "c2": "Misas: Lun–Sáb 9:30; Sáb y vísperas 19:00; Dom y festivos 11:00 (cat); festivos 11:00",
+  "actual": "f4e867733c6b",
+  "c2": "",
   "d_hecha": "53d916536c12",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "53d916536c12",
   "leida": "53d916536c12",
   "web": "sin web"
  },
  "BCN0210": {
-  "actual": "837259f99d35",
-  "c2": "Misas: Mar–Vie 20:00; Sáb y vísperas 20:00; Dom y festivos 11:00, 12:30",
+  "actual": "1f69ecd94e80",
+  "c2": "",
   "d_hecha": "837259f99d35",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "837259f99d35",
   "leida": "837259f99d35",
   "web": "sin web"
  },
  "BCN0211": {
-  "actual": "ca9db868ccb0",
-  "c2": "Misas: Lun, Mié, Vie 20:00 (cast); Mar, Jue 20:00 (cat); Sáb y vísperas 20:00 (cat/cast); Dom y festivos 11:00, 13:00 (cast), 20:00 (cast)",
+  "actual": "491cd34597f6",
+  "c2": "",
   "d_hecha": "ca9db868ccb0",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "ca9db868ccb0",
   "leida": "ca9db868ccb0",
   "web": "no responde"
  },
  "BCN0212": {
-  "actual": "ae1cb3576667",
-  "c2": "Misas: Sáb y vísperas 20:15 (cat); Dom y festivos 12:30 (cast)\nConfesiones: a petición",
+  "actual": "2f1dd5754051",
+  "c2": "",
   "d_hecha": "ae1cb3576667",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "ae1cb3576667",
   "leida": "ae1cb3576667",
   "web": "sin web"
  },
  "BCN0213": {
-  "actual": "2a58eb0b10c6",
+  "actual": "0e30ae0e40ee",
   "c2": "Misas: Lun–Vie 20:00; Sáb 20:00; Dom y festivos 11:30, 18:30, 20:00\nConfesiones: antes de misa\nAdoración: Vie 17:30–19:45",
   "d_hecha": "2a58eb0b10c6",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2a58eb0b10c6",
   "leida": "2a58eb0b10c6",
   "web": "ok"
  },
  "BCN0214": {
-  "actual": "74ed033239c2",
+  "actual": "5ba40f310ab8",
   "c2": "Misas: Lun–Sáb 19:00; Vie 11:15; Dom y festivos 11:15\nConfesiones: Lun, Mié 17:00–20:00; Mar, Jue, Vie 9:00–14:00, 17:00–20:00; Sáb 9:00–13:00; Sáb, Dom 9:00–13:00, 17:00–20:00; Dom 17:00–20:00; a petición\nAdoración: Mar, Jue, Vie 9:00–14:00",
   "d_hecha": "29694581a10f",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "29694581a10f",
   "leida": "29694581a10f",
   "web": "ok"
  },
  "BCN0215": {
-  "actual": "3a95a0b25bf3",
+  "actual": "58a18ebc024e",
   "c2": "Misas: Lun–Vie 8:00 (cat), 10:00 (cat), 11:00 (cat), 19:00 (cat), 20:15 (cat); Sáb 8:00 (cat), 10:00 (cat), 11:00 (cat), 18:00 (cat), 20:00 (cat); Sáb y vísperas 8:00 (cat), 10:00 (cat), 11:00 (cat), 18:00 (cat), 20:00 (cat); Dom 20:30 (cat); Dom y festivos 8:00 (cat), 8:00 (cast), 10:00 (cast), 11:30 (cat), 13:00 (cat), 18:00 (cast), 20:00 (cat), 20:30 (cat)\nConfesiones: Cada día 8:00–13:00, 18:00–21:00\nAdoración: Lun–Vie 18:00–19:00; Mié 21:00",
   "d_hecha": "d949b1058698",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "d949b1058698",
   "leida": "d949b1058698",
   "web": "ok"
  },
  "BCN0216": {
-  "actual": "c63820ea8517",
-  "c2": "Misas: Mar–Vie 20:00 (cast); Sáb y vísperas 20:00 (cast), 21:30; Dom y festivos 10:00 (cast), 12:00 (cast)",
+  "actual": "3170fdcd44d7",
+  "c2": "",
   "d_hecha": "c63820ea8517",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "c63820ea8517",
   "leida": "c63820ea8517",
   "web": "sin web"
  },
  "BCN0217": {
-  "actual": "a74d8b470e6e",
+  "actual": "81319213db3c",
   "c2": "Misas: Lun, Mié, Jue 19:30; Mar, Vie 9:30; Sáb 19:30; Dom y festivos 12:30",
   "d_hecha": "a74d8b470e6e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a74d8b470e6e",
   "leida": "a74d8b470e6e",
   "web": "ok"
  },
  "BCN0218": {
-  "actual": "abb8fca28741",
-  "c2": "Misas: Dom y festivos 11:00",
+  "actual": "4a15339ef6b4",
+  "c2": "",
   "d_hecha": "abb8fca28741",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "abb8fca28741",
   "leida": "abb8fca28741",
   "web": "sin web"
  },
  "BCN0219": {
-  "actual": "113f290193e1",
-  "c2": "Misas: Lun–Vie 13:15, 20:00; Sáb y vísperas 13:15, 20:00; Dom y festivos 10:00, 11:30, 13:00, 20:00\nAdoración: Jue 13:00, 13:45, 20:00, 20:30",
+  "actual": "906c935e52f5",
+  "c2": "",
   "d_hecha": "113f290193e1",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "113f290193e1",
   "leida": "113f290193e1",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0220": {
-  "actual": "eeba4ab8810b",
-  "c2": "Misas: Lun–Vie 9:30, 20:00; Sáb 20:00; Sáb y vísperas 20:00; Dom y festivos 9:30 (cast), 20:00",
+  "actual": "0a0dc677d03e",
+  "c2": "",
   "d_hecha": "eeba4ab8810b",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "eeba4ab8810b",
   "leida": "eeba4ab8810b",
   "web": "sin texto"
  },
  "BCN0221": {
-  "actual": "74b0694814cd",
-  "c2": "Misas: Lun, Mar, Mié, Vie 12:00; Jue 12:00, 20:00; Sáb y vísperas 12:00, 20:00; Dom y festivos 10:15, 13:15, 20:00",
+  "actual": "7472116ac50a",
+  "c2": "",
   "d_hecha": "74b0694814cd",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "74b0694814cd",
   "leida": "74b0694814cd",
   "web": "sin web"
  },
  "BCN0222": {
-  "actual": "9a7b89636463",
-  "c2": "Misas: Lun–Sáb 19:30; Sáb y vísperas 20:00; Dom y festivos 11:00, 12:30",
+  "actual": "2b7f3a5dfef1",
+  "c2": "",
   "d_hecha": "9a7b89636463",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "9a7b89636463",
   "leida": "9a7b89636463",
   "web": "sin web"
  },
  "BCN0223": {
-  "actual": "e2353b8505b4",
+  "actual": "e358cf648925",
   "c2": "Misas: Lun–Sáb 12:00 (cat); Mar, Jue, Sáb 19:00 (cat); Dom y festivos 10:30 (cast), 12:00 (cat), 19:00 (cat/cast)",
   "d_hecha": "c2e37f20e54e",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "c2e37f20e54e",
   "leida": "c2e37f20e54e",
   "web": "ok"
  },
  "BCN0224": {
-  "actual": "7f968e4157ba",
-  "c2": "Misas: Lun–Vie 19:30 (cat); Sáb y vísperas 19:30 (cat); Dom 11:00 (cat), 12:30 (cast)",
+  "actual": "f618fda7652f",
+  "c2": "",
   "d_hecha": "7f968e4157ba",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "7f968e4157ba",
   "leida": "7f968e4157ba",
   "web": "sin web"
  },
  "BCN0225": {
-  "actual": "a50f2d68015f",
-  "c2": "Misas: Mar–Sáb 19:00; Dom 12:00, 19:00",
+  "actual": "d96ec7350a72",
+  "c2": "",
   "d_hecha": "a50f2d68015f",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "a50f2d68015f",
   "leida": "a50f2d68015f",
   "web": "sin web"
  },
  "BCN0226": {
-  "actual": "7e1dad5910a4",
+  "actual": "ea2c2116e7d6",
   "c2": "",
   "d_hecha": "7e1dad5910a4",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "7e1dad5910a4",
   "leida": "7e1dad5910a4",
   "web": "ok"
  },
  "BCN0227": {
-  "actual": "d657a47c7ed3",
-  "c2": "Misas: Mié 18:00; Dom y festivos 11:30",
+  "actual": "1371b83e297a",
+  "c2": "",
   "d_hecha": "d657a47c7ed3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "d657a47c7ed3",
   "leida": "d657a47c7ed3",
   "web": "sin web"
  },
  "BCN0228": {
-  "actual": "41aa717111d3",
-  "c2": "Misas: Lun–Sáb 20:00 (cast); Dom y festivos 11:00 (cast), 12:30 (cast), 20:00 (cat)",
+  "actual": "54668f00f68c",
+  "c2": "",
   "d_hecha": "41aa717111d3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "41aa717111d3",
   "leida": "41aa717111d3",
   "web": "sin web"
  },
  "BCN0229": {
-  "actual": "3cd8f0572c8e",
+  "actual": "bdcd8bef233d",
   "c2": "Misas: Lun–Vie 8:00, 19:30; Sáb 8:00, 19:30; Dom 10:30, 12:30, 19:30",
   "d_hecha": "3cd8f0572c8e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "3cd8f0572c8e",
   "leida": "3cd8f0572c8e",
   "web": "ok"
  },
  "BCN0230": {
-  "actual": "c5a51b16fa41",
-  "c2": "Misas: Jue 18:00; Vie 9:00, 19:30; Sáb 19:30\nConfesiones: antes de misa",
+  "actual": "31d8af958e15",
+  "c2": "",
   "d_hecha": "c5a51b16fa41",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "c5a51b16fa41",
   "leida": "c5a51b16fa41",
   "web": "no coincide"
  },
  "BCN0231": {
-  "actual": "0f34adc2bb37",
-  "c2": "Misas: Lun–Sáb 20:00; Dom y festivos 11:00 (cast), 12:30 (cat)",
+  "actual": "9625ac714c0d",
+  "c2": "",
   "d_hecha": "0f34adc2bb37",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "0f34adc2bb37",
   "leida": "0f34adc2bb37",
   "web": "no responde"
  },
  "BCN0232": {
-  "actual": "150cf52ffcd3",
-  "c2": "Misas: Dom y festivos 10:00 (uk), 13:00, 20:00 (cast)",
+  "actual": "b1831e6d8e33",
+  "c2": "",
   "d_hecha": "150cf52ffcd3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "150cf52ffcd3",
   "leida": "150cf52ffcd3",
   "web": "sin web"
  },
  "BCN0233": {
-  "actual": "f165c0756f86",
-  "c2": "Misas: Lun–Vie 7:30, 20:00; Sáb 9:00, 19:30; Dom 9:00, 11:00, 12:30",
+  "actual": "8b192d66bbc1",
+  "c2": "",
   "d_hecha": "f165c0756f86",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "f165c0756f86",
   "leida": "f165c0756f86",
   "web": "sin web"
  },
  "BCN0234": {
-  "actual": "35b1f6379a0d",
-  "c2": "Misas: Lun, Mié, Vie 10:00",
+  "actual": "131bfa83a71a",
+  "c2": "",
   "d_hecha": "35b1f6379a0d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "35b1f6379a0d",
   "leida": "35b1f6379a0d",
   "web": "sin web"
  },
  "BCN0235": {
-  "actual": "b6b14255f9fb",
-  "c2": "Misas: Lun–Sáb 19:30 (cat); festivos 11:00 (cat), 13:00\nConfesiones: Sáb 19:00–19:30; Dom 12:00–13:00",
+  "actual": "37aaef771b5a",
+  "c2": "",
   "d_hecha": "b6b14255f9fb",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b6b14255f9fb",
   "leida": "b6b14255f9fb",
   "web": "no responde"
  },
  "BCN0236": {
-  "actual": "2650a38d13b6",
-  "c2": "Misas: Lun–Vie 20:00; Sáb 21:15; Sáb y vísperas 20:00, 21:00; Dom y festivos 10:30, 12:30",
+  "actual": "1dd8b8a9fa64",
+  "c2": "",
   "d_hecha": "2650a38d13b6",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2650a38d13b6",
   "leida": "2650a38d13b6",
   "web": "sin web"
  },
  "BCN0237": {
-  "actual": "fad01fa9c718",
-  "c2": "Misas: Dom y festivos 12:15 (cast)",
+  "actual": "d17dcfc74db5",
+  "c2": "",
   "d_hecha": "fad01fa9c718",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "fad01fa9c718",
   "leida": "fad01fa9c718",
   "web": "sin web"
  },
  "BCN0238": {
-  "actual": "2ea65a46a5d1",
-  "c2": "Misas: Lun–Vie 19:00 (cat); Vie 21:00; Sáb y vísperas 19:00 (cat); Dom y festivos 10:30 (cat), 12:00 (cast)",
+  "actual": "f2318272bff9",
+  "c2": "",
   "d_hecha": "2ea65a46a5d1",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2ea65a46a5d1",
   "leida": "2ea65a46a5d1",
   "web": "sin web"
  },
  "BCN0239": {
-  "actual": "f931d1e5ee74",
+  "actual": "e28531ea547a",
   "c2": "",
   "d_hecha": "f931d1e5ee74",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "f931d1e5ee74",
   "leida": "f931d1e5ee74",
   "web": "sin web"
  },
  "BCN0240": {
-  "actual": "14ab2cecf074",
-  "c2": "Misas: Mar–Vie 19:00; Sáb 19:00; Dom 10:00, 11:00 (cast), 12:30, 20:00",
+  "actual": "987a0a9951a4",
+  "c2": "",
   "d_hecha": "14ab2cecf074",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "14ab2cecf074",
   "leida": "14ab2cecf074",
   "web": "ok"
  },
  "BCN0241": {
-  "actual": "22bb6385bb6d",
-  "c2": "Misas: Lun–Vie 9:00, 20:00; Sáb y vísperas 20:00; Dom y festivos 9:00, 10:00, 12:30, 20:00",
+  "actual": "caa0ad53a2b4",
+  "c2": "",
   "d_hecha": "22bb6385bb6d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "22bb6385bb6d",
   "leida": "22bb6385bb6d",
   "web": "sin web"
  },
  "BCN0242": {
-  "actual": "58892d6d0d39",
-  "c2": "Misas: Lun–Vie 19:00; Sáb y vísperas 20:00; Dom y festivos 11:00",
+  "actual": "4a136d5b406f",
+  "c2": "",
   "d_hecha": "58892d6d0d39",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "58892d6d0d39",
   "leida": "58892d6d0d39",
   "web": "ok"
  },
  "BCN0243": {
-  "actual": "4a5bcf622551",
-  "c2": "Misas: Lun 10:00 (cat); Mar–Vie 10:00 (cat), 19:30 (cat); Mar, Jue, Vie 18:00, 19:00; Jue 19:30; Sáb 10:00 (cast), 18:30 (cast); Dom 11:00 (cat/cast)\nConfesiones: Jue 12:00–13:00\nAdoración: Jue 10:30–13:00, 20:00–21:00",
+  "actual": "e46005751a57",
+  "c2": "",
   "d_hecha": "4a5bcf622551",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "4a5bcf622551",
   "leida": "4a5bcf622551",
   "web": "ok"
  },
  "BCN0244": {
-  "actual": "1ff7b55f1251",
-  "c2": "Misas: Lun–Vie 20:00; Sáb 9:00, 20:00; Dom 11:00, 12:30\nAdoración: Jue 20:30–21:30",
+  "actual": "ca5779382fd4",
+  "c2": "",
   "d_hecha": "1ff7b55f1251",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "1ff7b55f1251",
   "leida": "1ff7b55f1251",
   "web": "ok"
  },
  "BCN0245": {
-  "actual": "ebebe3d011de",
-  "c2": "Misas: Lun–Vie 19:00; Dom 12:00\nAdoración: Jue 17:30",
+  "actual": "7d5ffe6e37c8",
+  "c2": "",
   "d_hecha": "ebebe3d011de",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "ebebe3d011de",
   "leida": "ebebe3d011de",
   "web": "sin web"
  },
  "BCN0246": {
-  "actual": "8902e5bdca23",
-  "c2": "Misas: Lun–Vie 20:00 (cat); Lun–Sáb 20:00; Jue 20:00 (cast); Sáb 18:00, 20:00, 20:00 (cast); Dom 12:00, 19:00 (cat), 19:00\nConfesiones: Lun–Sáb 8:00–20:30; Dom 9:00–13:00, 17:30–19:30; antes de misa\nAdoración: Mar 20:30–21:15; Mié 20:30–21:30; Jue 17:00–20:00",
+  "actual": "894037a5e4dc",
+  "c2": "Misas: Lun–Vie 20:00 (cat); Lun–Sáb 20:00; Jue 20:00 (cast); Sáb 18:00, 20:00 (cast), 20:00; Dom 12:00, 19:00 (cat), 19:00\nConfesiones: Lun–Sáb 8:00–20:30; Dom 9:00–13:00, 17:30–19:30; antes de misa\nAdoración: Mar 20:30–21:15; Mié 20:30–21:30; Jue 17:00–20:00",
   "d_hecha": "8902e5bdca23",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "8902e5bdca23",
   "leida": "8902e5bdca23",
   "web": "ok"
  },
  "BCN0247": {
-  "actual": "9d6a6c5bee76",
-  "c2": "Misas: Lun–Vie 8:30, 20:00 (cast); Sáb y vísperas 19:00 (cast); Dom 11:30, 12:30 (cat), 13:30 (cast), 19:00 (cast)\nConfesiones: antes de misa",
+  "actual": "ee81579ffdc3",
+  "c2": "",
   "d_hecha": "9d6a6c5bee76",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "9d6a6c5bee76",
   "leida": "9d6a6c5bee76",
   "web": "sin web"
  },
  "BCN0248": {
-  "actual": "f5e553ca578c",
-  "c2": "Misas: Lun–Vie 9:00, 19:30; Sáb y vísperas 19:30; Dom y festivos 12:00, 19:30",
+  "actual": "ff44aeff3638",
+  "c2": "",
   "d_hecha": "f5e553ca578c",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "f5e553ca578c",
   "leida": "f5e553ca578c",
   "web": "sin web"
  },
  "BCN0249": {
-  "actual": "1e789155aedb",
-  "c2": "Misas: Sáb 20:00 (pt); Dom 11:30, 12:00; Dom y festivos 12:00",
+  "actual": "3ed198709b17",
+  "c2": "",
   "d_hecha": "1e789155aedb",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "1e789155aedb",
   "leida": "1e789155aedb",
   "web": "ok"
  },
  "BCN0250": {
-  "actual": "c16a470fe8d0",
-  "c2": "Misas: Sáb 19:00 (cast); Dom 12:00 (cat)\nConfesiones: antes de misa",
+  "actual": "224203f6e85d",
+  "c2": "",
   "d_hecha": "c16a470fe8d0",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "c16a470fe8d0",
   "leida": "c16a470fe8d0",
   "web": "no responde"
  },
  "BCN0251": {
-  "actual": "c2324cc7effb",
-  "c2": "Misas: Lun–Jue 19:30; Vie 20:00; Sáb 20:00 (cat); Dom 9:00, 12:30",
+  "actual": "6b008a8d3d38",
+  "c2": "",
   "d_hecha": "c2324cc7effb",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "c2324cc7effb",
   "leida": "c2324cc7effb",
   "web": "sin web"
  },
  "BCN0252": {
-  "actual": "a5aa603dbe65",
-  "c2": "Misas: Lun, Mié 19:00; Dom 11:00 (cat/cast)",
+  "actual": "e57758c3a5b2",
+  "c2": "",
   "d_hecha": "2d20f8145be3",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "2d20f8145be3",
   "leida": "2d20f8145be3",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0253": {
-  "actual": "a5e0dd4d1359",
+  "actual": "df4ee961f57d",
   "c2": "Misas: Lun–Vie 19:00 (cat/cast); Sáb 18:00 (cat/cast); Dom 11:00 (cat), 12:00 (cast)\nConfesiones: antes de misa",
   "d_hecha": "a5e0dd4d1359",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a5e0dd4d1359",
   "leida": "a5e0dd4d1359",
   "web": "ok"
  },
  "BCN0254": {
-  "actual": "dc9ed7c43470",
-  "c2": "Misas: Mar, Jue, Sáb 19:00",
+  "actual": "07f379a901ce",
+  "c2": "",
   "d_hecha": "dc9ed7c43470",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "dc9ed7c43470",
   "leida": "dc9ed7c43470",
   "web": "sin web"
  },
  "BCN0255": {
-  "actual": "977d6480cd01",
-  "c2": "Misas: Lun–Vie 8:30 (cat), 18:30 (cast); Sáb y vísperas 8:30 (cat), 19:30 (cast); Dom y festivos 9:00 (cat), 11:00 (cast), 12:00 (cat/cast), 19:30 (cast)",
+  "actual": "f900b868cf69",
+  "c2": "",
   "d_hecha": "977d6480cd01",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "977d6480cd01",
   "leida": "977d6480cd01",
   "web": "sin web"
  },
  "BCN0256": {
-  "actual": "32b29dac197a",
-  "c2": "Misas: Lun 17:00; Lun, Mié, Vie 9:00 (cat), 20:00 (cast); Mar, Jue, Sáb 9:00 (cast), 20:00 (cat); Dom y festivos 8:00, 9:00, 11:30, 13:00, 17:30\nConfesiones: antes de misa\nAdoración: Jue 18:00–20:00",
+  "actual": "888f15658cf5",
+  "c2": "",
   "d_hecha": "32b29dac197a",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "32b29dac197a",
   "leida": "32b29dac197a",
   "web": "no responde"
  },
  "BCN0257": {
-  "actual": "b864b6feb16f",
-  "c2": "Misas: Lun–Vie 9:30; Lun, Mié, Vie 9:30, 20:00; Mar, Jue, Sáb 20:00 (cast); Sáb y vísperas 19:00; Dom y festivos 12:00",
+  "actual": "b5a8763b9faa",
+  "c2": "",
   "d_hecha": "b864b6feb16f",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b864b6feb16f",
   "leida": "b864b6feb16f",
   "web": "ok"
  },
  "BCN0258": {
-  "actual": "83785b9fc3df",
+  "actual": "e6557b8767ce",
   "c2": "Misas: Lun–Vie 11:30 (cat), 14:10 (cast), 19:00 (cat); Sáb y vísperas 11:30 (cat), 19:00 (cast); Dom y festivos 12:00 (cat), 13:15 (cast), 19:00 (cast), 20:00 (cat)\nConfesiones: Cada día 18:00–18:55; Dom 18:00, 18:30, 18:55; antes de misa\nAdoración: Jue 18:00–19:00",
   "d_hecha": "83785b9fc3df",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "83785b9fc3df",
   "leida": "83785b9fc3df",
   "web": "ok"
  },
  "BCN0259": {
-  "actual": "ca2e64c17c41",
+  "actual": "7ca55bbd7050",
   "c2": "Misas: Mié 9:00, 12:00, 13:00, 20:00; Vie 9:00, 12:00, 13:00, 20:00; Sáb 9:00, 11:00, 20:00\nConfesiones: Lun 19:00; Vie 9:30–10:15\nAdoración: Jue 19:00",
   "d_hecha": "48b81ff634f1",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "48b81ff634f1",
   "leida": "48b81ff634f1",
   "web": "ok"
  },
  "BCN0260": {
-  "actual": "9cab3bbcf78f",
-  "c2": "Misas: Dom 10:00",
+  "actual": "e049f71a7455",
+  "c2": "",
   "d_hecha": "139425179f6d",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "139425179f6d",
   "leida": "139425179f6d",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0261": {
-  "actual": "da180ea9e543",
-  "c2": "Misas: Mar, Jue, Sáb 19:00; Dom 12:00",
+  "actual": "483e3ca33b4f",
+  "c2": "",
   "d_hecha": "da180ea9e543",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "da180ea9e543",
   "leida": "da180ea9e543",
   "web": "ok"
  },
  "BCN0262": {
-  "actual": "5563fe1e7fb1",
-  "c2": "Misas: Lun–Vie 11:00, 19:30; Sáb y vísperas 19:30; Dom y festivos 10:00, 11:00",
+  "actual": "fa70a502dac1",
+  "c2": "",
   "d_hecha": "5563fe1e7fb1",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "5563fe1e7fb1",
   "leida": "5563fe1e7fb1",
   "web": "no responde"
  },
  "BCN0263": {
-  "actual": "5e1c0d31e1ab",
-  "c2": "Misas: Lun–Vie 8:00, 8:30, 10:00, 20:15; Sáb 8:00, 10:00, 19:15; Sáb y vísperas 19:15; Dom 8:30 (fr), 10:00, 11:30, 13:00, 20:15, 20:15 (cast)\nConfesiones: Lun–Vie 8:30–10:00, 19:45–20:15; antes de misa\nAdoración: Lun–Vie 8:30–20:00",
+  "actual": "9e774a4903c7",
+  "c2": "Misas: Lun–Vie 8:00, 8:30, 10:00, 20:15; Sáb 8:00, 10:00, 19:15; Sáb y vísperas 19:15; Dom 8:30 (fr), 10:00, 11:30, 13:00, 20:15 (cast), 20:15\nConfesiones: Lun–Vie 8:30–10:00, 19:45–20:15; antes de misa\nAdoración: Lun–Vie 8:30–20:00",
   "d_hecha": "5e1c0d31e1ab",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "5e1c0d31e1ab",
   "leida": "5e1c0d31e1ab",
   "web": "ok"
  },
  "BCN0264": {
-  "actual": "e92113750624",
-  "c2": "Misas: Mar, Jue, Sáb 9:00; Sáb y vísperas 19:00; Dom 10:30; Dom y festivos 10:00, 19:00\nAdoración: Lun–Sáb 8:00, 13:00, 17:00, 19:00",
+  "actual": "e4def58a49eb",
+  "c2": "",
   "d_hecha": "62e29498bec2",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "62e29498bec2",
   "leida": "62e29498bec2",
   "web": "ok"
  },
  "BCN0265": {
-  "actual": "caad19c23e9a",
+  "actual": "130bc92cdb1f",
   "c2": "Misas: Lun–Vie 19:00; Dom 19:45",
   "d_hecha": "caad19c23e9a",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "caad19c23e9a",
   "leida": "caad19c23e9a",
   "web": "no coincide"
  },
  "BCN0266": {
-  "actual": "a2010b0c4064",
-  "c2": "Misas: Lun–Sáb 10:00, 11:00, 12:00, 20:00 (cat); Sáb y vísperas 20:00; Dom y festivos 10:00, 11:00, 12:00, 13:00 (cat), 20:00 (cat)",
+  "actual": "09978ff0f39b",
+  "c2": "",
   "d_hecha": "a2010b0c4064",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a2010b0c4064",
   "leida": "a2010b0c4064",
   "web": "sin texto"
  },
  "BCN0267": {
-  "actual": "00ca1c84c697",
-  "c2": "Misas: Dom y festivos 11:00",
+  "actual": "1796499325d0",
+  "c2": "",
   "d_hecha": "00ca1c84c697",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "00ca1c84c697",
   "leida": "00ca1c84c697",
   "web": "sin web"
  },
  "BCN0268": {
-  "actual": "b9ddb39b2f72",
-  "c2": "Misas: Lun–Sáb 12:30, 19:00; Dom y festivos 10:30 (cast), 12:30, 19:00\nConfesiones: antes de misa",
+  "actual": "b23b13c87143",
+  "c2": "",
   "d_hecha": "b9ddb39b2f72",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b9ddb39b2f72",
   "leida": "b9ddb39b2f72",
   "web": "sin web"
  },
  "BCN0269": {
-  "actual": "a425974ec661",
+  "actual": "da51c32d9ef5",
   "c2": "",
   "d_hecha": "a425974ec661",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a425974ec661",
   "leida": "a425974ec661",
   "web": "sin web"
  },
  "BCN0270": {
-  "actual": "c6dfc057a1a1",
-  "c2": "Misas: Lun, Mié, Vie 19:00; Dom 12:00\nAdoración: Lun–Sáb 8:00, 13:00, 17:00, 19:00",
+  "actual": "3ae7043a87da",
+  "c2": "",
   "d_hecha": "67d5f49014a6",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "67d5f49014a6",
   "leida": "67d5f49014a6",
   "web": "ok"
  },
  "BCN0271": {
-  "actual": "32b5982ffd9f",
-  "c2": "Misas: Cada día 20:00; Dom 13:00, 20:00",
+  "actual": "46fbded45127",
+  "c2": "",
   "d_hecha": "32b5982ffd9f",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "32b5982ffd9f",
   "leida": "32b5982ffd9f",
   "web": "sin web"
  },
  "BCN0272": {
-  "actual": "3334d9f64e0b",
+  "actual": "77732ac06aa0",
   "c2": "Misas: Lun–Vie 8:00 (cat), 11:00 (cast), 19:30; Sáb y vísperas 19:30 (cast); Dom 8:30 (cast), 11:30 (cast), 13:00 (cast), 19:30 (cast); Dom y festivos 8:30 (cast), 10:00 (cat), 11:30 (cast), 19:30 (cast)\nConfesiones: antes de misa",
   "d_hecha": "c1be9e60b1d9",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "c1be9e60b1d9",
   "leida": "c1be9e60b1d9",
   "web": "ok"
  },
  "BCN0273": {
-  "actual": "7a71e13022c3",
-  "c2": "Misas: Lun–Sáb 11:30, 20:00; Dom y festivos 9:00, 12:00, 20:00",
+  "actual": "7362a9dc55f9",
+  "c2": "",
   "d_hecha": "7a71e13022c3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "7a71e13022c3",
   "leida": "7a71e13022c3",
   "web": "ok"
  },
  "BCN0274": {
-  "actual": "01542a1882de",
+  "actual": "fb4fcae47fd6",
   "c2": "Misas: Vie 12:00; Sáb 12:00\nConfesiones: Sáb 10:00–12:00 (cast)",
   "d_hecha": "01542a1882de",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "01542a1882de",
   "leida": "01542a1882de",
   "web": "ok"
  },
  "BCN0275": {
-  "actual": "05d8d50429ec",
-  "c2": "Misas: Mar, Jue 19:00; Sáb y vísperas 19:00; Dom 12:00 (cat/cast)",
+  "actual": "0696a3fd3f1e",
+  "c2": "",
   "d_hecha": "05d8d50429ec",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "05d8d50429ec",
   "leida": "05d8d50429ec",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0276": {
-  "actual": "d49e0962325f",
-  "c2": "Misas: Lun–Vie 8:15 (cat), 19:30 (cast); Sáb y vísperas 12:30, 19:30 (cat/cast); Dom 11:30, 12:30; festivos 12:30\nConfesiones: antes de misa\nAdoración: Lun–Vie 18:00–19:30; Jue 8:45–19:30",
+  "actual": "0149aac59546",
+  "c2": "",
   "d_hecha": "d49e0962325f",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "d49e0962325f",
   "leida": "d49e0962325f",
   "web": "ok"
  },
  "BCN0277": {
-  "actual": "b2025232bec7",
-  "c2": "Misas: Lun–Vie 20:00; Sáb y vísperas 19:30; Dom y festivos 11:00 (cast), 12:15 (cat)",
+  "actual": "eb7b10bbdef0",
+  "c2": "",
   "d_hecha": "b2025232bec7",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b2025232bec7",
   "leida": "b2025232bec7",
   "web": "sin web"
  },
  "BCN0278": {
-  "actual": "05f40290637b",
-  "c2": "Misas: Dom y festivos 12:00",
+  "actual": "0fde1ea7685a",
+  "c2": "",
   "d_hecha": "05f40290637b",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "05f40290637b",
   "leida": "05f40290637b",
   "web": "sin web"
  },
  "BCN0279": {
-  "actual": "731d34ead22a",
-  "c2": "Misas: Lun–Vie 9:00, 20:00; Sáb y vísperas y festivos 9:00, 19:00; Dom y festivos 10:00, 12:00 (cast), 20:00",
+  "actual": "2a563b4a4be6",
+  "c2": "",
   "d_hecha": "731d34ead22a",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "731d34ead22a",
   "leida": "731d34ead22a",
   "web": "no responde"
  },
  "BCN0280": {
-  "actual": "934dab4436c9",
-  "c2": "Misas: Lun–Vie 20:00; Lun, Mié, Vie 9:00; Sáb y vísperas 20:00; Dom y festivos 10:00, 11:30, 13:00",
+  "actual": "0c6a3227c831",
+  "c2": "",
   "d_hecha": "934dab4436c9",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "934dab4436c9",
   "leida": "934dab4436c9",
   "web": "ok"
  },
  "BCN0281": {
-  "actual": "2230e3459d76",
-  "c2": "Misas: Lun, Mié, Vie 19:00; Dom 11:00",
+  "actual": "e5531bd5deeb",
+  "c2": "",
   "d_hecha": "2230e3459d76",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2230e3459d76",
   "leida": "2230e3459d76",
   "web": "sin web"
  },
  "BCN0282": {
-  "actual": "df1847a12cf1",
-  "c2": "Misas: Lun–Vie 9:30, 9:30 (cat), 20:15, 20:15 (cat/cast); Mar–Jue 18:00; Mié 20:45; Sáb 9:30; Sáb y vísperas 9:30 (cat); Dom 19:00; Dom y festivos 10:11\nConfesiones: Mié 10:00–13:00, 17:30–18:30\nAdoración: Mié 19:00–20:00",
+  "actual": "8252b1ba5779",
+  "c2": "",
   "d_hecha": "df1847a12cf1",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "df1847a12cf1",
   "leida": "df1847a12cf1",
   "web": "no responde"
  },
  "BCN0283": {
-  "actual": "e8a2037cc5db",
-  "c2": "Misas: Lun–Sáb 19:00; Sáb y vísperas 19:00; Dom 11:00, 12:30",
+  "actual": "2456b9265a41",
+  "c2": "",
   "d_hecha": "e8a2037cc5db",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "e8a2037cc5db",
   "leida": "e8a2037cc5db",
   "web": "ok"
  },
  "BCN0284": {
-  "actual": "a85413f31a99",
-  "c2": "Misas: Lun–Vie 7:30 (cast); Lun–Sáb 10:00 (cat), 20:00 (cat); Sáb 18:30 (cast), 18:30; Dom y festivos 11:00 (cast), 12:00, 20:00 (cat)",
+  "actual": "b420b89b7e29",
+  "c2": "",
   "d_hecha": "a85413f31a99",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a85413f31a99",
   "leida": "a85413f31a99",
   "web": "no coincide"
  },
  "BCN0285": {
-  "actual": "78fd81f78203",
+  "actual": "403cc6d33ae4",
   "c2": "Confesiones: Dom 11:00–13:00, 20:00–21:00; antes de misa",
   "d_hecha": "78fd81f78203",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "78fd81f78203",
   "leida": "78fd81f78203",
   "web": "ok"
@@ -2493,10 +2493,10 @@
   "web": "ok"
  },
  "BCN0287": {
-  "actual": "1536e12a877a",
-  "c2": "Misas: Dom 12:00",
+  "actual": "8afc49b9e4c9",
+  "c2": "",
   "d_hecha": "1536e12a877a",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "1536e12a877a",
   "leida": "1536e12a877a",
   "web": "ok"
@@ -2529,10 +2529,10 @@
   "web": "sin web"
  },
  "BCN0291": {
-  "actual": "cc88a1c1f50c",
+  "actual": "aa175813eaa0",
   "c2": "Misas: Dom y festivos 10:30",
   "d_hecha": "a06c15e7e5e2",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "a06c15e7e5e2",
   "leida": "a06c15e7e5e2",
   "web": "ok"
@@ -2547,28 +2547,28 @@
   "web": "ok"
  },
  "BCN0293": {
-  "actual": "d64c67db3825",
+  "actual": "b65e0f5a1f8d",
   "c2": "Misas: Lun–Vie 7:30, 9:00, 13:00, 20:00; Sáb 9:00, 13:00, 19:00, 20:00; Dom y festivos 9:00, 11:00, 12:00, 13:00, 19:00, 20:00",
   "d_hecha": "d64c67db3825",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "d64c67db3825",
   "leida": "d64c67db3825",
   "web": "ok"
  },
  "BCN0294": {
-  "actual": "8dea48886ae4",
-  "c2": "Misas: Mar–Vie 9:30; Sáb y vísperas 19:00; Dom y festivos 11:00",
+  "actual": "19d004a5858e",
+  "c2": "",
   "d_hecha": "8dea48886ae4",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "8dea48886ae4",
   "leida": "8dea48886ae4",
   "web": "sin web"
  },
  "BCN0295": {
-  "actual": "b4b143af0f8e",
-  "c2": "Misas: Lun–Sáb 19:00; Dom 11:30\nAdoración: Jue 17:30",
+  "actual": "5f7dbba80bb2",
+  "c2": "",
   "d_hecha": "b4b143af0f8e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b4b143af0f8e",
   "leida": "b4b143af0f8e",
   "web": "sin web"
@@ -2610,37 +2610,37 @@
   "web": "ok"
  },
  "BCN0300": {
-  "actual": "b76ecc065e8b",
+  "actual": "4054ed01ade2",
   "c2": "",
   "d_hecha": "e4affde4b29f",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "e4affde4b29f",
   "leida": "e4affde4b29f",
   "web": "ok"
  },
  "BCN0301": {
-  "actual": "7fcdb6fedf93",
-  "c2": "Misas: Sáb y vísperas 20:00; Dom y festivos 10:30, 12:00, 20:00\nConfesiones: Sáb 11:15–12:00, 19:00–20:00",
+  "actual": "07f30997316a",
+  "c2": "",
   "d_hecha": "7fcdb6fedf93",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "7fcdb6fedf93",
   "leida": "7fcdb6fedf93",
   "web": "ok"
  },
  "BCN0302": {
-  "actual": "ff376e28f101",
+  "actual": "4a48cc89a625",
   "c2": "Confesiones: Jue 12:00 (cast), 20:30 (cat)\nAdoración: Jue 19:00–19:45",
   "d_hecha": "ff376e28f101",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "ff376e28f101",
   "leida": "ff376e28f101",
   "web": "no coincide"
  },
  "BCN0303": {
-  "actual": "300add24de5c",
-  "c2": "Misas: Lun–Sáb 9:00, 19:30; Lun, Mié 20:15; Mar 19:45; Dom y festivos 9:30, 11:00, 12:30, 19:30\nAdoración: Jue 19:00",
+  "actual": "5100139135b5",
+  "c2": "",
   "d_hecha": "300add24de5c",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "300add24de5c",
   "leida": "300add24de5c",
   "web": "sin web"
@@ -2655,10 +2655,10 @@
   "web": "ok"
  },
  "BCN0305": {
-  "actual": "72466bed60d8",
-  "c2": "Misas: Lun–Vie 9:30; Sáb y vísperas 20:00; Dom y festivos 12:00",
+  "actual": "14eba2eabdbd",
+  "c2": "",
   "d_hecha": "72466bed60d8",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "72466bed60d8",
   "leida": "72466bed60d8",
   "web": "sin web"
@@ -2709,10 +2709,10 @@
   "web": "sin web"
  },
  "BCN0311": {
-  "actual": "57199b26f4d1",
-  "c2": "Misas: Lun–Vie 19:30; Sáb 20:00; Dom y festivos 9:00, 12:00, 20:00",
+  "actual": "01d0f166476c",
+  "c2": "",
   "d_hecha": "57199b26f4d1",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "57199b26f4d1",
   "leida": "57199b26f4d1",
   "web": "sin web"
@@ -2781,46 +2781,46 @@
   "web": "ok"
  },
  "BCN0319": {
-  "actual": "055e6282f8a2",
+  "actual": "29ae207fb206",
   "c2": "",
   "d_hecha": "fbc32494eefd",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "fbc32494eefd",
   "leida": "fbc32494eefd",
   "web": "ok"
  },
  "BCN0320": {
-  "actual": "c3760e985223",
+  "actual": "0e20f69ed9f7",
   "c2": "",
   "d_hecha": "c3760e985223",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "c3760e985223",
   "leida": "c3760e985223",
-  "web": "no responde"
+  "web": "ok"
  },
  "BCN0321": {
-  "actual": "2a8a2e417d3f",
-  "c2": "Misas: Lun 19:30; Lun–Vie 19:30; Sáb y vísperas 19:30; Dom y festivos 11:00, 12:30",
+  "actual": "aa759b0e3d77",
+  "c2": "",
   "d_hecha": "2a8a2e417d3f",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "2a8a2e417d3f",
   "leida": "2a8a2e417d3f",
   "web": "sin web"
  },
  "BCN0322": {
-  "actual": "fe4753dbc273",
-  "c2": "Misas: Lun–Vie 19:30; Sáb y vísperas 19:30; Dom 9:00, 12:00",
+  "actual": "68b64d709e3d",
+  "c2": "",
   "d_hecha": "fe4753dbc273",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "fe4753dbc273",
   "leida": "fe4753dbc273",
   "web": "sin web"
  },
  "BCN0323": {
-  "actual": "900ff6cff586",
-  "c2": "Misas: Lun–Sáb 9:00, 20:00; Dom y festivos 10:00, 20:00",
+  "actual": "369d75a01452",
+  "c2": "",
   "d_hecha": "900ff6cff586",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "900ff6cff586",
   "leida": "900ff6cff586",
   "web": "ok"
@@ -2853,91 +2853,91 @@
   "web": "no responde"
  },
  "BCN0327": {
-  "actual": "35ebe12e4e73",
-  "c2": "Misas: Lun–Vie 19:00 (cast); Sáb y vísperas 19:00; Dom y festivos 9:00 (cast), 12:00 (cat/cast)",
+  "actual": "a3b42db999fc",
+  "c2": "",
   "d_hecha": "35ebe12e4e73",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "35ebe12e4e73",
   "leida": "35ebe12e4e73",
   "web": "sin web"
  },
  "BCN0328": {
-  "actual": "6561338644ce",
-  "c2": "Misas: Dom y festivos 11:00",
+  "actual": "e73fe53b818c",
+  "c2": "",
   "d_hecha": "6561338644ce",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "6561338644ce",
   "leida": "6561338644ce",
   "web": "sin web"
  },
  "BCN0329": {
-  "actual": "21d3f57ef84c",
-  "c2": "Misas: Mié 20:00; Sáb y vísperas 19:00; Dom y festivos 12:00",
+  "actual": "85e210d3e9b2",
+  "c2": "",
   "d_hecha": "21d3f57ef84c",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "21d3f57ef84c",
   "leida": "21d3f57ef84c",
   "web": "sin web"
  },
  "BCN0330": {
-  "actual": "376360d7c11a",
-  "c2": "Misas: Lun 19:30; Mar–Sáb 19:30; Jue 12:00",
+  "actual": "8855c9d970e0",
+  "c2": "",
   "d_hecha": "376360d7c11a",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "376360d7c11a",
   "leida": "376360d7c11a",
-  "web": "no responde"
+  "web": "ok"
  },
  "BCN0331": {
-  "actual": "e733a107e1c0",
-  "c2": "Misas: Cada día 11:00, 20:00; Dom 9:00, 11:00, 12:30 (cat), 12:30, 20:00",
+  "actual": "ef2c37c72e76",
+  "c2": "",
   "d_hecha": "413604d15313",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "413604d15313",
   "leida": "413604d15313",
   "web": "ok"
  },
  "BCN0332": {
-  "actual": "1ca41761450d",
-  "c2": "Misas: Lun–Vie 8:30; Sáb y vísperas 19:30; Dom y festivos 11:00 (cast), 12:00 (cat)",
+  "actual": "7a734628368e",
+  "c2": "",
   "d_hecha": "1ca41761450d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "1ca41761450d",
   "leida": "1ca41761450d",
   "web": "sin web"
  },
  "BCN0333": {
-  "actual": "df5a82f92b07",
-  "c2": "Misas: Dom 10:30",
+  "actual": "12b74e5824cb",
+  "c2": "",
   "d_hecha": "df5a82f92b07",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "df5a82f92b07",
   "leida": "df5a82f92b07",
   "web": "sin web"
  },
  "BCN0334": {
-  "actual": "d6e712698c84",
+  "actual": "6b27c9fe1622",
   "c2": "Misas: Cada día 19:00; Jue 17:00, 19:00; Vie 12:00; Sáb y vísperas 19:00\nAdoración: Jue 20:30",
   "d_hecha": "d6e712698c84",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "d6e712698c84",
   "leida": "d6e712698c84",
   "web": "ok"
  },
  "BCN0335": {
-  "actual": "a3b1826f5340",
-  "c2": "Misas: Jue 19:00; Sáb y vísperas 19:00; Dom y festivos 11:00",
+  "actual": "6fe9553e3493",
+  "c2": "",
   "d_hecha": "a3b1826f5340",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "a3b1826f5340",
   "leida": "a3b1826f5340",
   "web": "sin web"
  },
  "BCN0336": {
-  "actual": "88e44cf4ce24",
-  "c2": "Misas: Lun–Sáb 8:30, 20:00; Sáb y vísperas 20:00; Dom 9:00; festivos 9:00, 11:30, 19:00",
+  "actual": "57074848b015",
+  "c2": "",
   "d_hecha": "88e44cf4ce24",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "88e44cf4ce24",
   "leida": "88e44cf4ce24",
   "web": "sin web"
@@ -2979,10 +2979,10 @@
   "web": "sin web"
  },
  "BCN0341": {
-  "actual": "ed188b45f3c6",
-  "c2": "Misas: Mar 11:00; Mié, Vie 8:00; Sáb 20:00; Dom 11:00",
+  "actual": "28a4e2aefc5e",
+  "c2": "",
   "d_hecha": "f571b214871e",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "f571b214871e",
   "leida": "f571b214871e",
   "web": "no responde"
@@ -3006,10 +3006,10 @@
   "web": "sin web"
  },
  "BCN0344": {
-  "actual": "7937333f536d",
-  "c2": "Misas: Jue, Vie 18:30; Sáb y vísperas 18:30; Dom y festivos 12:30\nConfesiones: antes de misa\nAdoración: Jue 18:00",
+  "actual": "43d7e54919fe",
+  "c2": "",
   "d_hecha": "7937333f536d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "7937333f536d",
   "leida": "7937333f536d",
   "web": "no responde"
@@ -3033,10 +3033,10 @@
   "web": "no responde"
  },
  "BCN0347": {
-  "actual": "42f8d9f19002",
-  "c2": "Misas: Jue 10:00 (cat/cast); Sáb 10:00 (cat/cast); Dom y festivos 12:00 (cat/cast)",
+  "actual": "5e063d440e5e",
+  "c2": "",
   "d_hecha": "42f8d9f19002",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "42f8d9f19002",
   "leida": "42f8d9f19002",
   "web": "no responde"
@@ -3078,46 +3078,46 @@
   "web": "sin web"
  },
  "BCN0352": {
-  "actual": "abf4103eef0f",
-  "c2": "Misas: Lun–Vie 20:30 (cast); Dom y festivos 10:00, 12:00 (cast)",
+  "actual": "3e2049162551",
+  "c2": "",
   "d_hecha": "abf4103eef0f",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "abf4103eef0f",
   "leida": "abf4103eef0f",
   "web": "sin web"
  },
  "BCN0353": {
-  "actual": "4c062f16e371",
-  "c2": "Misas: Lun–Sáb 19:00 (cast); Dom y festivos 12:00 (cast)",
+  "actual": "4f7e850c3caa",
+  "c2": "",
   "d_hecha": "4c062f16e371",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "4c062f16e371",
   "leida": "4c062f16e371",
   "web": "sin web"
  },
  "BCN0354": {
-  "actual": "13c4a3a854f4",
-  "c2": "Misas: Mié 19:30; Vie 20:00; Sáb 20:00; Dom 10:00, 12:00, 13:00, 20:00",
+  "actual": "2d99c36f0fd7",
+  "c2": "",
   "d_hecha": "13c4a3a854f4",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "13c4a3a854f4",
   "leida": "13c4a3a854f4",
   "web": "sin web"
  },
  "BCN0355": {
-  "actual": "bb46371d6e31",
-  "c2": "Misas: Lun 7:24; Mar 7:10, 18:00, 20:00 (cat), 20:00; Mié, Jue 18:00 (cat), 20:00 (cat); Sáb 20:00, 21:00; Dom 7:10, 20:00 (cast); Dom y festivos 10:00, 12:00, 20:00",
+  "actual": "5bc9fb4091df",
+  "c2": "",
   "d_hecha": "bb46371d6e31",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "bb46371d6e31",
   "leida": "bb46371d6e31",
   "web": "sin web"
  },
  "BCN0356": {
-  "actual": "1ba785cf21b0",
-  "c2": "Misas: Lun, Jue 20:00; Dom y festivos 11:00",
+  "actual": "16068d07542b",
+  "c2": "",
   "d_hecha": "1ba785cf21b0",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "1ba785cf21b0",
   "leida": "1ba785cf21b0",
   "web": "sin web"
@@ -3132,28 +3132,28 @@
   "web": "sin web"
  },
  "BCN0358": {
-  "actual": "09ffa2ec8b11",
+  "actual": "522d7df37ef1",
   "c2": "",
   "d_hecha": "09ffa2ec8b11",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "09ffa2ec8b11",
   "leida": "09ffa2ec8b11",
   "web": "sin web"
  },
  "BCN0359": {
-  "actual": "dcd17f1094e1",
-  "c2": "Misas: Dom y festivos 12:00 (cat)",
+  "actual": "8d59bf8152ed",
+  "c2": "",
   "d_hecha": "dcd17f1094e1",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "dcd17f1094e1",
   "leida": "dcd17f1094e1",
   "web": "sin web"
  },
  "BCN0360": {
-  "actual": "2ece251b8e17",
-  "c2": "Misas: Lun–Vie 19:00; Sáb y vísperas 20:00; Dom y festivos 10:30",
+  "actual": "684263faee76",
+  "c2": "",
   "d_hecha": "2ece251b8e17",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "2ece251b8e17",
   "leida": "2ece251b8e17",
   "web": "no responde"
@@ -3186,10 +3186,10 @@
   "web": "sin web"
  },
  "BCN0364": {
-  "actual": "e6ceb7b1856d",
-  "c2": "Misas: Lun–Vie 8:00, 19:30, 20:00; Sáb y vísperas 19:00, 20:00; Dom y festivos 10:00, 11:00, 12:00, 13:00, 19:00",
+  "actual": "bfbfa09e95b3",
+  "c2": "",
   "d_hecha": "e6ceb7b1856d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "e6ceb7b1856d",
   "leida": "e6ceb7b1856d",
   "web": "sin web"
@@ -3204,10 +3204,10 @@
   "web": "sin web"
  },
  "BCN0366": {
-  "actual": "c72d52eecb51",
+  "actual": "77ae8b23cca0",
   "c2": "",
   "d_hecha": "c72d52eecb51",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "c72d52eecb51",
   "leida": "c72d52eecb51",
   "web": "sin web"
@@ -3231,10 +3231,10 @@
   "web": "ok"
  },
  "BCN0371": {
-  "actual": "57d223346095",
-  "c2": "Misas: Dom y festivos 12:00 (cast)",
+  "actual": "4e5107f38bd5",
+  "c2": "",
   "d_hecha": "57d223346095",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "57d223346095",
   "leida": "57d223346095",
   "web": "sin web"
@@ -3249,10 +3249,10 @@
   "web": "no coincide"
  },
  "BCN0373": {
-  "actual": "6002b84c25d6",
+  "actual": "f0c7d6eca64f",
   "c2": "",
   "d_hecha": "6002b84c25d6",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "6002b84c25d6",
   "leida": "6002b84c25d6",
   "web": "ok"
@@ -3285,37 +3285,37 @@
   "web": "sin web"
  },
  "BCN0378": {
-  "actual": "636312955646",
-  "c2": "Misas: Dom y festivos 12:30\nAdoración: Jue 19:30",
+  "actual": "8c6bab7e7c2a",
+  "c2": "",
   "d_hecha": "636312955646",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "636312955646",
   "leida": "636312955646",
   "web": "sin web"
  },
  "BCN0379": {
-  "actual": "71fd649f37b4",
-  "c2": "Misas: Lun–Sáb 19:30; Dom y festivos 12:30",
+  "actual": "152be8b37d95",
+  "c2": "",
   "d_hecha": "71fd649f37b4",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "71fd649f37b4",
   "leida": "71fd649f37b4",
   "web": "sin texto"
  },
  "BCN0380": {
-  "actual": "ba51634a5de1",
-  "c2": "Misas: Lun–Sáb 8:00, 20:00; Dom y festivos 10:00, 12:00, 13:00, 20:00\nAdoración: Lun–Sáb 7:10–7:50; Jue 20:30–21:30; Dom 8:10–9:15",
+  "actual": "bd4be78e4ac3",
+  "c2": "",
   "d_hecha": "ba51634a5de1",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "ba51634a5de1",
   "leida": "ba51634a5de1",
   "web": "sin web"
  },
  "BCN0381": {
-  "actual": "6db942e9eac7",
-  "c2": "Misas: Lun–Vie 8:15 (cat), 19:00 (cast), 20:00 (cast); Cada día 7:55; Lun–Sáb y vísperas 19:45; Sáb 8:15 (cat); Sáb, Dom y vísperas 19:00 (cat/cast), 20:00 (cast); Dom 8:30 (cast), 11:00 (cat), 12:00 (cast), 13:00 (cast), 20:00 (cast)\nConfesiones: a petición\nAdoración: Jue 18:00–19:00; Vie 20:30–22:00",
+  "actual": "1cfd5fe11b8a",
+  "c2": "",
   "d_hecha": "6db942e9eac7",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "6db942e9eac7",
   "leida": "6db942e9eac7",
   "web": "ok"
@@ -3330,100 +3330,100 @@
   "web": "sin web"
  },
  "BCN0383": {
-  "actual": "86b3a0bf66f8",
+  "actual": "30a8d346775e",
   "c2": "",
   "d_hecha": "86b3a0bf66f8",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "86b3a0bf66f8",
   "leida": "86b3a0bf66f8",
   "web": "sin web"
  },
  "BCN0384": {
-  "actual": "a06ca47542ec",
+  "actual": "bde9daffb813",
   "c2": "",
   "d_hecha": "a06ca47542ec",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a06ca47542ec",
   "leida": "a06ca47542ec",
   "web": "sin web"
  },
  "BCN0385": {
-  "actual": "ed11afdb75f1",
-  "c2": "Misas: Cada día 20:00; Dom y festivos 11:00, 13:00, 20:00",
+  "actual": "5477a7392dd4",
+  "c2": "",
   "d_hecha": "bd3cecd17a07",
-  "desde": "2026-12-07",
+  "desde": "2026-12-20",
   "e_hecha": "bd3cecd17a07",
   "leida": "bd3cecd17a07",
   "web": "ok"
  },
  "BCN0386": {
-  "actual": "3b21ee32c7e4",
-  "c2": "Misas: Lun–Sáb 10:00 (cast), 19:00 (cast); Mar, Mié 12:30; Jue 19:00 (cat); Vie 19:00; Sáb 11:00; Dom y festivos 11:00 (cat), 12:30 (cat), 19:00 (cast)\nConfesiones: Mar, Mié 17:30–18:30; antes de misa\nAdoración: Jue 10:00",
+  "actual": "e897c0bfc388",
+  "c2": "",
   "d_hecha": "3b21ee32c7e4",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "3b21ee32c7e4",
   "leida": "3b21ee32c7e4",
   "web": "ok"
  },
  "BCN0387": {
-  "actual": "a3f9b90967ba",
-  "c2": "Misas: Lun–Sáb 19:30; Dom 11:30",
+  "actual": "584a56073c34",
+  "c2": "",
   "d_hecha": "a3f9b90967ba",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a3f9b90967ba",
   "leida": "a3f9b90967ba",
   "web": "sin texto"
  },
  "BCN0388": {
-  "actual": "8ad5a33ae70e",
+  "actual": "e1bf025205fe",
   "c2": "",
   "d_hecha": "8ad5a33ae70e",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "8ad5a33ae70e",
   "leida": "8ad5a33ae70e",
   "web": "sin web"
  },
  "BCN0389": {
-  "actual": "bc5dbace5906",
+  "actual": "61ab8e50c914",
   "c2": "",
   "d_hecha": "bc5dbace5906",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "bc5dbace5906",
   "leida": "bc5dbace5906",
   "web": "ok"
  },
  "BCN0390": {
-  "actual": "99f39b99827d",
-  "c2": "Misas: Lun–Vie 11:30, 19:45; Jue 19:00; Sáb y vísperas 11:30, 19:45 (cast); Dom y festivos 11:30 (cat), 19:45 (cast)\nConfesiones: antes de misa\nAdoración: Jue 19:00",
+  "actual": "ae3a2bcc9210",
+  "c2": "",
   "d_hecha": "99f39b99827d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "99f39b99827d",
   "leida": "99f39b99827d",
-  "web": "ok"
+  "web": "no responde"
  },
  "BCN0391": {
-  "actual": "7398f49277b8",
-  "c2": "Misas: Lun–Sáb 19:15; Dom y festivos 9:00, 12:00",
+  "actual": "e5279279fb83",
+  "c2": "",
   "d_hecha": "7398f49277b8",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "7398f49277b8",
   "leida": "7398f49277b8",
   "web": "sin web"
  },
  "BCN0392": {
-  "actual": "bac1f62f0d14",
-  "c2": "Misas: Sáb 19:00, 20:00; Dom 12:00",
+  "actual": "82b656636a12",
+  "c2": "",
   "d_hecha": "bac1f62f0d14",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "bac1f62f0d14",
   "leida": "bac1f62f0d14",
   "web": "sin texto"
  },
  "BCN0393": {
-  "actual": "239cffd4541e",
-  "c2": "Misas: Lun–Vie 20:00; Sáb y vísperas 20:00; Dom y festivos 10:00, 12:30",
+  "actual": "e972e9ad4644",
+  "c2": "",
   "d_hecha": "239cffd4541e",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "239cffd4541e",
   "leida": "239cffd4541e",
   "web": "ok"
@@ -3564,28 +3564,28 @@
   "web": "no responde"
  },
  "BCN0409": {
-  "actual": "f0ead48d6423",
-  "c2": "Misas: Lun, Mié, Vie 18:00; Sáb y vísperas 18:00; festivos 12:00",
+  "actual": "ffc8a37ae9bd",
+  "c2": "",
   "d_hecha": "f0ead48d6423",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "f0ead48d6423",
   "leida": "f0ead48d6423",
   "web": "sin web"
  },
  "BCN0410": {
-  "actual": "ae540101a8a0",
-  "c2": "Misas: Dom y festivos 11:00",
+  "actual": "cb883dfbb1b4",
+  "c2": "",
   "d_hecha": "ae540101a8a0",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "ae540101a8a0",
   "leida": "ae540101a8a0",
   "web": "ok"
  },
  "BCN0411": {
-  "actual": "8f59bfee7908",
-  "c2": "Misas: Lun–Sáb 19:45; Sáb, Dom y vísperas y festivos 20:00; Dom y festivos 9:00, 11:00, 20:00",
+  "actual": "547553a90bf0",
+  "c2": "",
   "d_hecha": "8f59bfee7908",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "8f59bfee7908",
   "leida": "8f59bfee7908",
   "web": "sin web"
@@ -3618,28 +3618,28 @@
   "web": "sin web"
  },
  "BCN0415": {
-  "actual": "f543bfd300c4",
-  "c2": "Misas: Lun–Sáb y vísperas 19:00; Dom y festivos 11:00",
+  "actual": "bbf38c8f7863",
+  "c2": "",
   "d_hecha": "f543bfd300c4",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "f543bfd300c4",
   "leida": "f543bfd300c4",
   "web": "sin web"
  },
  "BCN0416": {
-  "actual": "c99916d65018",
-  "c2": "Misas: Lun–Vie 9:00; Sáb y vísperas 9:00, 20:00; Dom y festivos 9:00 (cat), 11:00 (cast), 20:00 (cat)",
+  "actual": "6b5db5379c15",
+  "c2": "",
   "d_hecha": "c99916d65018",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "c99916d65018",
   "leida": "c99916d65018",
   "web": "ok"
  },
  "BCN0417": {
-  "actual": "b8b8879ea61e",
-  "c2": "Misas: Mar, Jue 18:00; Sáb y vísperas 19:00; Dom y festivos 9:30",
+  "actual": "d747ac25c9da",
+  "c2": "",
   "d_hecha": "b8b8879ea61e",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "b8b8879ea61e",
   "leida": "b8b8879ea61e",
   "web": "no existe"
@@ -3672,10 +3672,10 @@
   "web": "sin web"
  },
  "BCN0421": {
-  "actual": "2826da194251",
-  "c2": "Misas: Sáb 20:00; Dom y festivos 11:00",
+  "actual": "7383df9696dd",
+  "c2": "",
   "d_hecha": "2826da194251",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "2826da194251",
   "leida": "2826da194251",
   "web": "sin web"
@@ -3708,10 +3708,10 @@
   "web": "sin web"
  },
  "BCN0425": {
-  "actual": "b14fe09e08a6",
-  "c2": "Misas: Mar–Vie 19:00; Dom y festivos 11:00",
+  "actual": "45b70b967ecd",
+  "c2": "",
   "d_hecha": "b14fe09e08a6",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b14fe09e08a6",
   "leida": "b14fe09e08a6",
   "web": "no responde"
@@ -3735,64 +3735,64 @@
   "web": "no responde"
  },
  "BCN0428": {
-  "actual": "1daf11b4f6f7",
-  "c2": "Misas: Lun 9:00, 15:00; Lun–Sáb 20:00; Dom 11:00, 20:00 (cast)",
+  "actual": "57db31bbc6c2",
+  "c2": "",
   "d_hecha": "1daf11b4f6f7",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "1daf11b4f6f7",
   "leida": "1daf11b4f6f7",
   "web": "sin web"
  },
  "BCN0429": {
-  "actual": "a98996094728",
-  "c2": "Misas: Lun–Vie 9:00; Sáb y vísperas 9:00, 19:00; Dom y festivos 12:00",
+  "actual": "88d86a0c096e",
+  "c2": "",
   "d_hecha": "a98996094728",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "a98996094728",
   "leida": "a98996094728",
   "web": "no responde"
  },
  "BCN0430": {
-  "actual": "b564f518a968",
-  "c2": "Misas: Mié, Vie 20:00; Dom y festivos 12:00",
+  "actual": "a176bd18fb88",
+  "c2": "",
   "d_hecha": "b564f518a968",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b564f518a968",
   "leida": "b564f518a968",
   "web": "no responde"
  },
  "BCN0431": {
-  "actual": "e2ff9832c2eb",
-  "c2": "Misas: Lun–Sáb 9:00, 19:30; Sáb y vísperas 19:30; Dom 9:00, 10:45, 19:30 (cast); festivos 12:30 (cat/cast)",
+  "actual": "2da4aa9d8ee5",
+  "c2": "",
   "d_hecha": "e2ff9832c2eb",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "e2ff9832c2eb",
   "leida": "e2ff9832c2eb",
   "web": "sin texto"
  },
  "BCN0432": {
-  "actual": "14f8c29c51e3",
-  "c2": "Misas: Dom y festivos 9:00, 11:00, 12:30",
+  "actual": "502aad4e3d65",
+  "c2": "",
   "d_hecha": "14f8c29c51e3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "14f8c29c51e3",
   "leida": "14f8c29c51e3",
   "web": "sin texto"
  },
  "BCN0433": {
-  "actual": "fb8682b16d29",
-  "c2": "Misas: Lun–Vie 19:00; Sáb y vísperas 18:00, 21:00; Dom y festivos 12:00",
+  "actual": "3df8cb336d82",
+  "c2": "",
   "d_hecha": "fb8682b16d29",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "fb8682b16d29",
   "leida": "fb8682b16d29",
   "web": "sin web"
  },
  "BCN0434": {
-  "actual": "2a4a69ba6689",
+  "actual": "a03a0b344456",
   "c2": "",
   "d_hecha": "984639a2853d",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "984639a2853d",
   "leida": "984639a2853d",
   "web": "ok"
@@ -3825,10 +3825,10 @@
   "web": "no responde"
  },
  "BCN0438": {
-  "actual": "c96db57a30b8",
-  "c2": "Misas: Lun–Vie 10:00, 19:00; Sáb y vísperas 19:00; Dom y festivos 11:00, 19:00 (cast)",
+  "actual": "fb1f50b4f004",
+  "c2": "",
   "d_hecha": "c96db57a30b8",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "c96db57a30b8",
   "leida": "c96db57a30b8",
   "web": "no responde"
@@ -3861,19 +3861,19 @@
   "web": "sin web"
  },
  "BCN0442": {
-  "actual": "761ec36e0b7d",
-  "c2": "Misas: Sáb 19:00; Dom y festivos 12:00",
+  "actual": "6556f0789d5b",
+  "c2": "",
   "d_hecha": "761ec36e0b7d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "761ec36e0b7d",
   "leida": "761ec36e0b7d",
   "web": "sin web"
  },
  "BCN0444": {
-  "actual": "2b68a689d081",
-  "c2": "Misas: Mar, Mié, Vie 20:00 (cast); Sáb y vísperas 20:00; Dom y festivos 10:00, 20:00 (cast)",
+  "actual": "79480b7b4f8f",
+  "c2": "",
   "d_hecha": "2b68a689d081",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2b68a689d081",
   "leida": "2b68a689d081",
   "web": "no responde"
@@ -3888,82 +3888,82 @@
   "web": "sin web"
  },
  "BCN0446": {
-  "actual": "bc21787bd375",
+  "actual": "cfdeefaf8405",
   "c2": "",
   "d_hecha": "daf401370bd2",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "daf401370bd2",
   "leida": "daf401370bd2",
   "web": "ok"
  },
  "BCN0447": {
-  "actual": "60c0a46e7cf8",
-  "c2": "Misas: Mié 20:00; Dom y festivos 11:30",
+  "actual": "bfeba3678266",
+  "c2": "",
   "d_hecha": "60c0a46e7cf8",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "60c0a46e7cf8",
   "leida": "60c0a46e7cf8",
   "web": "sin web"
  },
  "BCN0448": {
-  "actual": "2a9d2e7031c2",
-  "c2": "Misas: Lun–Vie 20:00; Sáb y vísperas 20:00; Dom y festivos 10:00, 12:00 (lat)",
+  "actual": "fe24ae681226",
+  "c2": "",
   "d_hecha": "2a9d2e7031c2",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2a9d2e7031c2",
   "leida": "2a9d2e7031c2",
   "web": "sin web"
  },
  "BCN0449": {
-  "actual": "2052cb47cf13",
-  "c2": "Misas: Dom y festivos 9:00, 13:00",
+  "actual": "bd3c9677e61d",
+  "c2": "",
   "d_hecha": "2052cb47cf13",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "2052cb47cf13",
   "leida": "2052cb47cf13",
   "web": "sin web"
  },
  "BCN0450": {
-  "actual": "37d554404634",
-  "c2": "Misas: Lun, Mié, Vie 19:00; Mar, Jue 11:00; Sáb y vísperas 19:00; Dom y festivos 10:00 (cat), 12:00",
+  "actual": "320465635376",
+  "c2": "",
   "d_hecha": "37d554404634",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "37d554404634",
   "leida": "37d554404634",
   "web": "sin web"
  },
  "BCN0451": {
-  "actual": "52bc4ba7ac6d",
-  "c2": "Misas: Jue 20:00; Sáb y vísperas 19:30; Dom y festivos 12:00",
+  "actual": "2d6497e9732c",
+  "c2": "",
   "d_hecha": "52bc4ba7ac6d",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "52bc4ba7ac6d",
   "leida": "52bc4ba7ac6d",
   "web": "sin web"
  },
  "BCN0452": {
-  "actual": "38e44bf2c8df",
-  "c2": "Misas: Lun–Sáb 19:30; Dom y festivos 11:00, 20:00",
+  "actual": "31413a532247",
+  "c2": "",
   "d_hecha": "38e44bf2c8df",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "38e44bf2c8df",
   "leida": "38e44bf2c8df",
   "web": "sin web"
  },
  "BCN0453": {
-  "actual": "ebcd5ce5ec86",
-  "c2": "Misas: Jue 19:00; Sáb y vísperas 19:00; Dom y festivos 12:00",
+  "actual": "9e5d43459572",
+  "c2": "",
   "d_hecha": "ebcd5ce5ec86",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "ebcd5ce5ec86",
   "leida": "ebcd5ce5ec86",
   "web": "sin web"
  },
  "BCN0454": {
-  "actual": "3d0f70e59c53",
-  "c2": "Misas: Mié 19:30; Sáb y vísperas 19:30; Dom y festivos 10:00, 12:00",
+  "actual": "5504f2a3a828",
+  "c2": "",
   "d_hecha": "3d0f70e59c53",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "3d0f70e59c53",
   "leida": "3d0f70e59c53",
   "web": "sin web"
@@ -3978,10 +3978,10 @@
   "web": "no responde"
  },
  "BCN0456": {
-  "actual": "18b7f719d026",
-  "c2": "Misas: Lun–Vie 8:00; Sáb y vísperas 8:00; Dom y festivos 11:00",
+  "actual": "e834532e965c",
+  "c2": "",
   "d_hecha": "18b7f719d026",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "18b7f719d026",
   "leida": "18b7f719d026",
   "web": "sin web"
@@ -4005,10 +4005,10 @@
   "web": "ok"
  },
  "BCN0459": {
-  "actual": "dddf11e04afe",
+  "actual": "e334e42d2976",
   "c2": "",
   "d_hecha": "be7f3f96704f",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "be7f3f96704f",
   "leida": "be7f3f96704f",
   "web": "ok"
@@ -4041,10 +4041,10 @@
   "web": "ok"
  },
  "BCN0463": {
-  "actual": "b086d813c150",
-  "c2": "Misas: Lun–Vie 19:00; Sáb y vísperas 19:00; Dom y festivos 12:00",
+  "actual": "6ca02e40a323",
+  "c2": "",
   "d_hecha": "b086d813c150",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b086d813c150",
   "leida": "b086d813c150",
   "web": "sin web"
@@ -4059,13 +4059,13 @@
   "web": "sin web"
  },
  "BCN0465": {
-  "actual": "5b9c29fafce2",
+  "actual": "652de5bff564",
   "c2": "",
   "d_hecha": "652de5bff564",
-  "desde": "2026-12-14",
+  "desde": "2026-12-20",
   "e_hecha": "652de5bff564",
   "leida": "652de5bff564",
-  "web": "no coincide"
+  "web": "no responde"
  },
  "BCN0466": {
   "actual": "da39a3ee5e6b",
@@ -4077,10 +4077,10 @@
   "web": "sin web"
  },
  "BCN0467": {
-  "actual": "3b7c3014124c",
-  "c2": "Misas: Lun–Mié 19:30; Vie 11:00; Sáb y vísperas 20:00; Dom y festivos 11:00",
+  "actual": "6f578237446d",
+  "c2": "",
   "d_hecha": "3b7c3014124c",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "3b7c3014124c",
   "leida": "3b7c3014124c",
   "web": "no responde"
@@ -4095,10 +4095,10 @@
   "web": "sin web"
  },
  "BCN0469": {
-  "actual": "b16db1459be3",
-  "c2": "Misas: Lun–Vie 19:00; Sáb y vísperas 18:30; Dom y festivos 10:00 (cat/cast), 20:00",
+  "actual": "0a9e7c565155",
+  "c2": "",
   "d_hecha": "b16db1459be3",
-  "desde": "2026-11-25",
+  "desde": "2026-12-20",
   "e_hecha": "b16db1459be3",
   "leida": "b16db1459be3",
   "web": "no responde"
@@ -4122,10 +4122,10 @@
   "web": "ok"
  },
  "BCN0472": {
-  "actual": "3580fc070730",
-  "c2": "Misas: Dom y festivos 11:00",
+  "actual": "82ff808f2c00",
+  "c2": "",
   "d_hecha": "3580fc070730",
-  "desde": "2026-11-30",
+  "desde": "2026-12-20",
   "e_hecha": "3580fc070730",
   "leida": "3580fc070730",
   "web": "sin web"
