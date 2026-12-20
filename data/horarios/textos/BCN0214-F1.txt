@@ -1,5 +1,5 @@
 # https://www.sanfranciscodepaula.org/horarios
-# 2026-12-14 · formato: html
+# 2026-12-20 · formato: html
 
 HORARIOS | Sant Francesc de Pàola
 ✝ Parròquia Sant Francesc de Pàola
@@ -16,9 +16,14 @@ Misas
 Lunes a sábado: 19:00
 Domingos y solemnidades de precepto: 11:15
 ¿Qué días son de precepto? ›
+MISA POR LA TARDE
+Los domingos y las solemnidades de precepto no celebramos misa por la tarde.
+Puede ir a la parroquia vecina de Sant Francesc d'Assís (Carrer de Ramon Turró, 130): misa en castellano a las 20:00.
+Cómo llegar a Sant Francesc d'Assís ›
 Adoración
 Martes, jueves y viernes: 9:00 a 14:00
 Nocturna: primer viernes de mes, desde las 19:30
+Navidad: no hay adoración del lunes 21 de diciembre al viernes 8 de enero. Vuelve el lunes 11 de enero.
 Santo Rosario
 Lunes a sábado: 18:15
 Domingos: 10:30

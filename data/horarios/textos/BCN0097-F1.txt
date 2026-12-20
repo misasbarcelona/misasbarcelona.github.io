@@ -1,28 +1,18 @@
 # https://jesuites.net/es/agenda-esglesies
-# 2026-12-14 · formato: html
+# 2026-12-20 · formato: html
 
-Martes
-Hora: 19:00
-Celebración del Perdón de Adviento
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Miércoles
-Hora: 21:00
-Jueves
-Hora: 19:00
-Jueves
-Hora: 19:00
-Missa del pollet al Casal Loiola
 Jueves
 Hora: 19:00
 Missa del Pollet a l'Església de Casp
 Jueves
-Hora: 23:30
-Missa del gall al Casal Loiola
+Hora: 19:00
+Missa del pollet al Casal Loiola
 Jueves
 Hora: 23:30
 Misa del Gallo en la Iglesia de Casp
+Jueves
+Hora: 23:30
+Missa del gall al Casal Loiola
 Jueves
 Hora: 19:30
 Vigilia de oración de fin de año
@@ -34,3 +24,6 @@ Domingo
 Hora: 17:00
 Martes
 Hora: 19:30
+23 Jan
+Sábado
+Hora: 17:30

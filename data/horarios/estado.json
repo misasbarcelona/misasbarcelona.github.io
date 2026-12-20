@@ -6,7 +6,7 @@
   },
   "F1": {
    "hash": "68c43184251d0147",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_texto": "68c43184251d0147",
   "F1_desde": "https://www.parroquiaconcepciobcn.org/horaris/"
@@ -27,7 +27,7 @@
  "BCN0213": {
   "F1": {
    "hash": "9a1b4eca661aaca2",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_texto": "9a1b4eca661aaca2",
   "F3_texto": "f7387a1e20f04170",
@@ -45,7 +45,7 @@
   },
   "F1": {
    "hash": "b6b429d0991674dc",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_texto": "b6b429d0991674dc",
   "F1_desde": "https://www.arxiprestatdegracia.cat/misses"
@@ -137,7 +137,7 @@
   "F1_texto": "da4de86049ab55fd",
   "F1": {
    "hash": "da4de86049ab55fd",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "http://www.parroquiamarededeudelsangels.com"
  },
@@ -159,15 +159,17 @@
  "BCN0030": {},
  "BCN0031": {
   "F1_url_descubierta": "https://misatradicional.es/laforja/#horarios",
-  "F1_texto": "17547e7ed04f8a88",
+  "F1_texto": "316c9fd344b683d2",
   "F1": {
-   "hash": "17547e7ed04f8a88",
-   "ultimo_ok": "2026-12-14"
+   "hash": "316c9fd344b683d2",
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://misatradicional.es"
  },
  "BCN0032": {
-  "F1_desde": "https://caputxins.cat/on-som/convent-de-sarria"
+  "F1_desde": "https://caputxins.cat/on-som/convent-de-sarria",
+  "F1_url_descubierta": "https://caputxins.cat/horaris-de-les-celebracions-del-nadal-2026/",
+  "F1_texto": "bf08c92ebb69358d"
  },
  "BCN0033": {},
  "BCN0034": {},
@@ -176,7 +178,7 @@
   "F1_texto": "472b9ea4928a0b8c",
   "F1": {
    "hash": "472b9ea4928a0b8c",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://casalloiola.org"
  },
@@ -246,7 +248,7 @@
   "F1_texto": "a00adea50921ce5d",
   "F1": {
    "hash": "a00adea50921ce5d",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://barcelona.dominicos.org"
  },
@@ -349,7 +351,7 @@
   "F1_texto": "1d1e06bd379ffe14",
   "F1": {
    "hash": "1d1e06bd379ffe14",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.montalegre.org/es/horarios/misas/"
  },
@@ -357,10 +359,10 @@
  "BCN0095": {},
  "BCN0096": {},
  "BCN0097": {
-  "F1_texto": "6166adc6aabf9701",
+  "F1_texto": "64dbbaad4c1cdd23",
   "F1": {
-   "hash": "6166adc6aabf9701",
-   "ultimo_ok": "2026-12-14"
+   "hash": "64dbbaad4c1cdd23",
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://jesuites.net/es/agenda-esglesies"
  },
@@ -434,7 +436,7 @@
   "F1_texto": "5164f4dddbc16a70",
   "F1": {
    "hash": "5164f4dddbc16a70",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://perpetuosocorro.org/horarios/"
  },
@@ -486,10 +488,10 @@
   }
  },
  "BCN0132": {
-  "F1_texto": "5f0b3862f5e2a6a7",
+  "F1_texto": "d038e9df655661ca",
   "F1": {
-   "hash": "5f0b3862f5e2a6a7",
-   "ultimo_ok": "2026-12-14"
+   "hash": "d038e9df655661ca",
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.medallamiraculosa.org/es/parroquia/"
  },
@@ -591,7 +593,7 @@
   "F1_texto": "bddd833d3f4e7865",
   "F1": {
    "hash": "bddd833d3f4e7865",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://parroquiadelsdolorsnet.wordpress.com/contacte/"
  },
@@ -600,7 +602,7 @@
   "F1_texto": "da4de86049ab55fd",
   "F1": {
    "hash": "da4de86049ab55fd",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.parroquiamarededeudelsangels.com"
  },
@@ -608,7 +610,7 @@
   "F1_texto": "80885fce841d4445",
   "F1": {
    "hash": "80885fce841d4445",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://mariaauxiliadora.org/sagraments/",
   "F3_texto": "59d6c96bbf2d0618"
@@ -617,7 +619,7 @@
   "F1_texto": "31ebbb879c90c3ed",
   "F1": {
    "hash": "31ebbb879c90c3ed",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.mariamitjancera.cat/es/horario_misas"
  },
@@ -625,7 +627,7 @@
   "F1_texto": "0b5c05857f882ad6",
   "F1": {
    "hash": "0b5c05857f882ad6",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://mariareina.barcelona",
   "F1_url_descubierta": "https://mariareina.barcelona/#Horario"
@@ -654,7 +656,7 @@
   "F1_texto": "de4e2233e08030d3",
   "F1": {
    "hash": "de4e2233e08030d3",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "http://www.valldonzella.cat"
  },
@@ -737,7 +739,7 @@
   "F1_texto": "e4ce77a8594f3b01",
   "F1": {
    "hash": "e4ce77a8594f3b01",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://parroquiasagradafamilia.cat/es/celebrar-la-fe/horarios/"
  },
@@ -774,10 +776,10 @@
   }
  },
  "BCN0201": {
-  "F1_texto": "d26acdf50e20d067",
+  "F1_texto": "034bc4f687017867",
   "F1": {
-   "hash": "d26acdf50e20d067",
-   "ultimo_ok": "2026-12-14"
+   "hash": "034bc4f687017867",
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://parroquiasantandreupalomar.cat/",
   "F3_texto": "e6832b2822b31bb6",
@@ -805,7 +807,7 @@
   "F1_texto": "0a355aea6688ae63",
   "F1": {
    "hash": "0a355aea6688ae63",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "http://santbernat.salesians.cat"
  },
@@ -863,10 +865,10 @@
   "F1_desde": "http://parroquiapilarsanteugeni.com"
  },
  "BCN0214": {
-  "F1_texto": "3547138516e6805e",
+  "F1_texto": "699a841f286437bd",
   "F1": {
-   "hash": "3547138516e6805e",
-   "ultimo_ok": "2026-12-14"
+   "hash": "699a841f286437bd",
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.sanfranciscodepaula.org/horarios"
  },
@@ -875,7 +877,7 @@
   "F1_texto": "a79cebb7f5ba7be0",
   "F1": {
    "hash": "a79cebb7f5ba7be0",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.parroquiaconcepciobcn.org"
  },
@@ -891,7 +893,7 @@
   "F1_texto": "9f23927507a22848",
   "F1": {
    "hash": "9f23927507a22848",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://sanfelixafricano.org/horarios-de-misas-san-felix/",
   "F3_texto": "29e03403d04263ad",
@@ -917,7 +919,7 @@
   "F1_texto": "c3fa9350429fe236",
   "F1": {
    "hash": "c3fa9350429fe236",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://santgregoritaumaturg.blogspot.com"
  },
@@ -947,7 +949,7 @@
   "F1_texto": "b68bb25eeffc9658",
   "F1": {
    "hash": "b68bb25eeffc9658",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://donbosconavas.salesians.cat/horario-misas/",
   "F3_texto": "4bebf74505d5cd2d",
@@ -990,7 +992,7 @@
   "F1_texto": "961ece4e038ae646",
   "F1": {
    "hash": "961ece4e038ae646",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.santjoanmariavianney.com"
  },
@@ -1079,7 +1081,9 @@
    "hash": "27e5ee2beccddf40",
    "ultimo_ok": "2026-12-14"
   },
-  "F1_desde": "https://santmartidelclot.cat"
+  "F1_desde": "https://santmartidelclot.cat",
+  "F1_url_descubierta": "https://santmartidelclot.cat/horaris-nadal-2026-27/",
+  "F1_texto": "b5e0344d304e1443"
  },
  "BCN0241": {
   "F3_texto": "bde501b4f4591950",
@@ -1124,7 +1128,7 @@
   "F1_texto": "8b6e65b751f1c149",
   "F1": {
    "hash": "8b6e65b751f1c149",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.santoleguer.es",
   "F3_texto": "3194f1eef0017797",
@@ -1185,7 +1189,7 @@
   "F1_texto": "cd7ef6dd2f92bc16",
   "F1": {
    "hash": "cd7ef6dd2f92bc16",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.parroquiadesantperedelespuelles.org/horarios/",
   "F3_texto": "cafb93db2c8fd72a",
@@ -1228,7 +1232,7 @@
   "F1_texto": "81ac1650e004fe49",
   "F1": {
    "hash": "81ac1650e004fe49",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.santramondepenyafort.cat/es/horarios-de-misa/"
  },
@@ -1236,7 +1240,7 @@
   "F1_texto": "e545a281b27ed86a",
   "F1": {
    "hash": "e545a281b27ed86a",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://santramonnonat.wordpress.com/horaris/"
  },
@@ -1273,7 +1277,7 @@
   "F1_texto": "fc57eab72fa0f643",
   "F1": {
    "hash": "fc57eab72fa0f643",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "http://www.parroquiasarria.net",
   "F3_texto": "8a593f6364e2c2e7",
@@ -1294,7 +1298,7 @@
   "F1_texto": "d56049d35b547860",
   "F1": {
    "hash": "d56049d35b547860",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.santaagnes.com/EsglesiaCatolica.php?pg=Horari+de+Misses&lg=SP"
  },
@@ -1342,7 +1346,7 @@
   "F1_texto": "29235ce65c8fc252",
   "F1": {
    "hash": "29235ce65c8fc252",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://staeulaliavilapicina.com/horaris/"
  },
@@ -1359,7 +1363,7 @@
   "F1_texto": "7f3109daca06236e",
   "F1": {
    "hash": "7f3109daca06236e",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "http://santajoaquinabcn.com"
  },
@@ -1448,7 +1452,7 @@
   "F1_texto": "4afffbeef276a336",
   "F1": {
    "hash": "4afffbeef276a336",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://parroquiabonanova.com/horarios/"
  },
@@ -1456,10 +1460,10 @@
   "F1_desde": "https://caputxins.cat/on-som/santuari-de-la-mare-de-deu-de-ajuda"
  },
  "BCN0287": {
-  "F1_texto": "729ffc1a6e456ed9",
+  "F1_texto": "33c749e80057acd0",
   "F1": {
-   "hash": "729ffc1a6e456ed9",
-   "ultimo_ok": "2026-11-09"
+   "hash": "33c749e80057acd0",
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://lesplanesparroquia.blogspot.com/",
   "F3_texto": "6e6ed9c492799a2b",
@@ -1478,7 +1482,7 @@
   "F1_texto": "e8e9c1761cd92501",
   "F1": {
    "hash": "e8e9c1761cd92501",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://santuarisantaeulalia.cat"
  },
@@ -1487,10 +1491,10 @@
   "F1_desde": "http://www.santagemabcn.org/"
  },
  "BCN0293": {
-  "F1_texto": "1650a8b8f801925a",
+  "F1_texto": "864b338ebe873847",
   "F1": {
-   "hash": "1650a8b8f801925a",
-   "ultimo_ok": "2026-12-14"
+   "hash": "864b338ebe873847",
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "http://padesantantoni.com/horaris-de-misses"
  },
@@ -1534,7 +1538,7 @@
   "F1_texto": "d750df827a91b334",
   "F1": {
    "hash": "d750df827a91b334",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "http://www.parroquiavergedelapau.com"
  },
@@ -1694,7 +1698,7 @@
   "F1_texto": "c46f1d8eeef3d27d",
   "F1": {
    "hash": "c46f1d8eeef3d27d",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F1_desde": "https://www.psantsebastia.org/horarios"
  },
@@ -1941,7 +1945,7 @@
   "F1_texto": "43f0e0f4f68f7bec",
   "F1": {
    "hash": "43f0e0f4f68f7bec",
-   "ultimo_ok": "2026-12-14"
+   "ultimo_ok": "2026-12-20"
   },
   "F3_texto": "3a5e270880b0107a",
   "F3": {

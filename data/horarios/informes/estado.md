@@ -1,75 +1,258 @@
-# Estado de los horarios · 2026-12-14
+# Estado de los horarios · 2026-12-20
 
 - Templos: 459; con horario: 213; sin horario: 246
 - Parroquias: 199; con horario: 191
-- Fuente del horario: Arzobispado 167, web propia 46
-- Confianza: alta 28, media 18, baja 167
+- Fuente del horario: Arzobispado 166, web propia 47
+- Confianza: alta 28, media 19, baja 166
 - Ocultos por defecto («Sin horario conocido» en el Excel): 73
 
-## Datos sospechosos (6)
+## Datos sospechosos (3)
 - Basílica de la Puríssima Concepció (BCN0003): hora fuera de 06:00–23:00: adoracion 01:00
 - Església del Sagrat Cor de Jesús (Jesuites) (BCN0097): hora fuera de 06:00–23:00: misa 23:30
-- Sant Josep Obrer (BCN0234): parroquia sin ninguna misa dominical
-- Sant Pere Ermengol (BCN0254): parroquia sin ninguna misa dominical
 - Santa Joaquima de Vedruna (BCN0274): parroquia sin ninguna misa dominical
-- Sant Jaume Apòstol (BCN0330): parroquia sin ninguna misa dominical
 
 ## Arzobispado y OpenStreetMap no coinciden (manda el Arzobispado) (0)
 - Ninguno
 
-## Webs que fallan (45)
+## Webs que fallan (231)
+- Sant Ferran (BCN0212) · F3: Remote end closed connection without response
 - Associació Cultural Catòlica Cristiana  i Social Conesti (BCN0001) · OSM: Expecting value: line 1 column 1 (char 0)
+- Basílica de la Mare de Déu de la Mercè (BCN0002) · F3: Remote end closed connection without response
+- Basílica de Sant Josep Oriol (BCN0004) · F3: Remote end closed connection without response
+- Basílica de Santa Maria del Mar (BCN0005) · F3: Remote end closed connection without response
+- Basílica de Santa Maria del Pi i Sant Jaume (BCN0006) · F3: Remote end closed connection without response
+- Basílica del Sagrat Cor de Jesús del Tibidabo (BCN0007) · F3: Remote end closed connection without response
 - Basílica dels Sants Just i Pastor (BCN0008) · F1: Remote end closed connection without response
+- Basílica dels Sants Just i Pastor (BCN0008) · F3: Remote end closed connection without response
+- Capella de l'Hospital Clínic (BCN0011) · F3: Remote end closed connection without response
+- Capella de l'Hospital Universitari Vall d'Hebron (BCN0012) · F3: Remote end closed connection without response
 - Capella de Sant Josep (BCN0024) · F1: <urlopen error [Errno 111] Connection refused>
+- Catedral Basílica de Barcelona (BCN0036) · F3: Remote end closed connection without response
 - Centre Cristià dels Universitaris (CCU) (BCN0037) · F1: <urlopen error [Errno -5] No address associated with hostname>
 - Centro Médico Teknon (BCN0044) · F1: HTTP Error 403: Forbidden
 - Clínica Nostra Senyora del Remei (BCN0047) · F1: HTTP Error 403: Forbidden
 - Col·legi Mary Ward (BCN0052) · F1: <urlopen error [Errno -5] No address associated with hostname>
-- Comunitat de Jesús (BCN0056) · F1: HTTP Error 503: Service Temporarily Unavailable
+- Corpus Christi (BCN0061) · F3: Remote end closed connection without response
+- Crist Redemptor (BCN0063) · F3: Remote end closed connection without response
+- Crist Rei (BCN0064) · F1: HTTP Error 429: Too Many Requests
+- Crist Rei (BCN0064) · F3: Remote end closed connection without response
+- El Bon Pastor (BCN0065) · F3: Remote end closed connection without response
 - Església de Sant Llàtzer (BCN0090) · F1: Remote end closed connection without response
+- Església Romànica del Poble Espanyol (BCN0101) · F3: Remote end closed connection without response
+- Esperit Sant (BCN0102) · F1: HTTP Error 429: Too Many Requests
+- Esperit Sant (BCN0102) · F3: Remote end closed connection without response
 - Hospital de Barcelona (BCN0109) · F1: HTTP Error 403: Forbidden
 - Hospital de la Mare de Déu de la Mercè (BCN0111) · F1: HTTP Error 522: <none>
 - Hospital Delfos (BCN0115) · F1: <urlopen error timed out>
+- Hospital Vall d'Hebron (Área de Traumatología) (BCN0119) · F1: Remote end closed connection without response
+- Immaculada Concepció i Sant Lorenzo Ruiz (parroquia filipina) (BCN0125) · F3: Remote end closed connection without response
 - Immaculat Cor de Maria (BCN0126) · F1: <urlopen error timed out>
+- Immaculat Cor de Maria (BCN0126) · F3: Remote end closed connection without response
+- Mare de Déu de Betlem (BCN0129) · F3: Remote end closed connection without response
+- Mare de Déu de Fàtima (BCN0130) · F3: Remote end closed connection without response
+- Mare de Déu de l'Esperança (BCN0131) · F3: Remote end closed connection without response
+- Mare de Déu de la Salut (BCN0133) · F3: Remote end closed connection without response
+- Mare de Déu de Lourdes (parroquia francesa) (BCN0134) · F3: Remote end closed connection without response
+- Mare de Déu de Lourdes (Poble-sec) (BCN0135) · F3: Remote end closed connection without response
+- Mare de Déu de Mont Carmel (BCN0136) · F3: Remote end closed connection without response
+- Mare de Déu de Montserrat (Guinardó) (BCN0137) · F3: Remote end closed connection without response
+- Mare de Déu de Núria (BCN0138) · F3: Remote end closed connection without response
+- Mare de Déu del Carme (BCN0139) · F3: Remote end closed connection without response
+- Mare de Déu del Coll (BCN0140) · F3: Remote end closed connection without response
 - Mare de Déu del Pilar (BCN0141) · F1: Remote end closed connection without response
+- Mare de Déu del Pilar (BCN0141) · F3: Remote end closed connection without response
+- Mare de Déu del Port (BCN0142) · F3: Remote end closed connection without response
+- Mare de Déu del Roser (BCN0143) · F3: Remote end closed connection without response
 - Misioneras del Santísimo Sacramento y de María Inmaculada (BCN0149) · F1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'mariaemiliariquelme.com'. (_ssl.c:1081)>
+- Monestir de l'Adoració Perpètua (BCN0151) · F1: HTTP Error 429: Too Many Requests
 - Nou Hospital de la Santa Creu i Sant Pau (BCN0162) · F1: <urlopen error timed out>
 - Oratori de Santa Maria de Bonaigua (BCN0166) · F1: Remote end closed connection without response
+- Parròquia Castrense de Plaça (BCN0169) · F3: Remote end closed connection without response
+- Preciosíssima Sang de Nostre Senyor Jesucrist (BCN0177) · F3: Remote end closed connection without response
 - Reial Santuari de Sant Josep de la Muntanya (BCN0180) · F1: HTTP Error 404: Not Found
+- Sagrat Cor de Jesús (Poblenou) (BCN0197) · F3: Remote end closed connection without response
+- Sant Agustí (BCN0198) · F3: Remote end closed connection without response
+- Sant Albert Magne (parroquia alemana) (BCN0199) · F3: Remote end closed connection without response
+- Sant Ambrós (BCN0200) · F3: Remote end closed connection without response
+- Sant Antoni de Pàdua (BCN0202) · F3: Remote end closed connection without response
+- Sant Bartomeu (BCN0203) · F3: Remote end closed connection without response
+- Sant Carles Borromeu (BCN0205) · F3: Remote end closed connection without response
+- Sant Cebrià (BCN0206) · F3: Remote end closed connection without response
+- Sant Crist (BCN0207) · F3: Remote end closed connection without response
+- Sant Cristòfor (BCN0208) · F3: Remote end closed connection without response
+- Sant Domènec de Guzmán (BCN0209) · F3: Remote end closed connection without response
+- Sant Esteve (BCN0210) · F3: Remote end closed connection without response
 - Sant Eugeni I, Papa (BCN0211) · F1: Remote end closed connection without response
+- Sant Eugeni I, Papa (BCN0211) · F3: Remote end closed connection without response
+- Sant Francesc Xavier (BCN0216) · F3: Remote end closed connection without response
+- Sant Genís dels Agudells (BCN0218) · F3: Remote end closed connection without response
+- Sant Ignasi de Loiola (BCN0220) · F3: Remote end closed connection without response
+- Sant Ildefons (BCN0221) · F3: Remote end closed connection without response
+- Sant Jeroni (BCN0222) · F3: Remote end closed connection without response
+- Sant Joan d'Horta (BCN0224) · F3: Remote end closed connection without response
+- Sant Joan d'Àvila (BCN0225) · F3: Remote end closed connection without response
+- Sant Joan de la Creu (BCN0227) · F3: Remote end closed connection without response
+- Sant Joan de Mata (BCN0228) · F3: Remote end closed connection without response
+- Sant Jordi (Vallcarca) (BCN0230) · F3: Remote end closed connection without response
+- Sant Josep de Calassanç (BCN0231) · F3: Remote end closed connection without response
+- Sant Josep i Santa Mònica (BCN0232) · F3: Remote end closed connection without response
+- Sant Josep Manyanet (Santuari) (BCN0233) · F3: Remote end closed connection without response
+- Sant Josep Obrer (BCN0234) · F3: Remote end closed connection without response
 - Sant Llorenç (BCN0235) · F1: Remote end closed connection without response
+- Sant Llorenç (BCN0235) · F3: Remote end closed connection without response
+- Sant Lluís Gonzaga (BCN0236) · F3: Remote end closed connection without response
+- Sant Marc (BCN0237) · F3: Remote end closed connection without response
+- Sant Marcel (BCN0238) · F3: Remote end closed connection without response
+- Sant Martí de Provençals (BCN0239) · F3: Remote end closed connection without response
+- Sant Martí del Clot (BCN0240) · F3: Remote end closed connection without response
+- Sant Mateu (BCN0241) · F3: Remote end closed connection without response
+- Sant Medir (BCN0242) · F3: Remote end closed connection without response
+- Sant Miquel del Port (BCN0243) · F3: Remote end closed connection without response
+- Sant Miquel dels Sants (BCN0244) · F3: Remote end closed connection without response
+- Sant Narcís (BCN0245) · F3: Remote end closed connection without response
+- Sant Ot (BCN0247) · F3: Remote end closed connection without response
+- Sant Pacià (BCN0248) · F3: Remote end closed connection without response
+- Sant Pancraç (BCN0249) · F3: Remote end closed connection without response
 - Sant Pau del Camp (BCN0250) · F1: <urlopen error [Errno 111] Connection refused>
+- Sant Pau del Camp (BCN0250) · F3: Remote end closed connection without response
+- Sant Paulí de Nola (BCN0251) · F3: Remote end closed connection without response
+- Sant Pere Claver (BCN0252) · F3: Remote end closed connection without response
+- Sant Pere Ermengol (BCN0254) · F3: Remote end closed connection without response
+- Sant Pere Nolasc (BCN0255) · F3: Remote end closed connection without response
+- Sant Pius X (BCN0256) · F3: Remote end closed connection without response
+- Sant Rafael (BCN0257) · F3: Remote end closed connection without response
+- Sant Salvador d'Horta (BCN0260) · F3: Remote end closed connection without response
+- Sant Sebastià (BCN0261) · F3: Remote end closed connection without response
 - Sant Tomàs d'Aquino (BCN0262) · F1: <urlopen error timed out>
-- Santa Tecla (BCN0282) · F1: HTTP Error 429: Too Many Requests
-- Santuari de la Mare de Déu de la Salut (Les Planes) (BCN0287) · F1: HTTP Error 429: Too Many Requests
+- Sant Tomàs d'Aquino (BCN0262) · F3: Remote end closed connection without response
+- Sant Àngel Custodi (BCN0264) · F3: Remote end closed connection without response
+- Santa Anna (BCN0266) · F3: Remote end closed connection without response
+- Santa Bernardeta - Sant Lluc (BCN0267) · F3: Remote end closed connection without response
+- Santa Cecília (BCN0268) · F3: Remote end closed connection without response
+- Santa Creu d'Olorda (BCN0269) · F3: Remote end closed connection without response
+- Santa Dorotea (BCN0270) · F3: Remote end closed connection without response
+- Santa Engràcia (BCN0271) · F3: Remote end closed connection without response
+- Santa Isabel d'Aragó i Sant Joaquim (BCN0273) · F3: Remote end closed connection without response
+- Santa Madrona (BCN0275) · F3: Remote end closed connection without response
+- Santa Maria de Gràcia (BCN0276) · F3: Remote end closed connection without response
+- Santa Maria de Sants (BCN0277) · F3: Remote end closed connection without response
+- Santa Maria de Vallvidrera (BCN0278) · F3: Remote end closed connection without response
+- Santa Maria del Remei (BCN0279) · F3: Remote end closed connection without response
+- Santa Maria del Taulat i Sant Bernat Calvó (BCN0280) · F3: Remote end closed connection without response
+- Santa Maria Magdalena (BCN0281) · F3: Remote end closed connection without response
+- Santa Tecla (BCN0282) · F1: HTTP Error 404: Not Found
+- Santa Tecla (BCN0282) · F3: Remote end closed connection without response
+- Santa Teresa de Jesús (BCN0283) · F3: Remote end closed connection without response
+- Santa Teresa de l'Infant Jesús (BCN0284) · F3: Remote end closed connection without response
+- Santíssim Sagrament (BCN0294) · F3: Remote end closed connection without response
+- Santíssima Trinitat (BCN0295) · F3: Remote end closed connection without response
+- Verge de Gràcia i Sant Josep (Josepets) (BCN0301) · F3: Remote end closed connection without response
+- Verge de Natzaret (BCN0303) · F3: Remote end closed connection without response
+- Sant Feliu (BCN0305) · F3: Remote end closed connection without response
+- Sant Julià (BCN0311) · F3: Remote end closed connection without response
+- Mare de Déu de la Salut (BCN0320) · F1: HTTP Error 429: Too Many Requests
+- Mare de Déu de la Salut (BCN0320) · F3: Remote end closed connection without response
+- Mare de Déu de Lourdes (BCN0321) · F3: Remote end closed connection without response
+- Mare de Déu de Montserrat (BCN0322) · F3: Remote end closed connection without response
+- Mare de Déu del Roser (BCN0323) · F3: Remote end closed connection without response
 - Residència Roca i Pi (BCN0326) · F1: Remote end closed connection without response
+- Sant Antoni de Pàdua (BCN0327) · F3: Remote end closed connection without response
+- Sant Crist de Canyet (BCN0328) · F3: Remote end closed connection without response
+- Sant Francesc d'Assís (BCN0329) · F3: Remote end closed connection without response
+- Sant Jaume Apòstol (BCN0330) · F1: HTTP Error 429: Too Many Requests
+- Sant Jaume Apòstol (BCN0330) · F3: Remote end closed connection without response
 - Sant Josep (BCN0331) · F1: HTTP Error 429: Too Many Requests
+- Sant Josep (BCN0331) · F3: Remote end closed connection without response
+- Sant Pau (BCN0332) · F3: Remote end closed connection without response
+- Sant Roc (BCN0333) · F3: Remote end closed connection without response
+- Santa Clara (BCN0335) · F3: Remote end closed connection without response
+- Santa Maria (BCN0336) · F3: Remote end closed connection without response
+- Capella de Santa Helena d'Agell (BCN0339) · F1: HTTP Error 429: Too Many Requests
 - Sant Feliu (BCN0341) · F1: Remote end closed connection without response
+- Sant Feliu (BCN0341) · F3: Remote end closed connection without response
 - Santa Creu (BCN0344) · F1: Remote end closed connection without response
+- Santa Creu (BCN0344) · F3: Remote end closed connection without response
 - Capella de la Mare de Déu del Remei (BCN0345) · F1: Remote end closed connection without response
 - Església del Carme (BCN0346) · F1: Remote end closed connection without response
 - Santa Maria (BCN0347) · F1: Remote end closed connection without response
+- Santa Maria (BCN0347) · F3: Remote end closed connection without response
 - Capella de Betània (BCN0348) · F1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
 - Església de la Sagrada Família (BCN0349) · F1: HTTP Error 404: Not Found
+- Sant Ildefons (BCN0352) · F3: Remote end closed connection without response
+- Sant Jaume (BCN0353) · F3: Remote end closed connection without response
+- Sant Miquel Arcàngel (BCN0354) · F3: Remote end closed connection without response
+- Santa Maria (BCN0355) · F3: Remote end closed connection without response
+- Verge del Pilar (BCN0356) · F3: Remote end closed connection without response
+- Sant Andreu d'Alfar (BCN0358) · F3: Remote end closed connection without response
+- Sant Esteve de Canyamars (BCN0359) · F3: Remote end closed connection without response
+- Sant Iscle i Santa Victòria (BCN0360) · F3: Remote end closed connection without response
+- Mare de Déu del Pilar (BCN0364) · F3: Remote end closed connection without response
+- Sant Pere (BCN0366) · F3: Remote end closed connection without response
+- Sant Antoni de Pàdua (BCN0371) · F3: Remote end closed connection without response
+- Immaculada Concepció (BCN0378) · F3: Remote end closed connection without response
+- Mare de Déu de Bellvitge (BCN0379) · F3: Remote end closed connection without response
+- Mare de Déu de la Llum (BCN0380) · F3: Remote end closed connection without response
+- Mare de Déu dels Desemparats (BCN0381) · F3: Remote end closed connection without response
+- Sant Albert Magne (BCN0383) · F3: Remote end closed connection without response
+- Sant Benet (BCN0384) · F3: Remote end closed connection without response
+- Sant Enric d'Ossó (BCN0385) · F3: Remote end closed connection without response
+- Sant Isidre Llaurador (BCN0386) · F3: Remote end closed connection without response
+- Sant Joan Evangelista (BCN0387) · F3: Remote end closed connection without response
+- Sant Josep (BCN0388) · F3: Remote end closed connection without response
+- Santa Eulàlia de Provençana (BCN0390) · F1: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)>
+- Santa Eulàlia de Provençana (BCN0390) · F3: Remote end closed connection without response
+- Santa Gemma Galgani (BCN0391) · F3: Remote end closed connection without response
+- Santa Maria de Gornal (BCN0392) · F3: Remote end closed connection without response
+- Basílica de Santa Maria (BCN0393) · F3: Remote end closed connection without response
 - Hospital de Mataró (BCN0408) · F1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.csdm.es'. (_ssl.c:1081)>
+- Mare de Déu de l'Esperança (BCN0409) · F3: Remote end closed connection without response
+- Mare de Déu de Montserrat (BCN0410) · F3: Remote end closed connection without response
+- Maria Auxiliadora (BCN0411) · F3: Remote end closed connection without response
+- Sagrada Família (BCN0415) · F3: Remote end closed connection without response
+- Sant Josep (BCN0416) · F3: Remote end closed connection without response
+- Sant Simó i Sant Pau (BCN0417) · F3: Remote end closed connection without response
+- Sant Joan (BCN0421) · F3: Remote end closed connection without response
+- Sant Pere (BCN0425) · F3: Remote end closed connection without response
 - Casal Benèfic Premianenc (BCN0427) · F1: HTTP Error 403: Forbidden
+- Sant Cristòfol (BCN0428) · F3: Remote end closed connection without response
+- Santa Maria (BCN0429) · F3: Remote end closed connection without response
 - Mare de Déu de les Neus (BCN0430) · F1: HTTP Error 404: Not Found
+- Mare de Déu de les Neus (BCN0430) · F3: Remote end closed connection without response
+- Sant Adrià (BCN0431) · F3: Remote end closed connection without response
+- Sant Joan Baptista (BCN0432) · F3: Remote end closed connection without response
+- Santes Juliana i Semproniana (BCN0433) · F3: Remote end closed connection without response
 - Ermita de Sant Sebastià (BCN0435) · F1: Remote end closed connection without response
 - Església de Sant Pere (BCN0436) · F1: Remote end closed connection without response
 - Església Vella de Sant Andreu (BCN0437) · F1: Remote end closed connection without response
 - Sant Andreu de Llavaneres (BCN0438) · F1: Remote end closed connection without response
+- Sant Andreu de Llavaneres (BCN0438) · F3: Remote end closed connection without response
 - Capella de la Mare de Déu del Bon Viatge (BCN0439) · F1: <urlopen error [Errno -2] Name or service not known>
+- Mare de Déu del Carme (BCN0442) · F3: Remote end closed connection without response
 - Sant Vicenç de Montalt (BCN0444) · F1: Remote end closed connection without response
+- Sant Vicenç de Montalt (BCN0444) · F3: Remote end closed connection without response
+- Sant Jaume Apòstol (BCN0447) · F3: Remote end closed connection without response
+- Sant Joan Baptista (BCN0448) · F3: Remote end closed connection without response
+- Sant Joaquim (BCN0449) · F3: Remote end closed connection without response
+- Sant Josep Oriol (BCN0450) · F3: Remote end closed connection without response
+- Sant Miquel Arcàngel (BCN0451) · F3: Remote end closed connection without response
+- Santa Coloma (Església Major) (BCN0452) · F3: Remote end closed connection without response
+- Santa Maria (BCN0453) · F3: Remote end closed connection without response
+- Santa Rosa (BCN0454) · F3: Remote end closed connection without response
 - Llar Santa Rosalía (BCN0455) · F1: HTTP Error 404: Not Found
+- Sant Martí (BCN0456) · F3: Remote end closed connection without response
+- Sant Cebrià (BCN0463) · F3: Remote end closed connection without response
 - Sant Genís (BCN0467) · F1: Remote end closed connection without response
+- Sant Genís (BCN0467) · F3: Remote end closed connection without response
 - Sant Joan (BCN0469) · F1: Remote end closed connection without response
+- Sant Joan (BCN0469) · F3: Remote end closed connection without response
+- Sant Andreu (BCN0472) · F3: Remote end closed connection without response
 
 ## Templos sin horario (246)
 
 ### Iglesia (95)
 - Església de Sant Sever i Sant Vicenç de Paül (BCN0092): OSM: no está en OpenStreetMap
 - Associació Cultural Catòlica Cristiana  i Social Conesti (BCN0001): OSM: error: Expecting value: line 1 column 1 (char 0)
-- Caputxins de Sarrià (BCN0032): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Caputxins de Sarrià (BCN0032): F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap
 - Casa Asil de Sant Andreu (BCN0033): OSM: no está en OpenStreetMap
 - Casa de Família (BCN0034): OSM: no está en OpenStreetMap
 - Centre Cristià dels Universitaris (CCU) (BCN0037): F1: error: <urlopen error [Errno -5] No address associated with hostname>; OSM: no está en OpenStreetMap
@@ -90,7 +273,7 @@
 - Col·legi Salesià Sant Joan Bosco (Horta) (BCN0053): OSM: no está en OpenStreetMap
 - Col·legi Sant Ignasi-Sarrià (Jesuïtes) (BCN0054): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Comunitat Cristiana de Sant Pere Claver del Clot (Jesuïtes) (BCN0055): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Comunitat de Jesús (BCN0056): F1: error: HTTP Error 503: Service Temporarily Unavailable; OSM: no está en OpenStreetMap
+- Comunitat de Jesús (BCN0056): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Cottolengo del Padre Alegre (BCN0062): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Església Col·legi Sagrada Família-Horta (BCN0071): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
 - Església de la Casa Santa Creu (BCN0072): OSM: no está en OpenStreetMap
@@ -186,7 +369,7 @@
 - Capella de Santa Maria del Cros (BCN0306): OSM: no está en OpenStreetMap
 - Capella de Sant Joan Baptista (Salut Alta) (BCN0312): OSM: no está en OpenStreetMap
 - Capella de Sant Sebastià (BCN0338): OSM: no está en OpenStreetMap
-- Capella de Santa Helena d'Agell (BCN0339): F1: robots.txt no permite leerla; OSM: no está en OpenStreetMap
+- Capella de Santa Helena d'Agell (BCN0339): F1: error: HTTP Error 429: Too Many Requests; OSM: no está en OpenStreetMap
 - Capella de la Mare de Déu del Remei (BCN0345): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 - Capella de Betània (BCN0348): F1: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>; OSM: no está en OpenStreetMap
 - Capella Germanes Franciscanes (BCN0372): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
@@ -210,7 +393,7 @@
 - Hospital Quirón (BCN0116): OSM: no está en OpenStreetMap
 - Hospital Sant Rafael (BCN0117): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Hospital Universitari Sagrat Cor (BCN0118): OSM: no está en OpenStreetMap
-- Hospital Vall d'Hebron (Área de Traumatología) (BCN0119): F1: no se reconoce ningún horario de misa (4 líneas dudosas); OSM: no está en OpenStreetMap
+- Hospital Vall d'Hebron (Área de Traumatología) (BCN0119): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 - Hospital Vall d'Hebron (Área Materno Infantil) (BCN0120): OSM: no está en OpenStreetMap
 - Nou Hospital de la Santa Creu i Sant Pau (BCN0162): F1: error: <urlopen error timed out>; OSM: no está en OpenStreetMap
 - Hospital Municipal (BCN0317): OSM: no está en OpenStreetMap
@@ -256,7 +439,7 @@
 - Convent de Santa Maria de Jerusalem (Clarisas) (BCN0058): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Convento de Santa Margarida la Reial (Clarisas Capuchinas) (BCN0060): OSM: no está en OpenStreetMap
 - Monestir de Jesús i María (Mínimes de Sant Francesc de Paula) (BCN0150): OSM: no está en OpenStreetMap
-- Monestir de l'Adoració Perpètua (BCN0151): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Monestir de l'Adoració Perpètua (BCN0151): F1: error: HTTP Error 429: Too Many Requests; OSM: no está en OpenStreetMap
 - Monestir de l'Encarnació (Madres Carmelitas) (BCN0152): OSM: no está en OpenStreetMap
 - Monestir de la Immaculada (Carmelitas Descalzas) (BCN0153): OSM: no está en OpenStreetMap
 - Monestir de la Mare de Déu de la Divina Providència (Clarisses) (BCN0154): OSM: no está en OpenStreetMap
@@ -309,13 +492,13 @@
 - Santuari de la Mare de Déu de la Cisa (BCN0426): OSM: no está en OpenStreetMap
 
 ### Parroquia (7)
-- Església Romànica del Poble Espanyol (BCN0101): F3: no se reconoce ningún horario de misa (3 líneas dudosas); OSM: no está en OpenStreetMap
-- Santa Creu d'Olorda (BCN0269): F3: no se reconoce ningún horario de misa (3 líneas dudosas); OSM: no está en OpenStreetMap
-- Sant Andreu d'Alfar (BCN0358): F3: no se reconoce ningún horario de misa (3 líneas dudosas); OSM: no está en OpenStreetMap
-- Sant Pere (BCN0366): F3: no se reconoce ningún horario de misa (5 líneas dudosas); OSM: no está en OpenStreetMap
-- Sant Albert Magne (BCN0383): F3: no se reconoce ningún horario de misa (3 líneas dudosas); OSM: no está en OpenStreetMap
-- Sant Benet (BCN0384): F3: no se reconoce ningún horario de misa (3 líneas dudosas); OSM: no está en OpenStreetMap
-- Sant Josep (BCN0388): F3: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
+- Església Romànica del Poble Espanyol (BCN0101): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Santa Creu d'Olorda (BCN0269): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Sant Andreu d'Alfar (BCN0358): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Sant Pere (BCN0366): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Sant Albert Magne (BCN0383): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Sant Benet (BCN0384): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Sant Josep (BCN0388): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 
 ### Oratorio (6)
 - Oratori de la Divina Misericòrdia (BCN0163): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
@@ -330,13 +513,13 @@
 - Església de Sant Antoni Abat (Escolapios) (BCN0086): OSM: no está en OpenStreetMap
 
 ### Basílica (1)
-- Basílica del Sagrat Cor de Jesús del Tibidabo (BCN0007): F1: no se reconoce ningún horario de misa (25 líneas dudosas); F3: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
+- Basílica del Sagrat Cor de Jesús del Tibidabo (BCN0007): F1: no se reconoce ningún horario de misa (25 líneas dudosas); F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 
 ### Capilla de hospital (parroquia) (1)
-- Capella de l'Hospital Universitari Vall d'Hebron (BCN0012): F3: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap
+- Capella de l'Hospital Universitari Vall d'Hebron (BCN0012): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 
 ### Catedral (1)
-- Catedral Basílica de Barcelona (BCN0036): F1: no se reconoce ningún horario de misa (6 líneas dudosas); F3: no se reconoce ningún horario de misa (3 líneas dudosas); OSM: no está en OpenStreetMap
+- Catedral Basílica de Barcelona (BCN0036): F1: no se reconoce ningún horario de misa (6 líneas dudosas); F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 
 ## Con horario (213)
 - Basílica de la Puríssima Concepció (BCN0003): 37 celebraciones · web propia · confianza media
@@ -350,7 +533,7 @@
 - Basílica dels Sants Just i Pastor (BCN0008): 2 celebraciones · Arzobispado · confianza baja
 - Capella de l'Hospital Clínic (BCN0011): 3 celebraciones · Arzobispado · confianza baja
 - Capella de la Mare de Déu dels Àngels (BCN0018): 7 celebraciones · web propia · confianza alta
-- Capilla de Nuestra Señora de la Merced y San Pedro Apóstol (BCN0031): 21 celebraciones · web propia · confianza media
+- Capilla de Nuestra Señora de la Merced y San Pedro Apóstol (BCN0031): 14 celebraciones · web propia · confianza media
 - Casal Loiola (BCN0035): 1 celebraciones · web propia · confianza media
 - Convento de Santa Catalina (Dominicos) (BCN0059): 11 celebraciones · web propia · confianza alta
 - Corpus Christi (BCN0061): 7 celebraciones · Arzobispado · confianza baja
@@ -359,7 +542,7 @@
 - El Bon Pastor (BCN0065): 3 celebraciones · Arzobispado · confianza baja
 - Església de Sant Llàtzer (BCN0090): 3 celebraciones · web propia · confianza alta
 - Església de Santa Maria de Montalegre (BCN0093): 12 celebraciones · web propia · confianza media
-- Església del Sagrat Cor de Jesús (Jesuites) (BCN0097): 9 celebraciones · web propia · confianza alta
+- Església del Sagrat Cor de Jesús (Jesuites) (BCN0097): 7 celebraciones · web propia · confianza alta
 - Esperit Sant (BCN0102): 10 celebraciones · web propia · confianza media
 - Iglesia del Perpetuo Socorro (Redentoristas) (BCN0123): 16 celebraciones · web propia · confianza alta
 - Immaculada Concepció i Sant Lorenzo Ruiz (parroquia filipina) (BCN0125): 5 celebraciones · Arzobispado · confianza baja
@@ -367,7 +550,7 @@
 - Mare de Déu de Betlem (BCN0129): 14 celebraciones · Arzobispado · confianza baja
 - Mare de Déu de Fàtima (BCN0130): 7 celebraciones · Arzobispado · confianza baja
 - Mare de Déu de l'Esperança (BCN0131): 2 celebraciones · Arzobispado · confianza baja
-- Mare de Déu de la Medalla Miraculosa (BCN0132): 11 celebraciones · web propia · confianza media
+- Mare de Déu de la Medalla Miraculosa (BCN0132): 7 celebraciones · web propia · confianza media
 - Mare de Déu de la Salut (BCN0133): 5 celebraciones · Arzobispado · confianza baja
 - Mare de Déu de Lourdes (parroquia francesa) (BCN0134): 1 celebraciones · Arzobispado · confianza baja
 - Mare de Déu de Lourdes (Poble-sec) (BCN0135): 3 celebraciones · Arzobispado · confianza baja
@@ -474,7 +657,7 @@
 - Santa Teresa de Jesús (BCN0283): 4 celebraciones · Arzobispado · confianza baja
 - Santa Teresa de l'Infant Jesús (BCN0284): 7 celebraciones · Arzobispado · confianza baja
 - Sants Gervasi i Protasi (Mare de Déu de la Bonanova) (BCN0285): 8 celebraciones · web propia · confianza alta
-- Santuari de la Mare de Déu de la Salut (Les Planes) (BCN0287): 1 celebraciones · Arzobispado · confianza baja
+- Santuari de la Mare de Déu de la Salut (Les Planes) (BCN0287): 1 celebraciones · web propia · confianza media
 - Santuari de Santa Eulàlia de Vilapicina (BCN0291): 1 celebraciones · web propia · confianza alta
 - Santuari Sant Antoni de Pàdua (BCN0293): 25 celebraciones · web propia · confianza alta
 - Santíssim Sagrament (BCN0294): 3 celebraciones · Arzobispado · confianza baja
