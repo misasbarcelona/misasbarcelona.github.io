@@ -3,11 +3,9 @@
 ### f3: -
 === WEB https://www.centrepassatge.org (html)
 inici - Centre Passatge - Bcn
-Advent
-Viure l'Advent
-Un temps de preparació interior per prendre consciència d'allò que ens impedeix acollir Jesús i descobrir quina esperança volem fer néixer en nosaltres i en el nostre entorn.
-L'Advent consisteix a preparar un lloc a Jesús dins nostre perquè, a través nostre, pugui néixer en els altres i en el món.
-Farem interiorització, silenci, dinàmiques personals i grupals.
+Turisme cultural
+Visita cultural a Mataró
+Una proposta de turisme cultural per descobrir Mataró plegats.
 Més informació
 Nadal
 Sopar de Nadal
@@ -16,10 +14,6 @@ Més informació
 Celebració
 Missa del Gall
 Una celebració per viure la nit de Nadal en comunitat.
-Més informació
-Turisme cultural
-Visita cultural a Mataró
-Una proposta de turisme cultural per descobrir Mataró plegats.
 Més informació
 Xerrada
 Migracions: una realitat que ens interpel·la
@@ -56,11 +50,9 @@ Volver arriba
 Cerrar
 === ENLACE «Missa del Gall» https://www.centrepassatge.org# (html)
 inici - Centre Passatge - Bcn
-Advent
-Viure l'Advent
-Un temps de preparació interior per prendre consciència d'allò que ens impedeix acollir Jesús i descobrir quina esperança volem fer néixer en nosaltres i en el nostre entorn.
-L'Advent consisteix a preparar un lloc a Jesús dins nostre perquè, a través nostre, pugui néixer en els altres i en el món.
-Farem interiorització, silenci, dinàmiques personals i grupals.
+Turisme cultural
+Visita cultural a Mataró
+Una proposta de turisme cultural per descobrir Mataró plegats.
 Més informació
 Nadal
 Sopar de Nadal
@@ -69,10 +61,6 @@ Més informació
 Celebració
 Missa del Gall
 Una celebració per viure la nit de Nadal en comunitat.
-Més informació
-Turisme cultural
-Visita cultural a Mataró
-Una proposta de turisme cultural per descobrir Mataró plegats.
 Més informació
 Xerrada
 Migracions: una realitat que ens interpel·la

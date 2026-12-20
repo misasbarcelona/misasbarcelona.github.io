@@ -4,31 +4,12 @@
 === WEB https://jesuites.net/es/agenda-esglesies (html)
 Agenda d'Esglésies i Comunitats | Jesuites Catalunya
 Buscar
-15 Dec
-Martes
-Hora: 19:00
-Celebración del Perdón de Adviento
-Lugar: Centre Borja Sant Cugat del Vallès
-Organiza: Centre Borja - Missió Ignasiana Sant Cugat
-15 Dec
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
-16 Dec
-Miércoles
-Hora: 21:00
-Penitencial de Adviento
-Lugar: Casal Loiola. C/Balmes, 138. Barcelona
-Organiza: Casal Loiola
-Página Web: Web Casal Loiola
-17 Dec
+24 Dec
 Jueves
 Hora: 19:00
-El poema de Nadal de Josep M. de Sagarra
-Lugar: Centre Borja Sant Cugat del Vallès
-Organiza: Centre Borja
+Missa del Pollet a l'Església de Casp
+Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
 24 Dec
 Jueves
 Hora: 19:00
@@ -38,10 +19,10 @@ Organiza: Casal Loiola
 Página Web: Casal Loiola
 24 Dec
 Jueves
-Hora: 19:00
-Missa del Pollet a l'Església de Casp
+Hora: 23:30
+Misa del Gallo en la Iglesia de Casp
 Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
+Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
 24 Dec
 Jueves
 Hora: 23:30
@@ -49,12 +30,6 @@ Missa del gall al Casal Loiola
 Lugar: Casal Loiola. Barcelona
 Organiza: Casal Loiola
 Página Web: Casal Loiola
-24 Dec
-Jueves
-Hora: 23:30
-Misa del Gallo en la Iglesia de Casp
-Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
 31 Dec
 Jueves
 Hora: 19:30
@@ -82,176 +57,93 @@ Curso bíblico sobre el Evangelio de san Marcos
 Lugar: Casal Loiola. C/Balmes, 138. Barcelona
 Organiza: Casal Loiola
 Página Web: más información e inscripciones
-=== ENLACE «» https://jesuites.net/es/agenda/celebracion-del-perdon-de-adviento (html)
-Celebración del Perdón de Adviento | Jesuites Catalunya
-Buscar
-Iglesias y comunidades
-02-Dec-2026
-Celebración del Perdón de Adviento
-15 Dec
-Martes
-Hora: 19:00
-Lugar: Centre Borja Sant Cugat del Vallès
-Organiza: Centre Borja - Missió Ignasiana Sant Cugat
-Un tiempo para revisar nuestra vida bajo la mirada de Jesús. Dejemos que su amor nos mueva a acogerlo más plenamente en nuestro corazón.
-Una experiencia de perdón para caminar hacia la Navidad con un corazón generoso, reconciliado y renovado, abierto al Señor que viene.
-Etiquetes
-Centre Borja
-Agenda
-15 Dic
-Martes
-Hora: 19:00
-Celebración del Perdón de Adviento
-Centre Borja Sant Cugat del Vallès
-Mar, 12/15/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-15 Dic
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 14:30
-Misa de Adviento en IQS
-Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
-Mié, 12/16/2026 - 14:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 21:00
-Penitencial de Adviento
-Casal Loiola. C/Balmes, 138. Barcelona
-Mié, 12/16/2026 - 21:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-17 Dic
-Jueves
-Hora: 19:00
-El poema de Nadal de Josep M. de Sagarra
-Centre Borja Sant Cugat del Vallès
-Jue, 12/17/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-23 Dic
-Miércoles
-Hora: 14:30
-Misa de Adviento en IQS
-Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
-Mié, 12/23/2026 - 14:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-Más eventos de agenda
-=== ENLACE «» https://jesuites.net/es/agenda/celebracion-de-la-reconciliacion-de-adviento (html)
-Celebración de la reconciliación de Adviento | Jesuites Catalunya
+23 Jan
+Sábado
+Hora: 17:30
+Casal Loiola: quiénes somos y qué hacemos
+Lugar: Casal Loiola. C/Balmes, 138. Barcelona
+Organiza: Casal Loiola
+Página Web: inscripciones aquí
+=== ENLACE «» https://jesuites.net/es/agenda/missa-del-pollet-lesglesia-de-casp (html)
+Missa del Pollet a l'Església de Casp | Jesuites Catalunya
 Buscar
 Iglesias y comunidades
 23-Nov-2026
-Celebración de la reconciliación de Adviento
-15 Dec
-Martes
-Hora: 19:30
+Missa del Pollet a l'Església de Casp
+24 Dec
+Jueves
+Hora: 19:00
 Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
-Eucaristía con la celebración comunitaria de la reconciliación
+Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
 Etiquetes
 Església Casp
 Agenda
-15 Dic
-Martes
-Hora: 19:00
-Celebración del Perdón de Adviento
-Centre Borja Sant Cugat del Vallès
-Mar, 12/15/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-15 Dic
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 14:30
-Misa de Adviento en IQS
-Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
-Mié, 12/16/2026 - 14:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 21:00
-Penitencial de Adviento
-Casal Loiola. C/Balmes, 138. Barcelona
-Mié, 12/16/2026 - 21:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-17 Dic
-Jueves
-Hora: 19:00
-El poema de Nadal de Josep M. de Sagarra
-Centre Borja Sant Cugat del Vallès
-Jue, 12/17/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
 23 Dic
 Miércoles
 Hora: 14:30
 Misa de Adviento en IQS
 Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
 Mié, 12/23/2026 - 14:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del pollet al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del Pollet a l'Església de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Missa del gall al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Misa del Gallo en la Iglesia de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+31 Dic
+Jueves
+Hora: 19:30
+Vigilia de oración de fin de año
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/31/2026 - 19:30
 + añadir a mi agenda
 Google
 Yahoo!
@@ -274,72 +166,72 @@ Página Web: Casal Loiola
 Etiquetes
 Casal Loiola
 Agenda
-15 Dic
-Martes
-Hora: 19:00
-Celebración del Perdón de Adviento
-Centre Borja Sant Cugat del Vallès
-Mar, 12/15/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-15 Dic
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 14:30
-Misa de Adviento en IQS
-Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
-Mié, 12/16/2026 - 14:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 21:00
-Penitencial de Adviento
-Casal Loiola. C/Balmes, 138. Barcelona
-Mié, 12/16/2026 - 21:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-17 Dic
-Jueves
-Hora: 19:00
-El poema de Nadal de Josep M. de Sagarra
-Centre Borja Sant Cugat del Vallès
-Jue, 12/17/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
 23 Dic
 Miércoles
 Hora: 14:30
 Misa de Adviento en IQS
 Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
 Mié, 12/23/2026 - 14:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del pollet al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del Pollet a l'Església de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Missa del gall al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Misa del Gallo en la Iglesia de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+31 Dic
+Jueves
+Hora: 19:30
+Vigilia de oración de fin de año
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/31/2026 - 19:30
 + añadir a mi agenda
 Google
 Yahoo!
@@ -347,86 +239,174 @@ Outlook.com
 Office.com
 iCal / Thunderbird / Outlook
 Más eventos de agenda
-=== ENLACE «» https://jesuites.net/es/agenda/missa-del-pollet-lesglesia-de-casp (html)
-Missa del Pollet a l'Església de Casp | Jesuites Catalunya
+=== ENLACE «» https://jesuites.net/es/agenda/misa-del-gallo-en-la-iglesia-de-casp (html)
+Misa del Gallo en la Iglesia de Casp | Jesuites Catalunya
 Buscar
 Iglesias y comunidades
 23-Nov-2026
-Missa del Pollet a l'Església de Casp
+Misa del Gallo en la Iglesia de Casp
 24 Dec
 Jueves
-Hora: 19:00
+Hora: 23:30
 Lugar: Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Organiza: Església del Sagrat Cor i Comunitat Cristiana del col·legi Jesuïtes Casp
+Organiza: Església del Sagrat Cor. Jesuïtes de Barcelona
 Etiquetes
 Església Casp
 Agenda
-15 Dic
-Martes
-Hora: 19:00
-Celebración del Perdón de Adviento
-Centre Borja Sant Cugat del Vallès
-Mar, 12/15/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-15 Dic
-Martes
-Hora: 19:30
-Celebración de la reconciliación de Adviento
-Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
-Mar, 12/15/2026 - 19:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 14:30
-Misa de Adviento en IQS
-Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
-Mié, 12/16/2026 - 14:30
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-16 Dic
-Miércoles
-Hora: 21:00
-Penitencial de Adviento
-Casal Loiola. C/Balmes, 138. Barcelona
-Mié, 12/16/2026 - 21:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
-17 Dic
-Jueves
-Hora: 19:00
-El poema de Nadal de Josep M. de Sagarra
-Centre Borja Sant Cugat del Vallès
-Jue, 12/17/2026 - 19:00
-+ añadir a mi agenda
-Google
-Yahoo!
-Outlook.com
-Office.com
-iCal / Thunderbird / Outlook
 23 Dic
 Miércoles
 Hora: 14:30
 Misa de Adviento en IQS
 Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
 Mié, 12/23/2026 - 14:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del pollet al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del Pollet a l'Església de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Missa del gall al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Misa del Gallo en la Iglesia de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+31 Dic
+Jueves
+Hora: 19:30
+Vigilia de oración de fin de año
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/31/2026 - 19:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+Más eventos de agenda
+=== ENLACE «» https://jesuites.net/es/agenda/missa-del-gall-al-casal-loiola (html)
+Missa del gall al Casal Loiola | Jesuites Catalunya
+Buscar
+Iglesias y comunidades
+18-Nov-2026
+Missa del gall al Casal Loiola
+24 Dec
+Jueves
+Hora: 23:30
+Lugar: Casal Loiola. Barcelona
+Organiza: Casal Loiola
+Página Web: Casal Loiola
+Etiquetes
+Casal Loiola
+Agenda
+23 Dic
+Miércoles
+Hora: 14:30
+Misa de Adviento en IQS
+Capella del Beat Francesc Castelló IQS (1a planta de l’Edifici Principal de IQS). Barcelona
+Mié, 12/23/2026 - 14:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del pollet al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 19:00
+Missa del Pollet a l'Església de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 19:00
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Missa del gall al Casal Loiola
+Casal Loiola. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+24 Dic
+Jueves
+Hora: 23:30
+Misa del Gallo en la Iglesia de Casp
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/24/2026 - 23:30
++ añadir a mi agenda
+Google
+Yahoo!
+Outlook.com
+Office.com
+iCal / Thunderbird / Outlook
+31 Dic
+Jueves
+Hora: 19:30
+Vigilia de oración de fin de año
+Església del Sagrat Cor (Jesuïtes de Casp). C/ Casp, 27. Barcelona
+Jue, 12/31/2026 - 19:30
 + añadir a mi agenda
 Google
 Yahoo!

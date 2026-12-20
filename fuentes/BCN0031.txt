@@ -25,26 +25,6 @@ Confesiones antes de Misa
 Puede consultar los textos propios de cada Misa en nuestra Agenda, o recibirlos por correo electrónico suscribiéndose aquí.
 Agenda
 dic
-16
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Miércoles de Témporas de Adviento
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Leer más →
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-dic
-20
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Domingo IV de Adviento
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Leer más →
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-dic
 23
 23 de diciembre de 2026
 7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
@@ -373,6 +353,26 @@ Resurrectionis Domini
 12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
 Leer más →
 28 de marzo de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+mar
+31
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Miércoles de Pascua
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Leer más →
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+abr
+4
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Dominica in albis
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Leer más →
+4 de abril de 2027
 12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
 Calendario
 ver todo →
@@ -636,7 +636,7 @@ Sermón, Meditación
 La Transfiguración
 17 de marzo de 2025
 Sermón, Meditación
-La Transfiguración de Nuestro Señor nos rec
+La Transfiguración de Nuestro Señor nos recuerda que la verdadera transformación comienza 
 === ENLACE «Saltar al contenido» https://misatradicional.es#page (html)
 Misa Tradicional Barcelona
 0
@@ -661,26 +661,6 @@ Confesiones antes de Misa
 Puede consultar los textos propios de cada Misa en nuestra Agenda, o recibirlos por correo electrónico suscribiéndose aquí.
 Agenda
 dic
-16
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Miércoles de Témporas de Adviento
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Leer más →
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-dic
-20
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Domingo IV de Adviento
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Leer más →
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-dic
 23
 23 de diciembre de 2026
 7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
@@ -1010,6 +990,26 @@ Resurrectionis Domini
 Leer más →
 28 de marzo de 2027
 12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+mar
+31
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Miércoles de Pascua
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Leer más →
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+abr
+4
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Dominica in albis
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Leer más →
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
 Calendario
 ver todo →
 Puede consultar los detalles respecto a próximos oficios en la Capilla de Laforja y eventos de interés para los fieles en nuestra Agenda.
@@ -1139,7 +1139,9 @@ Señor de la vida y de la muerte
 Sermón, Meditación
 Con los milagros de la curación de la hemorroísa y la resurrección de la hija de Jairo, se nos recuerda que Cristo tiene poder sobre la vida y la muerte, invitándonos a vivir orientados hacia la eternidad.
 Leer más →
-16 de novie
+16 de noviembre de 2025
+Sermón, Meditación
+26 de octubre d
 === ENLACE «Horarios» https://misatradicional.es/laforja/#horarios (html)
 Misa Tradicional Barcelona
 0
@@ -1164,26 +1166,6 @@ Confesiones antes de Misa
 Puede consultar los textos propios de cada Misa en nuestra Agenda, o recibirlos por correo electrónico suscribiéndose aquí.
 Agenda
 dic
-16
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Miércoles de Témporas de Adviento
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Leer más →
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-dic
-20
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Domingo IV de Adviento
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Leer más →
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-dic
 23
 23 de diciembre de 2026
 7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
@@ -1513,6 +1495,26 @@ Resurrectionis Domini
 Leer más →
 28 de marzo de 2027
 12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+mar
+31
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Miércoles de Pascua
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Leer más →
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+abr
+4
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Dominica in albis
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Leer más →
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
 Calendario
 ver todo →
 Puede consultar los detalles respecto a próximos oficios en la Capilla de Laforja y eventos de interés para los fieles en nuestra Agenda.
@@ -1642,7 +1644,9 @@ Señor de la vida y de la muerte
 Sermón, Meditación
 Con los milagros de la curación de la hemorroísa y la resurrección de la hija de Jairo, se nos recuerda que Cristo tiene poder sobre la vida y la muerte, invitándonos a vivir orientados hacia la eternidad.
 Leer más →
-16 de novie
+16 de noviembre de 2025
+Sermón, Meditación
+26 de octubre d
 === ENLACE «Santa Misa» https://misatradicional.es/santa-misa (html)
 Santa Misa — Misa Tradicional Barcelona
 0
@@ -1834,26 +1838,6 @@ Confesiones antes de Misa
 Puede consultar los textos propios de cada Misa en nuestra Agenda, o recibirlos por correo electrónico suscribiéndose aquí.
 Agenda
 dic
-16
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Miércoles de Témporas de Adviento
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-Leer más →
-16 de diciembre de 2026
-7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
-dic
-20
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Domingo IV de Adviento
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-Leer más →
-20 de diciembre de 2026
-12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
-dic
 23
 23 de diciembre de 2026
 7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
@@ -2183,6 +2167,26 @@ Resurrectionis Domini
 Leer más →
 28 de marzo de 2027
 12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+mar
+31
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Miércoles de Pascua
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+Leer más →
+31 de marzo de 2027
+7:30 p. m. – 8:30 p. m.19:30 – 20:3019:30 – 20:30
+abr
+4
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Dominica in albis
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
+Leer más →
+4 de abril de 2027
+12:30 p. m. – 1:30 p. m.12:30 – 13:3012:30 – 13:30
 Calendario
 ver todo →
 Puede consultar los detalles respecto a próximos oficios en la Capilla de Laforja y eventos de interés para los fieles en nuestra Agenda.
@@ -2312,4 +2316,6 @@ Señor de la vida y de la muerte
 Sermón, Meditación
 Con los milagros de la curación de la hemorroísa y la resurrección de la hija de Jairo, se nos recuerda que Cristo tiene poder sobre la vida y la muerte, invitándonos a vivir orientados hacia la eternidad.
 Leer más →
-16 de novie
+16 de noviembre de 2025
+Sermón, Meditación
+26 de octubre d
