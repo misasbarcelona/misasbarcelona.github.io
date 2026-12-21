@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T13:33+00:00",
+ "generado": "2026-12-21T23:49+00:00",
  "estado": "ok",
  "problemas": 0,
  "comprobaciones": [
@@ -21,7 +21,7 @@
    "area": "Horarios",
    "nombre": "Lectura semanal de las fuentes",
    "estado": "ok",
-   "detalle": "Última: 2026-12-20 (hace 1 días)",
+   "detalle": "Última: 2026-12-20 (hace 2 días)",
    "enlace": null
   },
   {
@@ -55,15 +55,6 @@
  ],
  "arreglos": [],
  "palabra": [
-  {
-   "fecha": "2026-12-20",
-   "es": "ok",
-   "fuente_es": "Vatican News",
-   "papas_es": true,
-   "ca": "ok",
-   "fuente_ca": "evangeli.net",
-   "papas_ca": false
-  },
   {
    "fecha": "2026-12-21",
    "es": "ok",
@@ -99,6 +90,15 @@
    "ca": "ok",
    "fuente_ca": "Bíblia Catalana Interconfessional",
    "papas_ca": true
+  },
+  {
+   "fecha": "2026-12-25",
+   "es": "ok",
+   "fuente_es": "Vatican News",
+   "papas_es": true,
+   "ca": "ok",
+   "fuente_ca": "Bíblia Catalana Interconfessional",
+   "papas_ca": true
   }
  ],
  "horarios": {
@@ -121,9 +121,9 @@
  "tareas": [
   {
    "accion": "contenido",
-   "fecha": "2026-12-21T07:16:03Z",
+   "fecha": "2026-12-21T16:55:03Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/50749600866"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/50851467833"
   },
   {
    "accion": "horarios",
@@ -151,9 +151,9 @@
   },
   {
    "accion": "pages build and deployment",
-   "fecha": "2026-12-21T09:56:20Z",
+   "fecha": "2026-12-21T13:35:03Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/50774809643"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/50812237241"
   }
  ],
  "web_publicada_al_dia": true
