@@ -1,5 +1,5 @@
 # https://parroquiasantramon.org/horaris/
-# 2026-12-20 · formato: html
+# 2026-12-27 · formato: html
 
 Horaris | Parròquia de Sant Ramon Nonat
 Agenda novembre
@@ -42,7 +42,5 @@ Cal parlar amb el rector en horaris de despatx parroquial.
 BODES
 Dissabtes, matí i tarda
 Propers esdeveniments
-Dimecres 9, a les 20,30h: concert gratuït de la coral Ramones.
-Divendres 18, de 17 a 18h: pessebre vivent, davant la porta del temple.
-Diumenge 20, a les 12 h: misa en honor a Ntro. Sr. de los Milagros. Colecta extraordinaria para Cáritas diocesana.
-Dilluns 21, a les 19h: celebració comunitària de la penitència.
+Horaris de Nadal
+Horarios de Navidad

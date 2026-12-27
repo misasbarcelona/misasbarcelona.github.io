@@ -1,0 +1,731 @@
+[
+ {
+  "comprobado": "2026-12-20",
+  "fuente": "F1",
+  "url": "https://www.parroquiaconcepciobcn.org/misses/",
+  "confianza": "alta",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "08:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h (no hi ha a l’agost), 19h i 20:15h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h (no hi ha a l’agost), 19h i 20:15h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h (no hi ha a l’agost), 19h i 20:15h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h (no hi ha a l’agost), 19h i 20:15h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "20:15",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h (no hi ha a l’agost), 19h i 20:15h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "08:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h, 18h i 20h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h, 18h i 20h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h, 18h i 20h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h, 18h i 20h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h, 10h, 11h, 18h i 20h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "08:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h*, 10h*, 11:30h, 13h, 18h*, 20h, 20:30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h*, 10h*, 11:30h, 13h, 18h*, 20h, 20:30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h*, 10h*, 11:30h, 13h, 18h*, 20h, 20:30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "13:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h*, 10h*, 11:30h, 13h, 18h*, 20h, 20:30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h*, 10h*, 11:30h, 13h, 18h*, 20h, 20:30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h*, 10h*, 11:30h, 13h, 18h*, 20h, 20:30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Curso",
+     "inicio": "09-01",
+     "fin": "06-30"
+    },
+    "semanas_mes": [],
+    "notas": "8h*, 10h*, 11:30h, 13h, 18h*, 20h, 20:30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "08:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Dies feiners: 8:00, 10:00, 11:00, 19:00 (de dilluns a dissabte matí).",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Dies feiners: 8:00, 10:00, 11:00, 19:00 (de dilluns a dissabte matí).",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Dies feiners: 8:00, 10:00, 11:00, 19:00 (de dilluns a dissabte matí).",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Dies feiners: 8:00, 10:00, 11:00, 19:00 (de dilluns a dissabte matí).",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Vigílies i dissabtes tarda: 18:00, 20:00*.",
+    "vespertina_dominical": true,
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Vigílies i dissabtes tarda: 18:00, 20:00*.",
+    "vespertina_dominical": true,
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "08:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 8:00, 10:00*, 11:30 (Missa Major), 13:00 (agost no), 18:00* i 20:00.",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 8:00, 10:00*, 11:30 (Missa Major), 13:00 (agost no), 18:00* i 20:00.",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 8:00, 10:00*, 11:30 (Missa Major), 13:00 (agost no), 18:00* i 20:00.",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "13:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 8:00, 10:00*, 11:30 (Missa Major), 13:00 (agost no), 18:00* i 20:00.",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "18:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 8:00, 10:00*, 11:30 (Missa Major), 13:00 (agost no), 18:00* i 20:00.",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius: 8:00, 10:00*, 11:30 (Missa Major), 13:00 (agost no), 18:00* i 20:00.",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "11:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Dies Feiners: De dilluns a divendres a les 11.30",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Dissabtes i vigílies, a les 19h",
+    "vespertina_dominical": true,
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius, a les 11h i a les 12.30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": {
+     "nombre": "Verano",
+     "inicio": "07-01",
+     "fin": "08-31"
+    },
+    "semanas_mes": [],
+    "notas": "Diumenges i festius, a les 11h i a les 12.30h",
+    "fuente": "F1",
+    "url": "https://www.parroquiaconcepciobcn.org/misses/",
+    "comprobado": "2026-12-20",
+    "confianza": "alta"
+   }
+  ]
+ }
+]

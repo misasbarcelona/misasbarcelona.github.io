@@ -1,25 +1,24 @@
-# Estado de los horarios · 2026-12-20
+# Estado de los horarios · 2026-12-27
 
-- Templos: 459; con horario: 213; sin horario: 246
+- Templos: 459; con horario: 214; sin horario: 245
 - Parroquias: 199; con horario: 191
-- Fuente del horario: Arzobispado 166, web propia 47
-- Confianza: alta 28, media 19, baja 166
+- Fuente del horario: Arzobispado 160, web propia 48, OpenStreetMap 6
+- Confianza: alta 27, media 21, baja 166
 - Ocultos por defecto («Sin horario conocido» en el Excel): 73
 
-## Datos sospechosos (3)
+## Datos sospechosos (2)
 - Basílica de la Puríssima Concepció (BCN0003): hora fuera de 06:00–23:00: adoracion 01:00
-- Església del Sagrat Cor de Jesús (Jesuites) (BCN0097): hora fuera de 06:00–23:00: misa 23:30
 - Santa Joaquima de Vedruna (BCN0274): parroquia sin ninguna misa dominical
 
 ## Arzobispado y OpenStreetMap no coinciden (manda el Arzobispado) (0)
 - Ninguno
 
-## Webs que fallan (231)
+## Webs que fallan (228)
 - Sant Ferran (BCN0212) · F3: Remote end closed connection without response
-- Associació Cultural Catòlica Cristiana  i Social Conesti (BCN0001) · OSM: Expecting value: line 1 column 1 (char 0)
 - Basílica de la Mare de Déu de la Mercè (BCN0002) · F3: Remote end closed connection without response
 - Basílica de Sant Josep Oriol (BCN0004) · F3: Remote end closed connection without response
 - Basílica de Santa Maria del Mar (BCN0005) · F3: Remote end closed connection without response
+- Basílica de Santa Maria del Pi i Sant Jaume (BCN0006) · F1: <urlopen error timed out>
 - Basílica de Santa Maria del Pi i Sant Jaume (BCN0006) · F3: Remote end closed connection without response
 - Basílica del Sagrat Cor de Jesús del Tibidabo (BCN0007) · F3: Remote end closed connection without response
 - Basílica dels Sants Just i Pastor (BCN0008) · F1: Remote end closed connection without response
@@ -34,13 +33,9 @@
 - Col·legi Mary Ward (BCN0052) · F1: <urlopen error [Errno -5] No address associated with hostname>
 - Corpus Christi (BCN0061) · F3: Remote end closed connection without response
 - Crist Redemptor (BCN0063) · F3: Remote end closed connection without response
-- Crist Rei (BCN0064) · F1: HTTP Error 429: Too Many Requests
-- Crist Rei (BCN0064) · F3: Remote end closed connection without response
 - El Bon Pastor (BCN0065) · F3: Remote end closed connection without response
 - Església de Sant Llàtzer (BCN0090) · F1: Remote end closed connection without response
 - Església Romànica del Poble Espanyol (BCN0101) · F3: Remote end closed connection without response
-- Esperit Sant (BCN0102) · F1: HTTP Error 429: Too Many Requests
-- Esperit Sant (BCN0102) · F3: Remote end closed connection without response
 - Hospital de Barcelona (BCN0109) · F1: HTTP Error 403: Forbidden
 - Hospital de la Mare de Déu de la Mercè (BCN0111) · F1: HTTP Error 522: <none>
 - Hospital Delfos (BCN0115) · F1: <urlopen error timed out>
@@ -48,6 +43,7 @@
 - Immaculada Concepció i Sant Lorenzo Ruiz (parroquia filipina) (BCN0125) · F3: Remote end closed connection without response
 - Immaculat Cor de Maria (BCN0126) · F1: <urlopen error timed out>
 - Immaculat Cor de Maria (BCN0126) · F3: Remote end closed connection without response
+- Institut del Desert de Sarrià (BCN0127) · F1: <urlopen error timed out>
 - Mare de Déu de Betlem (BCN0129) · F3: Remote end closed connection without response
 - Mare de Déu de Fàtima (BCN0130) · F3: Remote end closed connection without response
 - Mare de Déu de l'Esperança (BCN0131) · F3: Remote end closed connection without response
@@ -64,12 +60,12 @@
 - Mare de Déu del Port (BCN0142) · F3: Remote end closed connection without response
 - Mare de Déu del Roser (BCN0143) · F3: Remote end closed connection without response
 - Misioneras del Santísimo Sacramento y de María Inmaculada (BCN0149) · F1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'mariaemiliariquelme.com'. (_ssl.c:1081)>
-- Monestir de l'Adoració Perpètua (BCN0151) · F1: HTTP Error 429: Too Many Requests
 - Nou Hospital de la Santa Creu i Sant Pau (BCN0162) · F1: <urlopen error timed out>
 - Oratori de Santa Maria de Bonaigua (BCN0166) · F1: Remote end closed connection without response
 - Parròquia Castrense de Plaça (BCN0169) · F3: Remote end closed connection without response
 - Preciosíssima Sang de Nostre Senyor Jesucrist (BCN0177) · F3: Remote end closed connection without response
 - Reial Santuari de Sant Josep de la Muntanya (BCN0180) · F1: HTTP Error 404: Not Found
+- Residència Madre Caterina (Josefinas) (BCN0191) · F1: <urlopen error timed out>
 - Sagrat Cor de Jesús (Poblenou) (BCN0197) · F3: Remote end closed connection without response
 - Sant Agustí (BCN0198) · F3: Remote end closed connection without response
 - Sant Albert Magne (parroquia alemana) (BCN0199) · F3: Remote end closed connection without response
@@ -119,12 +115,15 @@
 - Sant Pere Claver (BCN0252) · F3: Remote end closed connection without response
 - Sant Pere Ermengol (BCN0254) · F3: Remote end closed connection without response
 - Sant Pere Nolasc (BCN0255) · F3: Remote end closed connection without response
+- Sant Pius X (BCN0256) · F1: <urlopen error timed out>
 - Sant Pius X (BCN0256) · F3: Remote end closed connection without response
 - Sant Rafael (BCN0257) · F3: Remote end closed connection without response
 - Sant Salvador d'Horta (BCN0260) · F3: Remote end closed connection without response
 - Sant Sebastià (BCN0261) · F3: Remote end closed connection without response
 - Sant Tomàs d'Aquino (BCN0262) · F1: <urlopen error timed out>
 - Sant Tomàs d'Aquino (BCN0262) · F3: Remote end closed connection without response
+- Sant Vicenç de Sarrià (BCN0263) · F1: HTTP Error 404: Not Found
+- Sant Vicenç de Sarrià (BCN0263) · F3: Remote end closed connection without response
 - Sant Àngel Custodi (BCN0264) · F3: Remote end closed connection without response
 - Santa Anna (BCN0266) · F3: Remote end closed connection without response
 - Santa Bernardeta - Sant Lluc (BCN0267) · F3: Remote end closed connection without response
@@ -144,14 +143,14 @@
 - Santa Tecla (BCN0282) · F3: Remote end closed connection without response
 - Santa Teresa de Jesús (BCN0283) · F3: Remote end closed connection without response
 - Santa Teresa de l'Infant Jesús (BCN0284) · F3: Remote end closed connection without response
+- Santuari de la Mare de Déu del Carme (Carmelites Descalços) (BCN0289) · F1: <urlopen error timed out>
 - Santíssim Sagrament (BCN0294) · F3: Remote end closed connection without response
 - Santíssima Trinitat (BCN0295) · F3: Remote end closed connection without response
 - Verge de Gràcia i Sant Josep (Josepets) (BCN0301) · F3: Remote end closed connection without response
 - Verge de Natzaret (BCN0303) · F3: Remote end closed connection without response
 - Sant Feliu (BCN0305) · F3: Remote end closed connection without response
 - Sant Julià (BCN0311) · F3: Remote end closed connection without response
-- Mare de Déu de la Salut (BCN0320) · F1: HTTP Error 429: Too Many Requests
-- Mare de Déu de la Salut (BCN0320) · F3: Remote end closed connection without response
+- Església de Nostra Senyora del Carme (BCN0315) · F1: <urlopen error timed out>
 - Mare de Déu de Lourdes (BCN0321) · F3: Remote end closed connection without response
 - Mare de Déu de Montserrat (BCN0322) · F3: Remote end closed connection without response
 - Mare de Déu del Roser (BCN0323) · F3: Remote end closed connection without response
@@ -159,15 +158,11 @@
 - Sant Antoni de Pàdua (BCN0327) · F3: Remote end closed connection without response
 - Sant Crist de Canyet (BCN0328) · F3: Remote end closed connection without response
 - Sant Francesc d'Assís (BCN0329) · F3: Remote end closed connection without response
-- Sant Jaume Apòstol (BCN0330) · F1: HTTP Error 429: Too Many Requests
 - Sant Jaume Apòstol (BCN0330) · F3: Remote end closed connection without response
-- Sant Josep (BCN0331) · F1: HTTP Error 429: Too Many Requests
-- Sant Josep (BCN0331) · F3: Remote end closed connection without response
 - Sant Pau (BCN0332) · F3: Remote end closed connection without response
 - Sant Roc (BCN0333) · F3: Remote end closed connection without response
 - Santa Clara (BCN0335) · F3: Remote end closed connection without response
 - Santa Maria (BCN0336) · F3: Remote end closed connection without response
-- Capella de Santa Helena d'Agell (BCN0339) · F1: HTTP Error 429: Too Many Requests
 - Sant Feliu (BCN0341) · F1: Remote end closed connection without response
 - Sant Feliu (BCN0341) · F3: Remote end closed connection without response
 - Santa Creu (BCN0344) · F1: Remote end closed connection without response
@@ -204,6 +199,7 @@
 - Santa Gemma Galgani (BCN0391) · F3: Remote end closed connection without response
 - Santa Maria de Gornal (BCN0392) · F3: Remote end closed connection without response
 - Basílica de Santa Maria (BCN0393) · F3: Remote end closed connection without response
+- Església de Santa Anna (BCN0404) · F1: <urlopen error timed out>
 - Hospital de Mataró (BCN0408) · F1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.csdm.es'. (_ssl.c:1081)>
 - Mare de Déu de l'Esperança (BCN0409) · F3: Remote end closed connection without response
 - Mare de Déu de Montserrat (BCN0410) · F3: Remote end closed connection without response
@@ -247,15 +243,15 @@
 - Sant Joan (BCN0469) · F3: Remote end closed connection without response
 - Sant Andreu (BCN0472) · F3: Remote end closed connection without response
 
-## Templos sin horario (246)
+## Templos sin horario (245)
 
-### Iglesia (95)
-- Església de Sant Sever i Sant Vicenç de Paül (BCN0092): OSM: no está en OpenStreetMap
-- Associació Cultural Catòlica Cristiana  i Social Conesti (BCN0001): OSM: error: Expecting value: line 1 column 1 (char 0)
-- Caputxins de Sarrià (BCN0032): F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap
+### Iglesia (94)
+- Església de Sant Sever i Sant Vicenç de Paül (BCN0092): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Associació Cultural Catòlica Cristiana  i Social Conesti (BCN0001): OSM: no está en OpenStreetMap
+- Caputxins de Sarrià (BCN0032): F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo
 - Casa Asil de Sant Andreu (BCN0033): OSM: no está en OpenStreetMap
-- Casa de Família (BCN0034): OSM: no está en OpenStreetMap
-- Centre Cristià dels Universitaris (CCU) (BCN0037): F1: error: <urlopen error [Errno -5] No address associated with hostname>; OSM: no está en OpenStreetMap
+- Casa de Família (BCN0034): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Centre Cristià dels Universitaris (CCU) (BCN0037): F1: error: <urlopen error [Errno -5] No address associated with hostname>; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Centre Juvenil Martí-Codolar (BCN0039): OSM: no está en OpenStreetMap
 - Centre Obert Glamparetes (BCN0040): OSM: no está en OpenStreetMap
 - Centre Passatge (BCN0041): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
@@ -268,7 +264,7 @@
 - Clínica Nuestra Señora del Pilar (BCN0048): OSM: no está en OpenStreetMap
 - Clínica Solarium (BCN0049): OSM: no está en OpenStreetMap
 - CMU Monterols (BCN0050): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Col·legi Adela de Trenquelléon (BCN0051): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Col·legi Adela de Trenquelléon (BCN0051): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Col·legi Mary Ward (BCN0052): F1: error: <urlopen error [Errno -5] No address associated with hostname>; OSM: no está en OpenStreetMap
 - Col·legi Salesià Sant Joan Bosco (Horta) (BCN0053): OSM: no está en OpenStreetMap
 - Col·legi Sant Ignasi-Sarrià (Jesuïtes) (BCN0054): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
@@ -277,36 +273,36 @@
 - Cottolengo del Padre Alegre (BCN0062): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Església Col·legi Sagrada Família-Horta (BCN0071): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
 - Església de la Casa Santa Creu (BCN0072): OSM: no está en OpenStreetMap
-- Església de la Fundació Valldejuli (BCN0073): OSM: no está en OpenStreetMap
-- Església de la Mare de Déu de la Salut (Serventes de Maria) (BCN0074): OSM: no está en OpenStreetMap
-- Església de la Mare de Déu de la Victòria (Jesuites) (BCN0075): OSM: no está en OpenStreetMap
+- Església de la Fundació Valldejuli (BCN0073): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de la Mare de Déu de la Salut (Serventes de Maria) (BCN0074): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de la Mare de Déu de la Victòria (Jesuites) (BCN0075): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Església de la Mare de Déu del Carme (Carmelitas de San José) (BCN0076): OSM: no está en OpenStreetMap
-- Església de la Mare de Déu del Roser (BCN0077): OSM: no está en OpenStreetMap
-- Església de la Mare de Déu del Roser (Dominiques) (BCN0078): F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap
+- Església de la Mare de Déu del Roser (BCN0077): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de la Mare de Déu del Roser (Dominiques) (BCN0078): F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo
 - Església de la Sagrada Família (BCN0079): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Església de la Verge de la Medalla Miraculosa (BCN0080): OSM: no está en OpenStreetMap
 - Església de les Llars Mundet (BCN0081): OSM: no está en OpenStreetMap
 - Església de Nostra Senyora de la Visitació (BCN0083): OSM: no está en OpenStreetMap
-- Església de Nostra Senyora de Pompeia (Caputxins) (BCN0084): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Església de Sant  Francesc d'Assís (BCN0085): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Església de Sant Gaietà (Padres Teatinos) (BCN0087): OSM: no está en OpenStreetMap
-- Església de Sant Jaume (BCN0088): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Església de Sant Josep i Maria Auxiliadora (Salesianos) (BCN0089): OSM: no está en OpenStreetMap
-- Església de Sant Sever (BCN0091): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
-- Església de Santa Maria de Vallvidrera (BCN0094): OSM: no está en OpenStreetMap
+- Església de Nostra Senyora de Pompeia (Caputxins) (BCN0084): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Sant  Francesc d'Assís (BCN0085): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Sant Gaietà (Padres Teatinos) (BCN0087): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Sant Jaume (BCN0088): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Sant Josep i Maria Auxiliadora (Salesianos) (BCN0089): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Sant Sever (BCN0091): F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Santa Maria de Vallvidrera (BCN0094): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Església del Barri de Can Clos (BCN0095): OSM: no está en OpenStreetMap
 - Església del Sagrat Cor (Scala Dei) (BCN0096): OSM: no está en OpenStreetMap
 - Església dels Germans Missioners de malalts pobres (BCN0098): OSM: no está en OpenStreetMap
 - Església dels Pares Camils (BCN0099): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Església dels Sagrats Cors (BCN0100): OSM: no está en OpenStreetMap
-- Franciscanas Misioneras de María (BCN0103): OSM: no está en OpenStreetMap
+- Església dels Sagrats Cors (BCN0100): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Franciscanas Misioneras de María (BCN0103): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Fraternidad de la Comunidad del Cordero (BCN0104): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Germanetes dels Pobres (BCN0105): OSM: no está en OpenStreetMap
 - Hermanas de Jesús Paciente (BCN0107): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - IESE Business School Barcelona (Campus Norte) (BCN0121): F1: no hay bloque del templo ni enlace a su horario; OSM: no está en OpenStreetMap
 - IESE Business School Barcelona (Campus Sur) (BCN0122): F1: no hay bloque del templo ni enlace a su horario; OSM: no está en OpenStreetMap
 - Iglesia del Santísimo Sacramento (Sede de ANFE) (BCN0124): OSM: no está en OpenStreetMap
-- Institut del Desert de Sarrià (BCN0127): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Institut del Desert de Sarrià (BCN0127): F1: error: <urlopen error timed out>; OSM: no está en OpenStreetMap
 - Llar Verge de Gràcia (BCN0128): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Misioneras del Santísimo Sacramento y de María Inmaculada (BCN0149): F1: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'mariaemiliariquelme.com'. (_ssl.c:1081)>; OSM: no está en OpenStreetMap
 - Pares Trinitaris (BCN0168): OSM: no está en OpenStreetMap
@@ -319,65 +315,64 @@
 - Universitat Internacional de Catalunya (Edificio Beta) (BCN0299): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Universitat Internacional de Catalunya (Edificio Gamma/Delta) (BCN0300): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - La Nostra Llar Santa Anna (BCN0309): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Església de Nostra Senyora del Carme (BCN0315): F1: robots.txt no permite leerla; OSM: no está en OpenStreetMap
-- Església de Sant Lluís de Manresà (BCN0316): OSM: no está en OpenStreetMap
+- Església de Nostra Senyora del Carme (BCN0315): F1: error: <urlopen error timed out>; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Sant Lluís de Manresà (BCN0316): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Centre Cívic Pla de l'Avellà (BCN0340): OSM: no está en OpenStreetMap
-- Església del Carme (BCN0346): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Església del Carme (BCN0346): F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Església de la Sagrada Família (BCN0349): F1: error: HTTP Error 404: Not Found; OSM: no está en OpenStreetMap
 - Església de Sant Felip Neri (BCN0350): OSM: no está en OpenStreetMap
 - Església de Santa Sílvia (Riera) (BCN0351): OSM: no está en OpenStreetMap
 - Casa Benèfica (BCN0362): OSM: no está en OpenStreetMap
-- Església de Santa Maria de Maricel (BCN0363): OSM: no está en OpenStreetMap
 - Col·legi Xaloc (BCN0373): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
 - Església de la Divina Providència de les Clarisses (BCN0399): OSM: no está en OpenStreetMap
 - Església de les Franciscanes dels Sagrats Cors (BCN0400): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Església de les Serventes de Maria (BCN0401): OSM: no está en OpenStreetMap
 - Església de Sant Joan Bosco (BCN0403): OSM: no está en OpenStreetMap
-- Església de Santa Anna (BCN0404): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Església de Santa Anna (BCN0404): F1: error: <urlopen error timed out>; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Església del Col·legi de Valldemia (Maristes) (BCN0405): OSM: no está en OpenStreetMap
 - Església del Sagrat Cor (BCN0406): OSM: no está en OpenStreetMap
 - Església dels Pares Salesians (BCN0407): OSM: no está en OpenStreetMap
 - Casal Benèfic Premianenc (BCN0427): F1: error: HTTP Error 403: Forbidden; OSM: no está en OpenStreetMap
-- Església de Sant Pere (BCN0436): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
-- Església Vella de Sant Andreu (BCN0437): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
-- Església de Santa Maria del Pla del Vent (BCN0440): OSM: no está en OpenStreetMap
+- Església de Sant Pere (BCN0436): F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església Vella de Sant Andreu (BCN0437): F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Església de Santa Maria del Pla del Vent (BCN0440): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Llar Santa Rosalía (BCN0455): F1: error: HTTP Error 404: Not Found; OSM: no está en OpenStreetMap
 - Cartoixa de Santa Maria de Montalegre (BCN0458): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Casa de Espiritualidad María Inmaculada (BCN0459): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
+- Casa de Espiritualidad María Inmaculada (BCN0459): F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Església de les Religioses Franciscanes (BCN0468): OSM: no está en OpenStreetMap
 
 ### Capilla (33)
-- Capella d'En Marcús (BCN0009): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
+- Capella d'En Marcús (BCN0009): F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella de l'Escola Pia Balmes (BCN0010): OSM: no está en OpenStreetMap
 - Capella de l'Hospitalitat de la Mare de Déu de Lourdes (BCN0013): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
 - Capella de la Fundació Balmesiana (BCN0014): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Capella de la Mare de Déu de Guadalupe (BCN0015): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Capella de la Mare de Déu de l'Esperança (BCN0016): OSM: no está en OpenStreetMap
+- Capella de la Mare de Déu de Guadalupe (BCN0015): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Capella de la Mare de Déu de l'Esperança (BCN0016): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella de la Mare de Déu del Came (Pol. Eduard Aunós) (BCN0017): OSM: no está en OpenStreetMap
-- Capella de les MM. Escolàpies (BCN0019): OSM: no está en OpenStreetMap
+- Capella de les MM. Escolàpies (BCN0019): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella de les Serventes de Maria (BCN0020): OSM: no está en OpenStreetMap
 - Capella de Maria Reina (Can Caralleu) (BCN0021): OSM: no está en OpenStreetMap
 - Capella de Nostra Senyora de la Mercè (BCN0022): OSM: no está en OpenStreetMap
 - Capella de Sant Cristòfol (BCN0023): OSM: no está en OpenStreetMap
-- Capella de Sant Josep (BCN0024): F1: error: <urlopen error [Errno 111] Connection refused>; OSM: no está en OpenStreetMap
+- Capella de Sant Josep (BCN0024): F1: error: <urlopen error [Errno 111] Connection refused>; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella de Sant Josep Oriol (BCN0025): OSM: no está en OpenStreetMap
-- Capella de Sant Lluc (BCN0026): OSM: no está en OpenStreetMap
-- Capella de Santa Llúcia (BCN0027): OSM: no está en OpenStreetMap
+- Capella de Sant Lluc (BCN0026): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Capella de Santa Llúcia (BCN0027): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella de Stella Maris (Apostolado del Mar) (BCN0028): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Capella del Polvorí (BCN0029): OSM: no está en OpenStreetMap
-- Capilla de Mercedarias Misioneras (BCN0030): OSM: no está en OpenStreetMap
+- Capilla de Mercedarias Misioneras (BCN0030): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella de Santa Maria del Cros (BCN0306): OSM: no está en OpenStreetMap
-- Capella de Sant Joan Baptista (Salut Alta) (BCN0312): OSM: no está en OpenStreetMap
-- Capella de Sant Sebastià (BCN0338): OSM: no está en OpenStreetMap
-- Capella de Santa Helena d'Agell (BCN0339): F1: error: HTTP Error 429: Too Many Requests; OSM: no está en OpenStreetMap
-- Capella de la Mare de Déu del Remei (BCN0345): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Capella de Sant Joan Baptista (Salut Alta) (BCN0312): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Capella de Sant Sebastià (BCN0338): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Capella de Santa Helena d'Agell (BCN0339): F1: robots.txt no permite leerla; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Capella de la Mare de Déu del Remei (BCN0345): F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella de Betània (BCN0348): F1: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>; OSM: no está en OpenStreetMap
 - Capella Germanes Franciscanes (BCN0372): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Capella del Cor de Maria (BCN0418): OSM: no está en OpenStreetMap
 - Capella de Santa Anna (BCN0422): OSM: no está en OpenStreetMap
 - Capella del Remei (BCN0423): OSM: no está en OpenStreetMap
 - Capella dels Germans Franciscans de la Creu Blanca (BCN0434): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Capella de la Mare de Déu del Bon Viatge (BCN0439): F1: error: <urlopen error [Errno -2] Name or service not known>; OSM: no está en OpenStreetMap
+- Capella de la Mare de Déu del Bon Viatge (BCN0439): F1: error: <urlopen error [Errno -2] Name or service not known>; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Capella del Recinte Torribera (BCN0445): OSM: no está en OpenStreetMap
 - Capella de Ca la Godó (BCN0457): OSM: no está en OpenStreetMap
 
@@ -385,13 +380,13 @@
 - Centre Fòrum - Hospital del Mar (BCN0038): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
 - Hospital Creu Roja Dos de Maig (BCN0108): OSM: no está en OpenStreetMap
 - Hospital de Barcelona (BCN0109): F1: error: HTTP Error 403: Forbidden; OSM: no está en OpenStreetMap
-- Hospital de l'Esperança (BCN0110): OSM: no está en OpenStreetMap
+- Hospital de l'Esperança (BCN0110): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Hospital de la Mare de Déu de la Mercè (BCN0111): F1: error: HTTP Error 522: <none>; OSM: no está en OpenStreetMap
 - Hospital de Sant Miquel (Fundació Albà) (BCN0113): OSM: no está en OpenStreetMap
 - Hospital del Mar (BCN0114): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
 - Hospital Delfos (BCN0115): F1: error: <urlopen error timed out>; OSM: no está en OpenStreetMap
 - Hospital Quirón (BCN0116): OSM: no está en OpenStreetMap
-- Hospital Sant Rafael (BCN0117): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Hospital Sant Rafael (BCN0117): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Hospital Universitari Sagrat Cor (BCN0118): OSM: no está en OpenStreetMap
 - Hospital Vall d'Hebron (Área de Traumatología) (BCN0119): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 - Hospital Vall d'Hebron (Área Materno Infantil) (BCN0120): OSM: no está en OpenStreetMap
@@ -402,60 +397,60 @@
 - Hospital de Sant Joan de Déu (BCN0367): OSM: no está en OpenStreetMap
 - Hospital General de L'Hospitalet (BCN0376): OSM: no está en OpenStreetMap
 - Hospital Universitari de Bellvitge (BCN0377): OSM: no está en OpenStreetMap
-- Església de Sant Jaume i de Santa Magdalena de l'Hospital (BCN0402): OSM: no está en OpenStreetMap
+- Església de Sant Jaume i de Santa Magdalena de l'Hospital (BCN0402): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Hospital de Mataró (BCN0408): F1: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.csdm.es'. (_ssl.c:1081)>; OSM: no está en OpenStreetMap
 - Hospital de Sant Joan Despí Moisès Broggi (BCN0441): OSM: no está en OpenStreetMap
 - Hospital de l'Esperit Sant (BCN0446): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Hospital de Sant Pere (BCN0466): OSM: no está en OpenStreetMap
+- Hospital de Sant Pere (BCN0466): OSM: OpenStreetMap no tiene horario de misas para este templo
 
 ### Ermita (24)
 - Ermita de la Mare de Déu de Fàtima (BCN0066): OSM: no está en OpenStreetMap
-- Ermita de la Mare de Déu de la Salut (BCN0067): OSM: no está en OpenStreetMap
+- Ermita de la Mare de Déu de la Salut (BCN0067): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Ermita de Sant Cebrià d'Horta i Santa Justina (BCN0068): OSM: no está en OpenStreetMap
-- Ermita de Santa Madrona (BCN0069): OSM: no está en OpenStreetMap
-- Ermita de Sant Miquel del Cros (BCN0307): OSM: no está en OpenStreetMap
-- Ermita de Sant Sebastià (BCN0308): OSM: no está en OpenStreetMap
-- Ermita de Sant Climent (BCN0313): OSM: no está en OpenStreetMap
-- Ermita de Sant Onofre (BCN0314): OSM: no está en OpenStreetMap
-- Ermita de Sant Cristòfol (BCN0342): OSM: no está en OpenStreetMap
-- Ermita de Sant Llop (BCN0357): OSM: no está en OpenStreetMap
-- Ermita de Bellvitge (BCN0374): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Ermita de Sant Martí de Mata (BCN0394): OSM: no está en OpenStreetMap
-- Ermita de Sant Miquel de Mata (BCN0395): OSM: no está en OpenStreetMap
-- Ermita de Sant Simó (BCN0396): OSM: no está en OpenStreetMap
+- Ermita de Santa Madrona (BCN0069): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Miquel del Cros (BCN0307): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Sebastià (BCN0308): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Climent (BCN0313): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Onofre (BCN0314): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Cristòfol (BCN0342): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Llop (BCN0357): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Bellvitge (BCN0374): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Martí de Mata (BCN0394): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Miquel de Mata (BCN0395): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Simó (BCN0396): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Ermita de Santa Maria de Cirera (BCN0397): OSM: no está en OpenStreetMap
-- Ermita de Santa Rita (Valldeix) (BCN0398): OSM: no está en OpenStreetMap
+- Ermita de Santa Rita (Valldeix) (BCN0398): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Ermita de Sant Martí (BCN0419): OSM: no está en OpenStreetMap
-- Ermita de Sant Mateu (BCN0424): OSM: no está en OpenStreetMap
-- Ermita de Sant Sebastià (BCN0435): F1: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
-- Ermita de la Mare de Déu de l'Alegria (BCN0460): OSM: no está en OpenStreetMap
-- Ermita de Sant Salvador (BCN0464): OSM: no está en OpenStreetMap
-- Ermita de Sant Sebastià (BCN0465): F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: no está en OpenStreetMap
+- Ermita de Sant Mateu (BCN0424): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Sebastià (BCN0435): F1: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de la Mare de Déu de l'Alegria (BCN0460): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Salvador (BCN0464): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Ermita de Sant Sebastià (BCN0465): F1: no se reconoce ningún horario de misa (1 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo
 - Ermita de Sant Bartomeu de Cabanyes (BCN0470): OSM: no está en OpenStreetMap
 - Ermita de Sant Pere de Clarà (BCN0471): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 
 ### Monasterio / convento (21)
-- Convent de les Darderes (BCN0057): OSM: no está en OpenStreetMap
+- Convent de les Darderes (BCN0057): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Convent de Santa Maria de Jerusalem (Clarisas) (BCN0058): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Convento de Santa Margarida la Reial (Clarisas Capuchinas) (BCN0060): OSM: no está en OpenStreetMap
 - Monestir de Jesús i María (Mínimes de Sant Francesc de Paula) (BCN0150): OSM: no está en OpenStreetMap
-- Monestir de l'Adoració Perpètua (BCN0151): F1: error: HTTP Error 429: Too Many Requests; OSM: no está en OpenStreetMap
-- Monestir de l'Encarnació (Madres Carmelitas) (BCN0152): OSM: no está en OpenStreetMap
+- Monestir de l'Adoració Perpètua (BCN0151): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Monestir de l'Encarnació (Madres Carmelitas) (BCN0152): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Monestir de la Immaculada (Carmelitas Descalzas) (BCN0153): OSM: no está en OpenStreetMap
 - Monestir de la Mare de Déu de la Divina Providència (Clarisses) (BCN0154): OSM: no está en OpenStreetMap
 - Monestir de la Visitació de Santa Maria (Saleses) (BCN0155): OSM: no está en OpenStreetMap
 - Monestir de Sant Maties (BCN0156): OSM: no está en OpenStreetMap
-- Monestir de Sant Pere de les Puel·les (Benedictinas) (BCN0157): F1: no se reconoce ningún horario de misa (10 líneas dudosas); OSM: no está en OpenStreetMap
-- Monestir de Santa Maria Magdalena (Madres Agustinas) (BCN0160): OSM: no está en OpenStreetMap
+- Monestir de Sant Pere de les Puel·les (Benedictinas) (BCN0157): F1: no se reconoce ningún horario de misa (10 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo
+- Monestir de Santa Maria Magdalena (Madres Agustinas) (BCN0160): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Monestir Romànic de Sant Miquel (Poble Espanyol) (BCN0161): OSM: no está en OpenStreetMap
-- Reial Monestir de Santa Isabel (Regnum Christi) (BCN0179): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
-- Monasterio del Oasis de Jesús Sacerdote (BCN0310): OSM: no está en OpenStreetMap
+- Reial Monestir de Santa Isabel (Regnum Christi) (BCN0179): F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Monasterio del Oasis de Jesús Sacerdote (BCN0310): OSM: OpenStreetMap no tiene horario de misas para este templo
 - Monestir de la Divina Providència (Clarisas) (BCN0324): OSM: no está en OpenStreetMap
-- Monestir de Sant Jeroni de la Murtra (BCN0325): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Monasterio de Santa María de Montsió (BCN0368): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Monestir de Sant Jeroni de la Murtra (BCN0325): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Monasterio de Santa María de Montsió (BCN0368): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Monestir de l'Assumpció de Maria Santíssima (Clarisses Caputxines) (BCN0412): OSM: no está en OpenStreetMap
 - Monestir de la Immaculada Concepció (Carmelites Descalces) (BCN0413): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Monestir de la Sagrada Família (Carmelitas Descalzas) (BCN0461): OSM: no está en OpenStreetMap
+- Monestir de la Sagrada Família (Carmelitas Descalzas) (BCN0461): OSM: OpenStreetMap no tiene horario de misas para este templo
 
 ### Capilla de residencia (21)
 - Germanetes dels Pobres (Residència d'Ancians) (BCN0106): OSM: no está en OpenStreetMap
@@ -468,9 +463,9 @@
 - Residència d'Ancians Associació Sagrada Família (BCN0188): OSM: no está en OpenStreetMap
 - Residència de Sant Josep (BCN0189): OSM: no está en OpenStreetMap
 - Residència Fort Pienc (BCN0190): OSM: no está en OpenStreetMap
-- Residència Madre Caterina (Josefinas) (BCN0191): F1: robots.txt no permite leerla; OSM: no está en OpenStreetMap
+- Residència Madre Caterina (Josefinas) (BCN0191): F1: error: <urlopen error timed out>; OSM: no está en OpenStreetMap
 - Residència Pare Batllori (BCN0192): OSM: no está en OpenStreetMap
-- Residència Reina de la Pau (Dominiques de la Presentació) (BCN0193): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
+- Residència Reina de la Pau (Dominiques de la Presentació) (BCN0193): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Residència Sacerdotal Sant Josep Oriol (BCN0194): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 - Residència Sant Ignasi de Loiola (Darderes) (BCN0195): OSM: no está en OpenStreetMap
 - Residència Germans Aymar i Puig (BCN0304): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
@@ -481,47 +476,47 @@
 - Residència Sant Cebrià (BCN0462): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
 
 ### Santuario (9)
-- Reial Santuari de Sant Josep de la Muntanya (BCN0180): F1: error: HTTP Error 404: Not Found; OSM: no está en OpenStreetMap
+- Reial Santuari de Sant Josep de la Muntanya (BCN0180): F1: error: HTTP Error 404: Not Found; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Santuari de la Mare de Déu de l'Ajuda (BCN0286): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Santuari de la Mare de Déu de la Salut (Les Planes) (BCN0288): OSM: no está en OpenStreetMap
-- Santuari de la Mare de Déu del Carme (Carmelites Descalços) (BCN0289): F1: robots.txt no permite leerla; OSM: no está en OpenStreetMap
+- Santuari de la Mare de Déu de la Salut (Les Planes) (BCN0288): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Santuari de la Mare de Déu del Carme (Carmelites Descalços) (BCN0289): F1: error: <urlopen error timed out>; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Santuari de la Mare de Déu del Sagrat Cor (BCN0290): OSM: no está en OpenStreetMap
-- Santuari de Santa Gemma (Padres Pasionistas) (BCN0292): F1: no se reconoce ningún horario de misa; OSM: no está en OpenStreetMap
-- Santuari de Maria Auxiliadora (BCN0337): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Santuari del Corredor (BCN0361): OSM: no está en OpenStreetMap
-- Santuari de la Mare de Déu de la Cisa (BCN0426): OSM: no está en OpenStreetMap
+- Santuari de Santa Gemma (Padres Pasionistas) (BCN0292): F1: no se reconoce ningún horario de misa; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Santuari de Maria Auxiliadora (BCN0337): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Santuari del Corredor (BCN0361): OSM: OpenStreetMap no tiene horario de misas para este templo
+- Santuari de la Mare de Déu de la Cisa (BCN0426): OSM: OpenStreetMap no tiene horario de misas para este templo
 
 ### Parroquia (7)
-- Església Romànica del Poble Espanyol (BCN0101): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
-- Santa Creu d'Olorda (BCN0269): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
-- Sant Andreu d'Alfar (BCN0358): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
-- Sant Pere (BCN0366): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Església Romànica del Poble Espanyol (BCN0101): F3: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Santa Creu d'Olorda (BCN0269): F3: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Sant Andreu d'Alfar (BCN0358): F3: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Sant Pere (BCN0366): F3: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
 - Sant Albert Magne (BCN0383): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 - Sant Benet (BCN0384): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 - Sant Josep (BCN0388): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 
 ### Oratorio (6)
 - Oratori de la Divina Misericòrdia (BCN0163): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Oratori de Sant Felip Neri (BCN0164): F1: no se encuentra el enlace al horario; OSM: no está en OpenStreetMap
-- Oratori de Sant Felip Neri de Gràcia (BCN0165): F1: no se reconoce ningún horario de misa (2 líneas dudosas); OSM: no está en OpenStreetMap
+- Oratori de Sant Felip Neri (BCN0164): F1: no se encuentra el enlace al horario; OSM: OpenStreetMap no tiene horario de misas para este templo
+- Oratori de Sant Felip Neri de Gràcia (BCN0165): F1: no se reconoce ningún horario de misa (2 líneas dudosas); OSM: OpenStreetMap no tiene horario de misas para este templo
 - Oratorio de la Universitat Abat Oliba CEU (BCN0167): OSM: no está en OpenStreetMap
 - Oratori de Can Vilumara (BCN0343): OSM: no está en OpenStreetMap
-- Oratori de Santa Maria d'Ocata (BCN0365): OSM: no está en OpenStreetMap
+- Oratori de Santa Maria d'Ocata (BCN0365): OSM: OpenStreetMap no tiene horario de misas para este templo
 
 ### Capilla de colegio (2)
 - Escola Sant Vicenç de Paül (BCN0070): OSM: no está en OpenStreetMap
 - Església de Sant Antoni Abat (Escolapios) (BCN0086): OSM: no está en OpenStreetMap
 
 ### Basílica (1)
-- Basílica del Sagrat Cor de Jesús del Tibidabo (BCN0007): F1: no se reconoce ningún horario de misa (25 líneas dudosas); F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Basílica del Sagrat Cor de Jesús del Tibidabo (BCN0007): F1: no se reconoce ningún horario de misa (27 líneas dudosas); F3: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
 
 ### Capilla de hospital (parroquia) (1)
 - Capella de l'Hospital Universitari Vall d'Hebron (BCN0012): F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
 
 ### Catedral (1)
-- Catedral Basílica de Barcelona (BCN0036): F1: no se reconoce ningún horario de misa (6 líneas dudosas); F3: error: Remote end closed connection without response; OSM: no está en OpenStreetMap
+- Catedral Basílica de Barcelona (BCN0036): F1: no se reconoce ningún horario de misa (6 líneas dudosas); F3: error: Remote end closed connection without response; OSM: OpenStreetMap no tiene horario de misas para este templo
 
-## Con horario (213)
+## Con horario (214)
 - Basílica de la Puríssima Concepció (BCN0003): 37 celebraciones · web propia · confianza media
 - Sant Ferran (BCN0212): 3 celebraciones · Arzobispado · confianza baja
 - Sant Francesc d'Assís (BCN0213): 8 celebraciones · web propia · confianza media
@@ -529,7 +524,7 @@
 - Basílica de la Mare de Déu de la Mercè (BCN0002): 7 celebraciones · Arzobispado · confianza baja
 - Basílica de Sant Josep Oriol (BCN0004): 5 celebraciones · Arzobispado · confianza baja
 - Basílica de Santa Maria del Mar (BCN0005): 3 celebraciones · Arzobispado · confianza baja
-- Basílica de Santa Maria del Pi i Sant Jaume (BCN0006): 7 celebraciones · Arzobispado · confianza baja
+- Basílica de Santa Maria del Pi i Sant Jaume (BCN0006): 3 celebraciones · OpenStreetMap · confianza baja
 - Basílica dels Sants Just i Pastor (BCN0008): 2 celebraciones · Arzobispado · confianza baja
 - Capella de l'Hospital Clínic (BCN0011): 3 celebraciones · Arzobispado · confianza baja
 - Capella de la Mare de Déu dels Àngels (BCN0018): 7 celebraciones · web propia · confianza alta
@@ -542,7 +537,7 @@
 - El Bon Pastor (BCN0065): 3 celebraciones · Arzobispado · confianza baja
 - Església de Sant Llàtzer (BCN0090): 3 celebraciones · web propia · confianza alta
 - Església de Santa Maria de Montalegre (BCN0093): 12 celebraciones · web propia · confianza media
-- Església del Sagrat Cor de Jesús (Jesuites) (BCN0097): 7 celebraciones · web propia · confianza alta
+- Església del Sagrat Cor de Jesús (Jesuites) (BCN0097): 5 celebraciones · web propia · confianza alta
 - Esperit Sant (BCN0102): 10 celebraciones · web propia · confianza media
 - Iglesia del Perpetuo Socorro (Redentoristas) (BCN0123): 16 celebraciones · web propia · confianza alta
 - Immaculada Concepció i Sant Lorenzo Ruiz (parroquia filipina) (BCN0125): 5 celebraciones · Arzobispado · confianza baja
@@ -566,13 +561,13 @@
 - Mare de Déu dels Àngels (BCN0145): 7 celebraciones · web propia · confianza alta
 - Maria Auxiliadora (Sarrià, Santuari) (BCN0146): 2 celebraciones · web propia · confianza media
 - Maria Mitjancera de totes les Gràcies (BCN0147): 23 celebraciones · web propia · confianza alta
-- Maria Reina (BCN0148): 22 celebraciones · web propia · confianza media
+- Maria Reina (BCN0148): 15 celebraciones · web propia · confianza media
 - Monestir de Santa Maria de Valldonzella (Madres Cistercienses) (BCN0159): 1 celebraciones · web propia · confianza media
 - Oratori de Santa Maria de Bonaigua (BCN0166): 25 celebraciones · web propia · confianza alta
 - Parròquia Castrense de Plaça (BCN0169): 1 celebraciones · Arzobispado · confianza baja
 - Preciosíssima Sang de Nostre Senyor Jesucrist (BCN0177): 4 celebraciones · Arzobispado · confianza baja
 - Sagrada Família (parroquia, cripta) (BCN0196): 14 celebraciones · web propia · confianza alta
-- Sagrat Cor de Jesús (Poblenou) (BCN0197): 1 celebraciones · Arzobispado · confianza baja
+- Sagrat Cor de Jesús (Poblenou) (BCN0197): 4 celebraciones · OpenStreetMap · confianza baja
 - Sant Agustí (BCN0198): 17 celebraciones · Arzobispado · confianza baja
 - Sant Albert Magne (parroquia alemana) (BCN0199): 1 celebraciones · Arzobispado · confianza baja
 - Sant Ambrós (BCN0200): 9 celebraciones · Arzobispado · confianza baja
@@ -587,8 +582,8 @@
 - Sant Domènec de Guzmán (BCN0209): 4 celebraciones · Arzobispado · confianza baja
 - Sant Esteve (BCN0210): 4 celebraciones · Arzobispado · confianza baja
 - Sant Eugeni I, Papa (BCN0211): 6 celebraciones · Arzobispado · confianza baja
-- Sant Francesc de Pàola (BCN0214): 15 celebraciones · web propia · confianza media
-- Sant Francesc de Sales (les Saleses) (BCN0215): 33 celebraciones · web propia · confianza alta
+- Sant Francesc de Pàola (BCN0214): 16 celebraciones · web propia · confianza media
+- Sant Francesc de Sales (les Saleses) (BCN0215): 33 celebraciones · web propia · confianza media
 - Sant Francesc Xavier (BCN0216): 5 celebraciones · Arzobispado · confianza baja
 - Sant Fèlix (BCN0217): 7 celebraciones · web propia · confianza alta
 - Sant Genís dels Agudells (BCN0218): 1 celebraciones · Arzobispado · confianza baja
@@ -612,7 +607,7 @@
 - Sant Marc (BCN0237): 1 celebraciones · Arzobispado · confianza baja
 - Sant Marcel (BCN0238): 4 celebraciones · Arzobispado · confianza baja
 - Sant Martí de Provençals (BCN0239): 3 celebraciones · Arzobispado · confianza baja
-- Sant Martí del Clot (BCN0240): 6 celebraciones · Arzobispado · confianza baja
+- Sant Martí del Clot (BCN0240): 3 celebraciones · OpenStreetMap · confianza baja
 - Sant Mateu (BCN0241): 7 celebraciones · Arzobispado · confianza baja
 - Sant Medir (BCN0242): 3 celebraciones · Arzobispado · confianza baja
 - Sant Miquel del Port (BCN0243): 10 celebraciones · Arzobispado · confianza baja
@@ -631,7 +626,7 @@
 - Sant Pius X (BCN0256): 9 celebraciones · Arzobispado · confianza baja
 - Sant Rafael (BCN0257): 6 celebraciones · Arzobispado · confianza baja
 - Sant Ramon de Penyafort (BCN0258): 11 celebraciones · web propia · confianza alta
-- Sant Ramon Nonat (BCN0259): 9 celebraciones · web propia · confianza alta
+- Sant Ramon Nonat (BCN0259): 7 celebraciones · web propia · confianza alta
 - Sant Salvador d'Horta (BCN0260): 1 celebraciones · Arzobispado · confianza baja
 - Sant Sebastià (BCN0261): 2 celebraciones · Arzobispado · confianza baja
 - Sant Tomàs d'Aquino (BCN0262): 5 celebraciones · Arzobispado · confianza baja
@@ -655,7 +650,7 @@
 - Santa Maria Magdalena (BCN0281): 2 celebraciones · Arzobispado · confianza baja
 - Santa Tecla (BCN0282): 6 celebraciones · Arzobispado · confianza baja
 - Santa Teresa de Jesús (BCN0283): 4 celebraciones · Arzobispado · confianza baja
-- Santa Teresa de l'Infant Jesús (BCN0284): 7 celebraciones · Arzobispado · confianza baja
+- Santa Teresa de l'Infant Jesús (BCN0284): 6 celebraciones · OpenStreetMap · confianza baja
 - Sants Gervasi i Protasi (Mare de Déu de la Bonanova) (BCN0285): 8 celebraciones · web propia · confianza alta
 - Santuari de la Mare de Déu de la Salut (Les Planes) (BCN0287): 1 celebraciones · web propia · confianza media
 - Santuari de Santa Eulàlia de Vilapicina (BCN0291): 1 celebraciones · web propia · confianza alta
@@ -675,7 +670,7 @@
 - Sant Crist de Canyet (BCN0328): 1 celebraciones · Arzobispado · confianza baja
 - Sant Francesc d'Assís (BCN0329): 3 celebraciones · Arzobispado · confianza baja
 - Sant Jaume Apòstol (BCN0330): 3 celebraciones · Arzobispado · confianza baja
-- Sant Josep (BCN0331): 7 celebraciones · Arzobispado · confianza baja
+- Sant Josep (BCN0331): 44 celebraciones · web propia · confianza media
 - Sant Pau (BCN0332): 4 celebraciones · Arzobispado · confianza baja
 - Sant Roc (BCN0333): 1 celebraciones · Arzobispado · confianza baja
 - Sant Sebastià (BCN0334): 8 celebraciones · web propia · confianza media
@@ -691,7 +686,8 @@
 - Verge del Pilar (BCN0356): 2 celebraciones · Arzobispado · confianza baja
 - Sant Esteve de Canyamars (BCN0359): 1 celebraciones · Arzobispado · confianza baja
 - Sant Iscle i Santa Victòria (BCN0360): 3 celebraciones · Arzobispado · confianza baja
-- Mare de Déu del Pilar (BCN0364): 10 celebraciones · Arzobispado · confianza baja
+- Església de Santa Maria de Maricel (BCN0363): 3 celebraciones · OpenStreetMap · confianza baja
+- Mare de Déu del Pilar (BCN0364): 1 celebraciones · OpenStreetMap · confianza baja
 - Sant Antoni de Pàdua (BCN0371): 1 celebraciones · Arzobispado · confianza baja
 - Immaculada Concepció (BCN0378): 1 celebraciones · Arzobispado · confianza baja
 - Mare de Déu de Bellvitge (BCN0379): 2 celebraciones · Arzobispado · confianza baja

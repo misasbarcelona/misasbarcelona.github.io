@@ -1,0 +1,139 @@
+[
+ {
+  "comprobado": "2026-12-14",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "07:30",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "De dilluns a divendres (laborables) a les 7:30 en castellà",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "De dilluns a dissabte a les 10 en català",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "De dilluns a dissabte a les 20 en català",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "18:30",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Dissabtes a les 18:30 en castellà (amb llengua de signes per a sords)",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Diumenges i festius a les 11 en castellà, a les 12 i 20 en català",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Diumenges i festius a les 11 en castellà, a les 12 i 20 en català",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": "ca",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Diumenges i festius a les 11 en castellà, a les 12 i 20 en català",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/santa-teresa-de-linfant-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   }
+  ]
+ }
+]

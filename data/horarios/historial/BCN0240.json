@@ -1,0 +1,109 @@
+[
+ {
+  "comprobado": "2026-12-14",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/sant-marti-del-clot/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Martes a Viernes: 19:00",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-marti-del-clot/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Sabado: 19:00",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-marti-del-clot/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingo: 10:00, 11:00 (Castellano), 12:30 y 20:00",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-marti-del-clot/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": "es",
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingo: 10:00, 11:00 (Castellano), 12:30 y 20:00",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-marti-del-clot/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "12:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingo: 10:00, 11:00 (Castellano), 12:30 y 20:00",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-marti-del-clot/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingo: 10:00, 11:00 (Castellano), 12:30 y 20:00",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sant-marti-del-clot/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   }
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "comprobado": "2026-12-14",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/sagrat-cor-de-jesus/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "Domingos: 11:00h.",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/sagrat-cor-de-jesus/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   }
+  ]
+ }
+]

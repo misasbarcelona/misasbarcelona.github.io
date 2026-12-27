@@ -1,5 +1,5 @@
 # https://tibidabo.salesianos.edu/schedules/
-# 2026-12-20 · formato: html
+# 2026-12-27 · formato: html
 
 Crypt (Lower Church): January, February, March, October, November, December from 9:00 AM to 8:00 PM. April, May, September from 9:00 AM to 9:00 PM. June, July, August from 9:00 AM to 9:30 PM
 Blessed Sacrament Chapel: 9:00 AM to 1:00 PM and 4:00 PM to 8:00 PM
@@ -33,6 +33,10 @@ SUNDAYS and HOLIDAYS
 11:00 AM Spanish
 12:00 PM Catalan
 6:00 PM Spanish
+THURSDAY, DECEMBER 24
+6:00 PM · Christmas Eve Mass
+THURSDAY, DECEMBER 31
+6:00 PM · Vigil Mass of Mary, Mother of God
 Lauds
 Mondays to Saturdays: 7:15 AM (in the Blessed Sacrament Chapel)
 Vespers, Blessing, and Rosary

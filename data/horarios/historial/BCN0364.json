@@ -154,5 +154,197 @@
     "confianza": "baja"
    }
   ]
+ },
+ {
+  "comprobado": "2026-12-14",
+  "fuente": "F3",
+  "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+  "confianza": "baja",
+  "celebraciones": [
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "10:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "10h. Casa Benéfica",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "11:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "11h. Parroquia Virgen del Pilar",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "12:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "12h. Parroquia de San Pedro",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "13:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "13h. Santa María de Maricel (castellano)",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "domingo",
+     "festivo_precepto"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "19h. Parroquia de San Pedro (castellano)",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "19:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "19h. Parroquia de San Pedro",
+    "vespertina_dominical": true,
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "sabado",
+     "vispera_festivo"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20h. Santa María de Ocata",
+    "vespertina_dominical": true,
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "08:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "8 y 19'30h. Parroquia de San Pedro",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "19:30",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "8 y 19'30h. Parroquia de San Pedro",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   },
+   {
+    "tipo": "misa",
+    "dias": [
+     "lunes",
+     "martes",
+     "miercoles",
+     "jueves",
+     "viernes",
+     "sabado"
+    ],
+    "inicio": "20:00",
+    "fin": null,
+    "idioma": null,
+    "temporada": null,
+    "semanas_mes": [],
+    "notas": "20h. Iglesia de Santa María de Maricel",
+    "fuente": "F3",
+    "url": "https://esglesia.barcelona/es/parroquies/mare-de-deu-del-pilar-2/",
+    "comprobado": "2026-12-14",
+    "confianza": "baja"
+   }
+  ]
  }
 ]
