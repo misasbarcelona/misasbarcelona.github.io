@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T21:05+00:00",
+ "generado": "2026-12-27T12:07+00:00",
  "estado": "ok",
  "problemas": 0,
  "comprobaciones": [
@@ -21,7 +21,7 @@
    "area": "Horarios",
    "nombre": "Lectura semanal de las fuentes",
    "estado": "ok",
-   "detalle": "Última: 2026-12-20 (hace 6 días)",
+   "detalle": "Última: 2026-12-20 (hace 7 días)",
    "enlace": null
   },
   {
@@ -55,15 +55,6 @@
  ],
  "arreglos": [],
  "palabra": [
-  {
-   "fecha": "2026-12-25",
-   "es": "ok",
-   "fuente_es": "Vatican News",
-   "papas_es": true,
-   "ca": "ok",
-   "fuente_ca": "Bíblia Catalana Interconfessional",
-   "papas_ca": true
-  },
   {
    "fecha": "2026-12-26",
    "es": "ok",
@@ -99,6 +90,15 @@
    "ca": "ok",
    "fuente_ca": "Bíblia Catalana Interconfessional",
    "papas_ca": true
+  },
+  {
+   "fecha": "2026-12-30",
+   "es": "ok",
+   "fuente_es": "Vatican News",
+   "papas_es": true,
+   "ca": "ok",
+   "fuente_ca": "Bíblia Catalana Interconfessional",
+   "papas_ca": true
   }
  ],
  "horarios": {
@@ -121,9 +121,9 @@
  "tareas": [
   {
    "accion": "contenido",
-   "fecha": "2026-12-26T14:14:28Z",
+   "fecha": "2026-12-27T07:12:33Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/51959587846"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/52073432846"
   },
   {
    "accion": "horarios",
@@ -139,9 +139,9 @@
   },
   {
    "accion": "estadisticas",
-   "fecha": "2026-12-26T09:16:19Z",
+   "fecha": "2026-12-27T09:40:47Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/51926928521"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/52089519067"
   },
   {
    "accion": "comprobar",
@@ -151,9 +151,9 @@
   },
   {
    "accion": "pages build and deployment",
-   "fecha": "2026-12-26T11:57:20Z",
+   "fecha": "2026-12-27T09:41:21Z",
    "resultado": "success",
-   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/51944230942"
+   "enlace": "https://github.com/misasbarcelona/misasbarcelona.github.io/actions/runs/52089545248"
   }
  ],
  "web_publicada_al_dia": true
