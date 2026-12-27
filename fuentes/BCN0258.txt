@@ -59,7 +59,7 @@ Total Amount USD |
 0
 |
 Your ticket for
-20 diciembre, 2026
+27 diciembre, 2026
 Book
 Starts
 === ENLACE «Horarios» https://www.santramondepenyafort.cat/es/horarios-de-misa/# (html)
@@ -120,7 +120,7 @@ Total Amount USD |
 0
 |
 Your ticket for
-20 diciembre, 2026
+27 diciembre, 2026
 Book
 Starts
 === ENLACE «Horarios de Confesiones» https://www.santramondepenyafort.cat/es/horario-de-confesiones-2/ (html)
@@ -210,7 +210,7 @@ Total Amount USD |
 0
 |
 Your ticket for
-20 diciembre, 2026
+27 diciembre, 2026
 Book
 Starts
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/sant-ramon-de-penyafort/: error: Remote end closed connection without response

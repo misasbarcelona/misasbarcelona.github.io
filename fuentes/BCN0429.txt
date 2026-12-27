@@ -1,5 +1,5 @@
 ### BCN0429 · Santa Maria · Carrer de Lourdes, 21 · Premià de Mar
 ### web: https://www.parroquiespremia.cat
 ### f3: https://esglesia.barcelona/es/parroquies/santa-maria-4/
-=== WEB https://www.parroquiespremia.cat: robots.txt no permite leerla
+=== WEB https://www.parroquiespremia.cat: error: <urlopen error timed out>
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/santa-maria-4/: error: Remote end closed connection without response

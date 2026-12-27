@@ -1,5 +1,5 @@
 ### BCN0425 · Sant Pere · C/ Pujada de l'Església 20 · Premià de Dalt
 ### web: https://www.parroquiespremia.cat
 ### f3: https://esglesia.barcelona/es/parroquies/sant-pere-2/
-=== WEB https://www.parroquiespremia.cat: robots.txt no permite leerla
+=== WEB https://www.parroquiespremia.cat: error: <urlopen error timed out>
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/sant-pere-2/: error: Remote end closed connection without response

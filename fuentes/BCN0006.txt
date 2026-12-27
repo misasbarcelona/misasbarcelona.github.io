@@ -1,5 +1,5 @@
 ### BCN0006 · Basílica de Santa Maria del Pi i Sant Jaume · Pl. Pi 7 · Barcelona
 ### web: https://basilicadelpi.cat/es/presentacion
 ### f3: https://esglesia.barcelona/es/parroquies/santa-maria-del-pi-basilica/
-=== WEB https://basilicadelpi.cat/es/presentacion: robots.txt no permite leerla
+=== WEB https://basilicadelpi.cat/es/presentacion: error: <urlopen error timed out>
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/santa-maria-del-pi-basilica/: error: Remote end closed connection without response

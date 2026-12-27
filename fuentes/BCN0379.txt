@@ -1,7 +1,7 @@
 ### BCN0379 · Mare de Déu de Bellvitge · C/ Ermita 65-67 · L'Hospitalet de Llobregat
 ### web: https://sites.google.com/site/parroquiesbellvitgegornal/mare-de-deu-de-bellvitge
 ### f3: https://esglesia.barcelona/es/parroquies/mare-de-deu-de-bellvitge/
-=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/mare-de-deu-de-bellvitge&followup=https://sites.google.com/site/parroquiesbellvitgegornal/mare-de-deu-de-bellvitge&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S689339917:1797804145380866 (html)
+=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/mare-de-deu-de-bellvitge&followup=https://sites.google.com/site/parroquiesbellvitgegornal/mare-de-deu-de-bellvitge&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S68308834:1798412102035516 (html)
 Google Drive: inici de sessió
 Inicia la sessió
 Ves a Google Drive

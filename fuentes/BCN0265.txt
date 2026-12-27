@@ -132,6 +132,137 @@ Horario de misas
 Petición de oraciones
 Evangelio del Día
 Santo del día
+=== ENLACE «Horario de misas» https://www.santaagnes.com/EsglesiaCatolica.php?pg=Horari+de+Misses&lg=sp (html)
+Horari de Misses
+bienvenidos a casa
+benvinguts a casa
+Horario de Misas
+setembre / juliol
+Septiembre / Julio
+FEINERS
+LABORABLES
+|
+Hora |
+llengua
+lengua |
+DE DILLUNS A DIVENDRES
+DE LUNES A VIERNES |
+9:00 |
+CAT |
+13:00 |
+CAST |
+20:00 |
+CAT/CAST |
+DISSABTE
+SÁBADO |
+9:00 |
+CAT |
+FESTIUS
+FESTIVOS
+|
+Hora |
+llengua
+lengua |
+MISSES DE VIGÍLIA
+MISAS DE VIGILIA |
+20:00 |
+CAT |
+DIUMENGES
+DOMINGOS
+|
+10:00 |
+CAST |
+11:30 |
+CAST |
+13:00 |
+CAT |
+19:00 |
+CAT/CAST
+(Missa de les famílies)
+(Misa de las familias) |
+20:00 |
+CAT |
+21:00 |
+CAST |
+Confessions
+Confesiones
+Diumenges 1/4 d'hora abans de les misses
+De dilluns a divendres de les 19:00h. a les 19:45h.
+Domingos 1/4 de hora antes de las misas
+De lunes a viernes de las 19:00h a las 19:45h
+Agosto
+Agosto
+FEINERS
+LABORABLES
+|
+Hora |
+llengua
+lengua |
+DE DILLUNS A DIVENDRES
+DE LUNES A VIERNES |
+9:00 |
+CAT |
+20:00 |
+CAST |
+DISSABTE
+SÁBADO |
+9:00 |
+CAT |
+20:00 |
+CAT |
+FESTIUS
+FESTIVOS
+|
+Hora |
+llengua
+lengua |
+DIUMENGES
+DOMINGOS |
+12:00 |
+CAST |
+20:00 |
+CAST/CAT |
+Confessions
+Confesiones
+1/4 d'hora abans de les misses
+1/4 de hora antes de las misas
+Agost
+Agosto
+FEINERS
+LABORABLES
+|
+Hora |
+llengua
+lengua |
+DE DILLUNS A DIVENDRES
+DE LUNES A VIERNES |
+20:00 |
+CAT/CAST |
+DISSABTE
+SÁBADO |
+20:00 |
+CAT |
+FESTIUS
+FESTIVOS
+|
+Hora |
+llengua
+lengua |
+DIUMENGES
+DOMINGOS |
+12:00 |
+CAST |
+20:00 |
+CAT |
+Confessions
+Confesiones
+1/4 d'hora abans de les misses
+1/4 de hora antes de las misas
+Misas y Oraciones
+Horario de misas
+Petición de oraciones
+Evangelio del Día
+Santo del día
 === ENLACE «» https://www.santaagnes.com/EsglesiaCatolica.php?pg=Horari de Misses&lg=CA (error: URL can't contain control characters. '/EsglesiaCatolica.php?pg=Horari de Misses&lg=CA' (found at least ' '))
 
 === ENLACE «» https://www.santaagnes.com/EsglesiaCatolica.php?pg=Horari de Misses&lg=SP (error: URL can't contain control characters. '/EsglesiaCatolica.php?pg=Horari de Misses&lg=SP' (found at least ' '))

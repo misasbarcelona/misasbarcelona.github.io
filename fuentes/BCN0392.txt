@@ -1,7 +1,7 @@
 ### BCN0392 · Santa Maria de Gornal · Av. Carmen Amaya 31-33 · L'Hospitalet de Llobregat
 ### web: https://sites.google.com/site/parroquiesbellvitgegornal/santa-maria-del-gornal
 ### f3: https://esglesia.barcelona/es/parroquies/santa-maria-de-gornal/
-=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/santa-maria-del-gornal&followup=https://sites.google.com/site/parroquiesbellvitgegornal/santa-maria-del-gornal&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-955850398:1797804170016072 (html)
+=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/santa-maria-del-gornal&followup=https://sites.google.com/site/parroquiesbellvitgegornal/santa-maria-del-gornal&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S876286727:1798412128412408 (html)
 Google Drive: inici de sessió
 Inicia la sessió
 Ves a Google Drive

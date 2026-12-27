@@ -1,5 +1,5 @@
 ### BCN0231 · Sant Josep de Calassanç · C/ Sant Quintí 19 · Barcelona
 ### web: https://www.pqstcalas.cat/
 ### f3: https://esglesia.barcelona/es/parroquies/sant-josep-de-calassanc/
-=== WEB https://www.pqstcalas.cat/: robots.txt no permite leerla
+=== WEB https://www.pqstcalas.cat/: error: <urlopen error timed out>
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/sant-josep-de-calassanc/: error: Remote end closed connection without response

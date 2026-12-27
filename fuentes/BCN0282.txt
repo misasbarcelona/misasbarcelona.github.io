@@ -1,5 +1,5 @@
 ### BCN0282 · Santa Tecla · Av. Madrid 107-115 · Barcelona
 ### web: https://santateclabcn.blogspot.com/
 ### f3: https://esglesia.barcelona/es/parroquies/santa-tecla/
-=== WEB https://santateclabcn.blogspot.com/: error: HTTP Error 429: Too Many Requests
+=== WEB https://santateclabcn.blogspot.com/: error: HTTP Error 404: Not Found
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/santa-tecla/: error: Remote end closed connection without response

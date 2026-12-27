@@ -1,5 +1,5 @@
 ### BCN0256 · Sant Pius X · C/ Cardenal Tedeschini, 52 · Barcelona
 ### web: https://www.santpiusx.net
 ### f3: https://esglesia.barcelona/es/parroquies/sant-pius-x/
-=== WEB https://www.santpiusx.net: robots.txt no permite leerla
+=== WEB https://www.santpiusx.net: error: <urlopen error timed out>
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/sant-pius-x/: error: Remote end closed connection without response

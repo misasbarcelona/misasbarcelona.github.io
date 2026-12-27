@@ -1,7 +1,7 @@
 ### BCN0387 · Sant Joan Evangelista · Av. Europa 30 · L'Hospitalet de Llobregat
 ### web: https://sites.google.com/site/parroquiesbellvitgegornal/sant-joan-evangelista
 ### f3: https://esglesia.barcelona/es/parroquies/sant-joan-evangelista/
-=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/sant-joan-evangelista&followup=https://sites.google.com/site/parroquiesbellvitgegornal/sant-joan-evangelista&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2077619638:1797804155935906 (html)
+=== WEB https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/parroquiesbellvitgegornal/sant-joan-evangelista&followup=https://sites.google.com/site/parroquiesbellvitgegornal/sant-joan-evangelista&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-452701864:1798412112406491 (html)
 Google Drive: inici de sessió
 Inicia la sessió
 Ves a Google Drive

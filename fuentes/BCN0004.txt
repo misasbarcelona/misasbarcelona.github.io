@@ -1,5 +1,5 @@
 ### BCN0004 · Basílica de Sant Josep Oriol · C/ Diputació 141-149 (oficinas: Villarroel 83) · Barcelona
 ### web: https://santjoseporiol.org/index.php?Itemid=31&id=12&option=content&task=blogcategory
 ### f3: https://esglesia.barcelona/es/parroquies/sant-josep-oriol-basilica/
-=== WEB https://santjoseporiol.org/index.php?Itemid=31&id=12&option=content&task=blogcategory: error: <urlopen error [Errno 101] Network is unreachable>
+=== WEB https://santjoseporiol.org/index.php?Itemid=31&id=12&option=content&task=blogcategory: error: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)>
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/sant-josep-oriol-basilica/: error: Remote end closed connection without response

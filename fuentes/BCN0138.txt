@@ -1,5 +1,16 @@
 ### BCN0138 · Mare de Déu de Núria · C/ Bon Pastor 7-9 · Barcelona
 ### web: https://parroquiamdnuriabcn.blogspot.com
 ### f3: https://esglesia.barcelona/es/parroquies/mare-de-deu-de-nuria/
-=== WEB https://parroquiamdnuriabcn.blogspot.com: error: HTTP Error 429: Too Many Requests
+=== WEB https://parroquiamdnuriabcn.blogspot.com (html)
+Parròquia de la Mare de Déu de Núria - Barcelona
+NOVA PÀGINA WEB
+Visiteu la nova pàgina web de la parròquia. Aquest blog ja no es renovarà.
+No hi ha entrades.
+No hi ha entrades.
+Inici
+Subscriure's a:
+Missatges (Atom)
+Total de visualitzacions de pàgina:
+=== ENLACE «Missatges (Atom)» https://parroquiamdnuriabcn.blogspot.com/feeds/posts/default (html)
+tag:blogger.com,1999:blog-90481832568958836682024-11-01T11:36:11.174+01:00Parròquia de la Mare de Déu de Núria - BarcelonaParròquia Mare de Déu de Núriahttp://www.blogger.com/profile/00125255271431107024noreply@blogger.comBlogger0125
 === ARZOBISPADO https://esglesia.barcelona/es/parroquies/mare-de-deu-de-nuria/: error: Remote end closed connection without response
