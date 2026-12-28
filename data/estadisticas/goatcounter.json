@@ -1,19 +1,15 @@
 {
- "generado": "2026-12-27T09:40+00:00",
+ "generado": "2026-12-28T10:39+00:00",
  "sitio": "misasbarcelona",
  "periodo_dias": [
-  "2026-10-04",
-  "2026-12-27"
+  "2026-10-05",
+  "2026-12-28"
  ],
  "periodo_listas": [
-  "2026-11-29",
-  "2026-12-27"
+  "2026-11-30",
+  "2026-12-28"
  ],
  "por_dia": [
-  {
-   "dia": "2026-10-04",
-   "visitas": 0
-  },
   {
    "dia": "2026-10-05",
    "visitas": 0
@@ -348,23 +344,32 @@
   },
   {
    "dia": "2026-12-27",
+   "visitas": 5
+  },
+  {
+   "dia": "2026-12-28",
    "visitas": 0
   }
  ],
- "total_12_semanas": 117,
+ "total_12_semanas": 122,
  "aviso_total": "HTTP Error 404: Not Found",
  "paginas": [
   {
    "ruta": "/",
    "titulo": "Misas Barcelona",
-   "visitas": 100
+   "visitas": 103
   }
  ],
- "eventos": [],
+ "eventos": [
+  {
+   "evento": "avisar-error",
+   "clics": 1
+  }
+ ],
  "origen": [
   {
    "nombre": "(desconocido)",
-   "visitas": 99
+   "visitas": 103
   },
   {
    "nombre": "duckduckgo.com",
@@ -374,21 +379,21 @@
  "navegadores": [
   {
    "nombre": "Safari",
-   "visitas": 84
+   "visitas": 87
   },
   {
    "nombre": "Chrome",
-   "visitas": 16
+   "visitas": 18
   }
  ],
  "sistemas": [
   {
    "nombre": "iOS",
-   "visitas": 79
+   "visitas": 82
   },
   {
    "nombre": "Android",
-   "visitas": 10
+   "visitas": 12
   },
   {
    "nombre": "macOS",
@@ -406,7 +411,7 @@
  "pantallas": [
   {
    "nombre": "phone",
-   "visitas": 89
+   "visitas": 94
   },
   {
    "nombre": "tablet",
@@ -424,7 +429,7 @@
  "zonas": [
   {
    "nombre": "Spain",
-   "visitas": 94
+   "visitas": 99
   },
   {
    "nombre": "France",
@@ -446,7 +451,7 @@
  "idiomas": [
   {
    "nombre": "(unknown)",
-   "visitas": 100
+   "visitas": 105
   }
  ]
 }
