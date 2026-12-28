@@ -56,7 +56,7 @@
  "BCN0007": {
   "actual": "0d51d2b34a95",
   "c2": "",
-  "d_hecha": "e1679c9269a8",
+  "d_hecha": "0d51d2b34a95",
   "desde": "2026-12-27",
   "e_hecha": "e1679c9269a8",
   "leida": "e1679c9269a8",
@@ -128,7 +128,7 @@
  "BCN0015": {
   "actual": "5ca4455572f2",
   "c2": "",
-  "d_hecha": "843239a438a6",
+  "d_hecha": "5ca4455572f2",
   "desde": "2026-12-27",
   "e_hecha": "843239a438a6",
   "leida": "843239a438a6",
@@ -272,7 +272,7 @@
  "BCN0031": {
   "actual": "d20fb1f3623f",
   "c2": "Misas: Mié 19:30; Dom 12:30\nConfesiones: antes de misa\nAdoración: Mié 7:30, 8:30, 12:30, 13:30, 20:30; Dom 7:30, 8:00, 8:30, 10:30, 12:00, 12:30, 13:30, 14:00, 20:00, 20:30, 22:30",
-  "d_hecha": "e7b5d841c5d9",
+  "d_hecha": "d20fb1f3623f",
   "desde": "2026-12-27",
   "e_hecha": "e7b5d841c5d9",
   "leida": "e7b5d841c5d9",
@@ -281,7 +281,7 @@
  "BCN0032": {
   "actual": "77412ac309e9",
   "c2": "",
-  "d_hecha": "c30391eb38b1",
+  "d_hecha": "77412ac309e9",
   "desde": "2026-12-27",
   "e_hecha": "c30391eb38b1",
   "leida": "c30391eb38b1",
@@ -308,7 +308,7 @@
  "BCN0035": {
   "actual": "e128ce103681",
   "c2": "Misas: Sáb 19:30",
-  "d_hecha": "37c8ea0e3760",
+  "d_hecha": "e128ce103681",
   "desde": "2026-12-27",
   "e_hecha": "37c8ea0e3760",
   "leida": "37c8ea0e3760",
@@ -452,7 +452,7 @@
  "BCN0051": {
   "actual": "3417e52fa190",
   "c2": "",
-  "d_hecha": "adda013c9f75",
+  "d_hecha": "3417e52fa190",
   "desde": "2026-12-27",
   "e_hecha": "adda013c9f75",
   "leida": "adda013c9f75",
@@ -569,7 +569,7 @@
  "BCN0064": {
   "actual": "a3a3182286c3",
   "c2": "",
-  "d_hecha": "1339423ce0e2",
+  "d_hecha": "a3a3182286c3",
   "desde": "2026-12-27",
   "e_hecha": "1339423ce0e2",
   "leida": "1339423ce0e2",
@@ -857,7 +857,7 @@
  "BCN0097": {
   "actual": "4515b356734e",
   "c2": "Misas: Mar 19:30; Jue 19:30; Sáb 17:00, 17:30; Dom 17:00",
-  "d_hecha": "8b2d1dc57a62",
+  "d_hecha": "4515b356734e",
   "desde": "2026-12-27",
   "e_hecha": "8b2d1dc57a62",
   "leida": "8b2d1dc57a62",
@@ -902,7 +902,7 @@
  "BCN0102": {
   "actual": "392ba90f4455",
   "c2": "Misas: Lun–Sáb 8:30 (cat), 20:00 (cast); Jue 19:45, 20:00; Sáb y vísperas 20:00; Dom y festivos 9:00 (cat), 12:00 (cast), 19:30 (cat/cast)\nAdoración: Mié 8:30, 9:00",
-  "d_hecha": "f946617466c5",
+  "d_hecha": "392ba90f4455",
   "desde": "2026-12-27",
   "e_hecha": "f946617466c5",
   "leida": "f946617466c5",
@@ -1163,7 +1163,7 @@
  "BCN0132": {
   "actual": "ad8f30e90380",
   "c2": "Misas: Lun–Vie 10:00, 19:00; Sáb y vísperas 10:00, 18:00\nConfesiones: antes de misa\nAdoración: Lun–Vie 19:00–20:00",
-  "d_hecha": "57d9096b766c",
+  "d_hecha": "ad8f30e90380",
   "desde": "2026-12-27",
   "e_hecha": "57d9096b766c",
   "leida": "57d9096b766c",
@@ -1307,7 +1307,7 @@
  "BCN0148": {
   "actual": "537e2cbec896",
   "c2": "Misas: Lun–Vie 7:00, 16:00, 20:00; Sáb 10:00, 17:00; Dom y festivos 8:00, 10:30 (en), 12:30, 17:00, 20:00\nConfesiones: antes de misa",
-  "d_hecha": "28a4da668866",
+  "d_hecha": "537e2cbec896",
   "desde": "2026-12-27",
   "e_hecha": "28a4da668866",
   "leida": "28a4da668866",
@@ -1451,7 +1451,7 @@
  "BCN0165": {
   "actual": "e0f625689d7f",
   "c2": "",
-  "d_hecha": "f46aa6e4b62e",
+  "d_hecha": "e0f625689d7f",
   "desde": "2026-12-27",
   "e_hecha": "f46aa6e4b62e",
   "leida": "f46aa6e4b62e",
@@ -1721,7 +1721,7 @@
  "BCN0201": {
   "actual": "c2c99f8f0b20",
   "c2": "Misas: Lun–Vie 19:30; Mar 18:00; Sáb 19:30; Dom y festivos 12:30",
-  "d_hecha": "b8e4e5bc36aa",
+  "d_hecha": "c2c99f8f0b20",
   "desde": "2026-12-27",
   "e_hecha": "b8e4e5bc36aa",
   "leida": "b8e4e5bc36aa",
@@ -1748,7 +1748,7 @@
  "BCN0204": {
   "actual": "543b23c794d6",
   "c2": "Confesiones: Sáb 18:00, 19:00; Dom 12:00",
-  "d_hecha": "587abf4c315b",
+  "d_hecha": "543b23c794d6",
   "desde": "2026-12-27",
   "e_hecha": "587abf4c315b",
   "leida": "587abf4c315b",
@@ -1838,7 +1838,7 @@
  "BCN0214": {
   "actual": "c927f801c1b0",
   "c2": "Misas: Lun–Sáb 19:00; Jue 19:00 (fr); Vie 11:15; Dom y festivos 11:15\nConfesiones: Lun, Mié 17:00–20:00; Mar, Jue, Vie 9:00–14:00, 17:00–20:00; Sáb 9:00–13:00; Sáb, Dom 9:00–13:00, 17:00–20:00; Dom 17:00–20:00; a petición\nAdoración: Mar, Jue, Vie 9:00–14:00",
-  "d_hecha": "5ba40f310ab8",
+  "d_hecha": "c927f801c1b0",
   "desde": "2026-12-27",
   "e_hecha": "5ba40f310ab8",
   "leida": "5ba40f310ab8",
@@ -2243,7 +2243,7 @@
  "BCN0259": {
   "actual": "3583b7b0a573",
   "c2": "Misas: Mié 9:00, 12:00, 13:00, 20:00; Vie 9:00, 12:00, 13:00, 20:00; Sáb 9:00, 11:00, 20:00\nConfesiones: Lun 19:00; Vie 9:30–10:15\nAdoración: Jue 19:00",
-  "d_hecha": "7ca55bbd7050",
+  "d_hecha": "3583b7b0a573",
   "desde": "2026-12-27",
   "e_hecha": "7ca55bbd7050",
   "leida": "7ca55bbd7050",
@@ -2279,7 +2279,7 @@
  "BCN0263": {
   "actual": "82463624a216",
   "c2": "Misas: Lun–Vie 8:00, 8:30, 10:00, 20:15; Sáb 8:00, 10:00, 19:15; Sáb y vísperas 19:15; Dom 8:30 (fr), 10:00, 11:30, 13:00, 20:15, 20:15 (cast)\nConfesiones: Lun–Vie 8:30–10:00, 19:45–20:15; antes de misa\nAdoración: Lun–Vie 8:30–20:00",
-  "d_hecha": "9e774a4903c7",
+  "d_hecha": "82463624a216",
   "desde": "2026-12-27",
   "e_hecha": "9e774a4903c7",
   "leida": "9e774a4903c7",
@@ -2288,7 +2288,7 @@
  "BCN0264": {
   "actual": "6ed07fa2ee87",
   "c2": "",
-  "d_hecha": "e4def58a49eb",
+  "d_hecha": "6ed07fa2ee87",
   "desde": "2026-12-27",
   "e_hecha": "e4def58a49eb",
   "leida": "e4def58a49eb",
@@ -2297,7 +2297,7 @@
  "BCN0265": {
   "actual": "54c456fe301e",
   "c2": "Misas: Lun–Vie 19:00; Dom 19:45",
-  "d_hecha": "130bc92cdb1f",
+  "d_hecha": "54c456fe301e",
   "desde": "2026-12-27",
   "e_hecha": "130bc92cdb1f",
   "leida": "130bc92cdb1f",
@@ -2342,7 +2342,7 @@
  "BCN0270": {
   "actual": "31b760000ded",
   "c2": "",
-  "d_hecha": "3ae7043a87da",
+  "d_hecha": "31b760000ded",
   "desde": "2026-12-27",
   "e_hecha": "3ae7043a87da",
   "leida": "3ae7043a87da",
@@ -3251,7 +3251,7 @@
  "BCN0373": {
   "actual": "692c61cb113d",
   "c2": "",
-  "d_hecha": "f0c7d6eca64f",
+  "d_hecha": "692c61cb113d",
   "desde": "2026-12-27",
   "e_hecha": "f0c7d6eca64f",
   "leida": "f0c7d6eca64f",
@@ -3314,7 +3314,7 @@
  "BCN0381": {
   "actual": "8a1631b83160",
   "c2": "",
-  "d_hecha": "1cfd5fe11b8a",
+  "d_hecha": "8a1631b83160",
   "desde": "2026-12-27",
   "e_hecha": "1cfd5fe11b8a",
   "leida": "1cfd5fe11b8a",
@@ -3386,10 +3386,10 @@
  "BCN0389": {
   "actual": "61ab8e50c914",
   "c2": "",
-  "d_hecha": "bc5dbace5906",
+  "d_hecha": "61ab8e50c914",
   "desde": "2026-12-20",
   "e_hecha": "61ab8e50c914",
-  "leida": "bc5dbace5906",
+  "leida": "61ab8e50c914",
   "web": "ok"
  },
  "BCN0390": {
@@ -3890,7 +3890,7 @@
  "BCN0446": {
   "actual": "247e3cf52a5e",
   "c2": "",
-  "d_hecha": "cfdeefaf8405",
+  "d_hecha": "247e3cf52a5e",
   "desde": "2026-12-27",
   "e_hecha": "cfdeefaf8405",
   "leida": "cfdeefaf8405",
@@ -4061,7 +4061,7 @@
  "BCN0465": {
   "actual": "5b9c29fafce2",
   "c2": "",
-  "d_hecha": "652de5bff564",
+  "d_hecha": "5b9c29fafce2",
   "desde": "2026-12-27",
   "e_hecha": "652de5bff564",
   "leida": "652de5bff564",
